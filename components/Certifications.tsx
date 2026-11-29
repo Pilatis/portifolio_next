@@ -58,7 +58,8 @@ export default function Certifications({ variant = "home" }: CertificationsProps
       .sort((a, b) => {
         const dateA = a.issuedAt ?? a.startedAt;
         const dateB = b.issuedAt ?? b.startedAt;
-        return dateB.localeCompare(dateA);
+        const byDate = dateB.localeCompare(dateA);
+        return byDate !== 0 ? byDate : b.id - a.id;
       })
       .slice(0, HOME_CERTIFICATIONS_LIMIT);
   }, []);

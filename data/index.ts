@@ -788,6 +788,37 @@ export const certifications: Certification[] = [
       "Fortalecimento da stack Java no backend, alinhada ao uso profissional com Spring e acesso a dados.",
     featured: false,
   },
+  {
+    id: 19,
+    image: "/images/certificates/openai-academy-agents-and-workflows.png",
+    title: "Agents and Workflows",
+    description:
+      "Trilha intermediária da OpenAI Academy sobre agentes e fluxos de trabalho estruturados: fornecer contexto, definir saídas, estabelecer limites, revisar resultados e melhorar workflows ao longo do tempo.",
+    issuer: "OpenAI Academy",
+    startedAt: "2026-11",
+    issuedAt: "2026-11",
+    hours: "~90min",
+    category: ["Inteligência Artificial"],
+    skills: [
+      "AI agents",
+      "Workflow design",
+      "Context setting",
+      "Output definition",
+      "Human review",
+    ],
+    topics: [
+      "Direção de trabalho com agentes",
+      "Contexto, saídas e limites",
+      "Revisão de resultados",
+      "Melhoria contínua de workflows",
+      "Uso estruturado de IA assistida por agentes",
+    ],
+    practicalApplication:
+      "Direção de tarefas reais com agentes, definindo contexto, limites e checkpoints de revisão humana.",
+    impact:
+      "Capacidade de operar fluxos mais estruturados com IA agentica, mantendo controle e qualidade do resultado final.",
+    featured: true,
+  },
 ];
 
 /** Ordem na home: B2B → Fotocord → Voxa → DR Insights */
