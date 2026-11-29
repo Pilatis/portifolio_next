@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { IoCopyOutline } from "react-icons/io5";
 import dynamic from "next/dynamic";
@@ -13,6 +13,11 @@ import GridGlobe from "./GridGlobe";
 import animationData from "@/data/confetti.json";
 import MagicButton from "../MagicButton";
 import { useLanguage } from "@/context/LanguageContext";
+
+/** lottie-web mutates animationData in place; clone so remounts stay safe. */
+function cloneAnimationData<T>(data: T): T {
+  return JSON.parse(JSON.stringify(data)) as T;
+}
 
 export const BentoGrid = ({
   className,
@@ -59,26 +64,56 @@ export const BentoGridItem = ({
 
   const [copied, setCopied] = useState(false);
   const [confettiKey, setConfettiKey] = useState(0);
+  const [confettiOptions, setConfettiOptions] = useState<{
+    loop: boolean;
+    autoplay: boolean;
+    animationData: typeof animationData;
+    rendererSettings: { preserveAspectRatio: string };
+  } | null>(null);
+  const resetCopiedTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(
+    null
+  );
   const { t } = useLanguage();
   const bento = t("bento") as { copyEmail: string; emailCopied: string };
 
-  const confettiOptions = {
-    loop: false,
-    autoplay: true,
-    animationData,
-    rendererSettings: {
-      preserveAspectRatio: "xMidYMid slice",
-    },
-  };
+  useEffect(() => {
+    return () => {
+      if (resetCopiedTimeoutRef.current !== null) {
+        clearTimeout(resetCopiedTimeoutRef.current);
+      }
+    };
+  }, []);
 
   const handleCopy = () => {
     const text = "pilatidev1@gmail.com";
     if (typeof navigator !== "undefined" && navigator.clipboard) {
       void navigator.clipboard.writeText(text);
     }
+
+    // Avoid remounting Lottie while already playing — mutated JSON + remount
+    // was crashing the tree and surfacing as the global 500 error page.
+    if (copied) {
+      return;
+    }
+
+    setConfettiOptions({
+      loop: false,
+      autoplay: true,
+      animationData: cloneAnimationData(animationData),
+      rendererSettings: {
+        preserveAspectRatio: "xMidYMid slice",
+      },
+    });
     setCopied(true);
     setConfettiKey((k) => k + 1);
-    window.setTimeout(() => setCopied(false), 2500);
+
+    if (resetCopiedTimeoutRef.current !== null) {
+      clearTimeout(resetCopiedTimeoutRef.current);
+    }
+    resetCopiedTimeoutRef.current = setTimeout(() => {
+      setCopied(false);
+      resetCopiedTimeoutRef.current = null;
+    }, 2500);
   };
 
   return (
@@ -184,7 +219,7 @@ export const BentoGridItem = ({
           )}
           {id === 6 && (
             <div className="mt-5 relative">
-              {copied && (
+              {copied && confettiOptions && (
                 <div className="pointer-events-none absolute -bottom-5 right-0 z-10">
                   <Lottie
                     key={confettiKey}
