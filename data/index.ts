@@ -155,7 +155,7 @@ export const brandProducts: BrandProduct[] = [
     id: "freelago",
     brandName: "FreelaGoApp",
     liveUrl: "https://freelagoapp.com.br",
-    status: "live",
+    status: "building",
     platforms: ["Web", "iOS", "Android"],
     logoIcon: "/images/brands/freelago/icon.jpg",
     logoWordmark: "/images/brands/freelago/logo-wordmark.png",
