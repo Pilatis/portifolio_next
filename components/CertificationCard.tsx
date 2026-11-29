@@ -62,15 +62,13 @@ export function CertificationCard({
   const hasExtra = Boolean(practicalApplication || impact || displaySkills.length > 0);
 
   return (
-    <div
-      className={`w-full flex items-center justify-center ${isGridLayout ? "min-h-0" : "lg:min-h-0"}`}
-    >
+    <div className="flex h-full min-h-0 w-full">
       <div
-        className={`p-4 rounded-2xl shadow-[0_8px_16px_rgb(0_0_0/0.4)] border border-white/[0.1] hover:border-white/[0.2] transition duration-700 overflow-hidden flex flex-col h-full ${isGridLayout ? "w-full min-w-0" : "sm:w-96 w-[85vw]"}`}
+        className={`flex h-full min-h-[34rem] flex-col overflow-hidden rounded-2xl border border-white/[0.1] p-4 shadow-[0_8px_16px_rgb(0_0_0/0.4)] transition duration-700 hover:border-white/[0.2] ${isGridLayout ? "w-full min-w-0" : "mx-auto w-full max-w-96"}`}
       >
-        <Link href={detailHref} className="flex flex-col h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-purple/50 focus-visible:ring-offset-2 focus-visible:ring-offset-black-100 rounded-xl">
+        <Link href={detailHref} className="flex h-full flex-col rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-purple/50 focus-visible:ring-offset-2 focus-visible:ring-offset-black-100">
           {/* 1. Imagem do certificado – destaque visual */}
-          <div className="relative flex items-center justify-center w-full overflow-hidden h-[18vh] min-h-[140px] lg:h-[26vh] mb-6 rounded-2xl">
+          <div className="relative mb-6 flex h-36 w-full shrink-0 items-center justify-center overflow-hidden rounded-2xl">
             <div
               className="absolute inset-0 overflow-hidden rounded-2xl"
               style={{ backgroundColor: "#13162D" }}
@@ -103,12 +101,12 @@ export function CertificationCard({
           </div>
 
           {/* 2. Título */}
-          <h2 className="font-bold lg:text-xl md:text-lg text-base line-clamp-2 text-white mb-1">
+          <h2 className="mb-1 line-clamp-2 shrink-0 text-base font-bold text-white md:text-lg lg:text-xl">
             {itemT?.title ?? cert.title}
           </h2>
 
           {/* 3. Instituição · 4. Período · 5. Carga horária */}
-          <p className="text-sm text-white-200/90 mb-3 flex flex-wrap items-center gap-x-2 gap-y-0.5">
+          <p className="mb-3 flex shrink-0 flex-wrap items-center gap-x-2 gap-y-0.5 text-sm text-white-200/90">
             <span>{itemT?.issuer ?? cert.issuer}</span>
             <span className="text-white-200/50">·</span>
             <span>{formatCertDateRange(cert.startedAt, cert.issuedAt, inProgress, lang)}</span>
@@ -136,23 +134,23 @@ export function CertificationCard({
                   window.open(cert.credentialUrl, "_blank", "noopener,noreferrer");
                 }
               }}
-              className="mb-3 inline-flex items-center gap-1.5 text-xs text-purple hover:underline cursor-pointer"
+              className="mb-3 inline-flex min-w-0 max-w-full shrink-0 cursor-pointer items-center gap-1.5 text-xs text-purple hover:underline"
             >
-              {labels.verifyCredential ?? "Verificar credencial"}
+              <span className="shrink-0">{labels.verifyCredential ?? "Verificar credencial"}</span>
               {cert.credentialId ? (
-                <span className="text-white-200/60">#{cert.credentialId}</span>
+                <span className="truncate text-white-200/60">#{cert.credentialId}</span>
               ) : null}
             </span>
           )}
 
           {/* Skills (home: max 3; /certifications: todas). Tópicos só na página de detalhe. */}
           {!compact && hasExtra && (
-            <div className="space-y-3 flex-1">
+            <div className="min-h-0 flex-1 space-y-3 overflow-hidden">
               {displaySkills.length > 0 && (
-                <ul className="flex flex-wrap gap-1.5">
+                <ul className="flex max-h-7 flex-wrap gap-1.5 overflow-hidden">
                   {displaySkills.slice(0, 3).map((skill) => (
-                    <li key={skill}>
-                      <span className="border border-white/[0.2] rounded-full bg-black px-2 py-0.5 text-xs text-white-200">
+                    <li key={skill} className="max-w-full shrink-0">
+                      <span className="block max-w-[11rem] truncate rounded-full border border-white/[0.2] bg-black px-2 py-0.5 text-xs text-white-200">
                         {skill}
                       </span>
                     </li>
@@ -161,20 +159,20 @@ export function CertificationCard({
               )}
               {practicalApplication && (
                 <div>
-                  <p className="text-xs font-semibold text-purple/90 uppercase tracking-wide mb-1">
+                  <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-purple/90">
                     {labels.practicalApplicationLabel}
                   </p>
-                  <p className="text-sm text-white-200/85 line-clamp-2 leading-snug">
+                  <p className="line-clamp-2 text-sm leading-snug text-white-200/85">
                     {practicalApplication}
                   </p>
                 </div>
               )}
               {impact && (
                 <div>
-                  <p className="text-xs font-semibold text-purple/90 uppercase tracking-wide mb-1">
+                  <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-purple/90">
                     {labels.impactLabel}
                   </p>
-                  <p className="text-sm text-white-200/85 line-clamp-2 leading-snug">
+                  <p className="line-clamp-2 text-sm leading-snug text-white-200/85">
                     {impact}
                   </p>
                 </div>
@@ -183,13 +181,13 @@ export function CertificationCard({
           )}
 
           {compact && (
-            <p className="text-sm text-white-200/85 line-clamp-2 mb-3">
+            <p className="mb-3 line-clamp-2 flex-1 text-sm text-white-200/85">
               {itemT?.description ?? cert.description}
             </p>
           )}
 
-          <div className="mt-auto pt-4 flex items-center justify-end">
-            <span className="flex items-center text-purple hover:underline text-sm font-medium">
+          <div className="mt-auto flex shrink-0 items-center justify-end pt-4">
+            <span className="flex items-center text-sm font-medium text-purple hover:underline">
               {viewDetailsLabel}
               <FaLocationArrow className="ms-2" color="#CBACF9" size={14} />
             </span>

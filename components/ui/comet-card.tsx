@@ -82,12 +82,12 @@ export const CometCard = ({
   };
 
   if (!isDesktop) {
-    return <div className={cn(className)}>{children}</div>;
+    return <div className={cn("h-full", className)}>{children}</div>;
   }
 
   return (
     <div
-      className={cn(className)}
+      className={cn("h-full", className)}
       style={{ perspective: "1200px", transformStyle: "preserve-3d" }}
     >
       <motion.div
@@ -109,7 +109,7 @@ export const CometCard = ({
           z: 50,
           transition: { duration: 0.2 },
         }}
-        className="relative rounded-2xl"
+        className="relative h-full rounded-2xl"
       >
         {children}
         <motion.div
