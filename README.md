@@ -1,43 +1,45 @@
-<br />
-<h2>🚀 Portfólio Pessoal</h2>
+# Portfólio — Lucas Pilati
 
-Este é o meu portfólio pessoal, desenvolvido com Next.js e React.js, utilizando Tailwind CSS para estilização e Sentry para monitoramento e debugging. Além disso, utilizei a Aceternity UI, uma biblioteca de componentes estilizados, para criar uma interface moderna e elegante.
+Portfólio pessoal de **Lucas Pilati**, Desenvolvedor Full Stack (Canoas – RS, Brasil).
 
-<h2>🖥️ Tecnologias Utilizadas </h2>
+**Produção:** https://portifolio-next-lucas.vercel.app/
 
-Next.js – Para estruturação otimizada
+## Tecnologias
 
-React.js – Para uma componentização eficiente e performance otimizada
+- **Next.js 14** (App Router) e **React 18**
+- **TypeScript**
+- **Tailwind CSS** e componentes **Aceternity UI**
+- **Framer Motion / Motion** para animações
+- **Three.js** (`@react-three/fiber`, `three-globe`) para o globo 3D
+- **Lottie** para animações pontuais
+- **Vercel Speed Insights**
 
-Tailwind CSS – Para estilização rápida e responsiva
+## Funcionalidades
 
-Aceternity UI – Biblioteca de componentes pré-estilizados, facilitando a criação de uma interface elegante e responsiva
+- Bilíngue (PT/EN) com troca instantânea.
+- Dois modos de visualização: **Recrutador** (enxuto) e **Técnico** (completo).
+- Seções: Sobre, Marcas & Produtos, Projetos, Experiência, Certificações, Princípios de Engenharia, Abordagem e Contato.
+- Páginas de detalhe para projetos, marcas, experiências e certificações.
 
-Sentry – Para monitoramento e captura de erros, garantindo estabilidade
-
-TypeScript – Para segurança e melhor manutenção do código
-
-⚡ Como Executar o Projeto
-
-1. Clone este repositório:
-
-git clone https://github.com/seu-usuario/seu-repositorio.git
-
-
-2. Acesse o diretório do projeto:
+## Como executar
 
 ```bash
-cd nome-do-projeto
+git clone https://github.com/Pilatis/portifolio_next.git
+cd portifolio_next
+npm install
+npm run dev
+```
 
+Acesse http://localhost:3000.
 
-3. Instale as dependências:
+## Deploy
 
-npm install  # ou yarn install
+Automático na Vercel a cada push em `main`. Não é preciso rodar `vercel deploy`.
 
+## Documentação
 
-4. Inicie o servidor de desenvolvimento:
-
-npm run dev  # ou yarn dev
-
-
-5. Acesse http://localhost:3000 no seu navegador.
+| Arquivo | Conteúdo |
+|---------|----------|
+| [`DOCUMENTACAO-PORTFOLIO.md`](./DOCUMENTACAO-PORTFOLIO.md) | Estrutura do site, rotas, dados e como adicionar conteúdo |
+| [`CONTEXTO-CONTEUDO-PORTFOLIO.md`](./CONTEXTO-CONTEUDO-PORTFOLIO.md) | Guia editorial: tom, modelos de texto e regras |
+| [`docs/`](./docs/README.md) | Carreira completa: perfil, experiência, formação, habilidades, certificações, projetos, produtos próprios e marca pessoal |
