@@ -377,6 +377,55 @@ The project involved challenges such as multi-profile access control, complex op
           ],
         },
         {
+          id: "maisnitido",
+          title: "Freelance Developer · Technical Lead",
+          company: "Mais Nítido",
+          period: "2026 to Present",
+          location: "Brazil (remote)",
+          desc: "Technical lead for a mentoring SaaS built on Bubble, with payments, video calls, calendar sync and HR analytics, from discovery to deployment.",
+          summary:
+            "As a freelancer, I am the technical lead for Mais Nítido, a SaaS platform that connects mentees and mentors inside communities and companies. It handles search, scheduling, video calls, reviews and session payments, and gives HR and admins usage indicators. I own auditing, architecture, implementation, data migration, security, documentation and deployment, with weekly reports and meetings with the clients.",
+          works: [
+            {
+              title: "End-to-end technical ownership",
+              description:
+                "Audit of the real structure, technical plan, implementation in the test environment and production deployment only after client approval.",
+            },
+            {
+              title: "New product features",
+              description:
+                "Group mentoring sessions, two-way reviews, per-session pricing for mentors, a new mentor payout flow and tracking of unmet mentoring demand.",
+            },
+            {
+              title: "Data migration in production",
+              description:
+                "Per-community knowledge taxonomy, migrated automatically with a run-once lock and per-record backup, across hundreds of community memberships with no failures.",
+            },
+            {
+              title: "Security and privacy",
+              description:
+                "Privacy rules on cards, payments and memberships, a payment webhook that credits only once and only when the amount matches the server-side price, and exports without sensitive data.",
+            },
+            {
+              title: "Integrations",
+              description:
+                "Asaas payments, Whereby rooms and transcription, Google Calendar OAuth, SendGrid and Microsoft Clarity, with Gemini and WhatsApp in preparation.",
+            },
+          ],
+          learned: [
+            "Owning a product's full technical responsibility, including deployment and the client relationship",
+            "Migrating production data safely with savepoints, backups, run-once execution and validation",
+            "Applying real security in no-code: privacy rules and backend validation, not just hidden elements",
+            "Using AI as a development copilot (Claude via MCP) with clear limits between test and production",
+          ],
+          outcomes: [
+            "Completed the taxonomy migration in production with no failures and no manual intervention",
+            "Made the payment webhook credit only once, with the amount validated on the server",
+            "Stopped sensitive data from leaking in exports and API configuration",
+            "Shipped 12 major deliveries in about two months, with weekly reports and clickable prototypes for the clients",
+          ],
+        },
+        {
           id: "ezap",
           title: "Front-End Developer Freelancer",
           company: "Ezap Comunicação Integrada para Empresas",
@@ -908,6 +957,55 @@ Um dos destaques do projeto foi a implementação de um mapa interativo, que exi
             "Reduzi ambiguidade em fluxos críticos com estados mais claros, tratamento de erros e integrações",
             "Melhorei a consistência entre APIs, modelos de dados e interfaces React ou Next.js",
             "Elevei a qualidade das entregas com code review e práticas compartilhadas de engenharia",
+          ],
+        },
+        {
+          id: "maisnitido",
+          title: "Desenvolvedor Freelancer · Responsável Técnico",
+          company: "Mais Nítido",
+          period: "2026 a Atual",
+          location: "Brasil (remoto)",
+          desc: "Responsável técnico de uma plataforma SaaS de mentoria em Bubble, com pagamentos, videochamadas, agenda e analytics para RH, do levantamento ao deploy.",
+          summary:
+            "Como freelancer, sou o responsável técnico do Mais Nítido, uma plataforma SaaS que conecta mentorados e mentores dentro de comunidades e empresas. Ela cuida da busca, do agendamento, da videochamada, da avaliação e do pagamento da sessão, e dá ao RH e à administração indicadores de uso. Cuido de auditoria, arquitetura, implementação, migração de dados, segurança, documentação e deploy, com relatórios e reuniões semanais com os clientes.",
+          works: [
+            {
+              title: "Responsabilidade técnica ponta a ponta",
+              description:
+                "Auditoria da estrutura real, plano técnico, implementação no ambiente de teste e deploy para produção só com aprovação dos clientes.",
+            },
+            {
+              title: "Novas funcionalidades de produto",
+              description:
+                "Mentorias coletivas, avaliação nos dois sentidos, valor da sessão definido pelo mentor, novo fluxo de resgate do mentor e registro de demandas sem mentor.",
+            },
+            {
+              title: "Migração de dados em produção",
+              description:
+                "Taxonomia de conhecimentos por comunidade, migrada de forma automatizada com trava de execução única e backup por vínculo, em centenas de vínculos e sem falhas.",
+            },
+            {
+              title: "Segurança e privacidade",
+              description:
+                "Privacy rules em cartões, pagamentos e vínculos, webhook de pagamento que credita uma única vez e só quando o valor confere com o preço calculado no servidor, e exportações sem dados sensíveis.",
+            },
+            {
+              title: "Integrações",
+              description:
+                "Pagamentos com Asaas, salas e transcrição com Whereby, OAuth do Google Calendar, SendGrid e Microsoft Clarity, com Gemini e WhatsApp em preparação.",
+            },
+          ],
+          learned: [
+            "Assumir a responsabilidade técnica inteira de um produto, incluindo o deploy e a relação com o cliente",
+            "Migrar dados em produção com segurança: savepoint, backup, execução única e validação",
+            "Aplicar segurança de verdade em no-code: privacy rules e validação no backend, não só elementos escondidos",
+            "Usar IA como copiloto de desenvolvimento (Claude via MCP) com limites claros entre teste e produção",
+          ],
+          outcomes: [
+            "Concluí a migração de taxonomia em produção sem falhas e sem intervenção manual",
+            "Fiz o webhook de pagamento creditar uma única vez, com o valor validado no servidor",
+            "Eliminei vazamentos de dados sensíveis em exportações e na configuração de API",
+            "Entreguei 12 grandes melhorias em cerca de dois meses, com relatórios semanais e protótipos clicáveis para os clientes",
           ],
         },
         {

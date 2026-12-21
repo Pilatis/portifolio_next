@@ -1151,6 +1151,15 @@ export const workExperience: WorkExperienceItem[] = [
     relatedProjectIds: [3, 1, 4, 2],
   },
   {
+    id: "maisnitido",
+    title: "Freelance Developer · Technical Lead",
+    company: "Mais Nítido",
+    period: "2026 a Atual",
+    location: "Brasil",
+    thumbnail: "/exp3.svg",
+    iconLists: [],
+  },
+  {
     id: "ezap",
     title: "Front-End Developer Freelancer",
     company: "Ezap Comunicação Integrada para Empresas",

@@ -53,9 +53,10 @@ Não me vendo como "só front" nem "só back": o fio condutor é **entregar prod
 
 - **~3 anos** de experiência profissional (desde 12/2023 na Cognitiva/TechForge).
 - Atuação em **SaaS em produção com 60 mil usuários**.
-- **4 projetos de cliente** no portfólio (B2BHotel, Fotocord, Voxa, DR Insights).
+- **4 projetos de cliente** no portfólio (B2BHotel, Fotocord, Voxa, DR Insights), mais o **Mais Nítido** como freelance com responsabilidade técnica total.
 - **2 produtos próprios** (FreelaGoApp em construção, CoreNote publicado).
 - **19 certificações** registradas (3 em andamento).
+- **Mais Nítido:** responsável técnico de um SaaS em Bubble com 77 backend workflows e 42 tipos de dados; migração de taxonomia em produção sem falhas.
 - **Fotocord:** 120 commits em 4 repositórios; 53 grids novos de diagramação, com −28% de páginas num álbum de teste de 250 fotos (simulação).
 - Evolução clara: **Front-End → Full Stack**, com ownership de áreas críticas (pagamentos no Fotocord, integração bancária no B2BHotel).
 

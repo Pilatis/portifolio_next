@@ -1,6 +1,6 @@
 # Experiência profissional
 
-Duas experiências registradas. A Ezap foi um freelance **em paralelo** à Cognitiva.
+Três experiências registradas. Mais Nítido e Ezap são freelances **em paralelo** à Cognitiva.
 
 ---
 
@@ -60,7 +60,51 @@ Java · Spring Boot · Node.js · NestJS · Python (FastAPI, Celery) · JavaScri
 
 ---
 
-## 2. Ezap Comunicação Integrada para Empresas
+## 2. Mais Nítido
+
+| Campo | Valor |
+|-------|-------|
+| **Cargo** | Desenvolvedor Freelancer · Responsável Técnico |
+| **Período** | 2026 – atual (confirmar mês de início) |
+| **Local** | Brasil (remoto) |
+| **Detalhes do projeto** | [../projetos/mais-nitido.md](../projetos/mais-nitido.md) |
+
+### Resumo
+
+Responsável técnico, como freelancer, por uma plataforma SaaS de mentoria profissional para comunidades e empresas, construída em Bubble. Cuido de auditoria, arquitetura, implementação, migração de dados, segurança, documentação e deploy, com relatórios e reuniões semanais com os clientes.
+
+**Frase curta (card do site):** responsável técnico de uma plataforma SaaS de mentoria em Bubble, com pagamentos, videochamadas, agenda e analytics para RH, do levantamento ao deploy.
+
+### Trabalhos realizados
+
+1. **Responsabilidade técnica ponta a ponta** — auditoria, plano técnico, implementação no ambiente de teste e deploy para produção com aprovação dos clientes.
+2. **Novas funcionalidades de produto** — mentorias coletivas, avaliação bidirecional, crédito por sessão, novo fluxo de resgate do mentor e demandas sem mentor.
+3. **Migração de dados em produção** — taxonomia por comunidade automatizada com trava de execução única e backup por vínculo, rodada em centenas de vínculos sem falhas.
+4. **Segurança e privacidade** — privacy rules, validação de valor no webhook de pagamento, crédito único e exportações sem dados sensíveis.
+5. **Integrações** — Asaas, Whereby (salas e transcrição), Google Calendar (OAuth), SendGrid e Microsoft Clarity; Gemini e WhatsApp em preparação.
+6. **Comunicação com clientes** — relatório semanal não técnico, reunião semanal com protótipos clicáveis e decisões registradas por escrito.
+
+### O que aprendi
+
+- Assumir a responsabilidade técnica inteira de um produto, incluindo o deploy e a relação com o cliente.
+- Migrar dados em produção com segurança: savepoint, backup, execução única e validação.
+- Aplicar segurança de verdade em no-code: privacy rules e validação no backend, não só visibilidade de tela.
+- Usar IA como copiloto de desenvolvimento (Claude via MCP) com limites claros entre teste e produção.
+
+### Resultados
+
+- Migração de taxonomia em produção concluída sem falhas e sem intervenção manual.
+- Webhook de pagamento passou a creditar só uma vez e só com valor validado no servidor.
+- Dados sensíveis deixaram de vazar em exportações e na configuração de API.
+- 12 grandes entregas em cerca de dois meses (outubro a dezembro de 2026).
+
+### Stack usada
+
+Bubble (backend workflows, API Connector, privacy rules) · Asaas · Whereby · Google Calendar · SendGrid · Microsoft Clarity · Gemini · WhatsApp Cloud API · Claude (MCP)
+
+---
+
+## 3. Ezap Comunicação Integrada para Empresas
 
 | Campo | Valor |
 |-------|-------|

@@ -20,6 +20,9 @@ JavaScript · TypeScript · Java · Python · HTML · CSS · SQL
 ### Desktop
 - Electron + React (CoreNote)
 
+### No-code / low-code
+- Bubble: backend workflows, API Connector, privacy rules, option sets, reutilizáveis, deploy Test → Live e bulks de dados (Mais Nítido)
+
 ### Back-end
 - Java com Spring Boot (APIs RESTful, camadas controller/service/repository)
 - Node.js, Express.js, NestJS
@@ -39,7 +42,9 @@ JavaScript · TypeScript · Java · Python · HTML · CSS · SQL
 - Criptografia de dados sensíveis no banco com `pgcrypto` (AES-256), hash para busca e exibição mascarada
 
 ### Integrações já feitas
-- Pagamentos: banco parceiro com respostas cifradas em AES-128-CBC (Fotocord), Asaas (FreelaGoApp), Banco Inter (B2BHotel)
+- Pagamentos: banco parceiro com respostas cifradas em AES-128-CBC (Fotocord), Asaas (FreelaGoApp e Mais Nítido), Banco Inter (B2BHotel)
+- Videochamadas e transcrição com Whereby; Google Calendar (OAuth); SendGrid; Microsoft Clarity (Mais Nítido)
+- Em preparação: Gemini para match com IA e WhatsApp Cloud API para lembretes (Mais Nítido)
 - PIX, boleto, cartão de crédito com tokenização, assinaturas recorrentes, webhooks e expiração de cobrança
 - Frete dos Correios e cupons (Fotocord)
 - E-mail transacional e push
@@ -63,6 +68,7 @@ JavaScript · TypeScript · Java · Python · HTML · CSS · SQL
 - Redes neurais (Perceptron, Adaline, MLP, CNN, LSTM)
 - IA generativa, MLOps e Vertex AI (Google Cloud)
 - Uso estruturado de IA no trabalho: prompting, contexto, agentes e revisão humana (OpenAI Academy)
+- Desenvolvimento assistido por IA na prática: Claude conectado ao Bubble via MCP, com escrita só em teste (Mais Nítido)
 
 ---
 

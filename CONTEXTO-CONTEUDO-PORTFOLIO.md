@@ -50,7 +50,7 @@ Hero → Sobre → Grid (diferenciais) → Marcas & Produtos → Projetos
 | **Grid** | Como eu trabalho (6 diferenciais), não lista projetos |
 | **Marcas & Produtos** | Produtos **próprios** (FreelaGoApp, CoreNote): mostra iniciativa e ownership total |
 | **Projetos** | "Uma pequena seleção de projetos recentes": 4 cases de cliente |
-| **Experiência** | Empresas reais (Cognitiva/TechForge e Ezap), com trabalhos, aprendizados e resultados |
+| **Experiência** | Empresas reais (Cognitiva/TechForge, Mais Nítido e Ezap), com trabalhos, aprendizados e resultados |
 | **Certificações** | Formação contínua; home mostra as 3 destaques mais recentes |
 | **Princípios** | Decisões de engenharia, não buzzwords; home mostra 3 |
 | **Abordagem** | Processo em 3 fases: planejar, construir colaborando, entregar e evoluir |
@@ -129,6 +129,7 @@ Cada experiência tem: cargo, empresa, período, `desc` (uma frase), `summary`, 
 
 - Resultados em primeira pessoa e com verbo de ação ("Contribuí", "Reduzi", "Melhorei").
 - Usar números quando houver (ex.: SaaS com **60 mil usuários**).
+- Em trabalhos para clientes diretos (ex.: Mais Nítido), não citar nomes de pessoas, comunidades atendidas nem números de uso sem autorização; preferir "centenas de vínculos" a números exatos.
 
 Detalhes: [`docs/carreira/02-experiencia.md`](./docs/carreira/02-experiencia.md)
 

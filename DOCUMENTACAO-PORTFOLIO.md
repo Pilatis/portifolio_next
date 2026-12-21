@@ -94,6 +94,7 @@ Assets em `public/images/brands/{id}/`. CoreNote tem 9 mídias (capa + 8 telas);
 | ID | Cargo | Empresa | Período | Projetos relacionados |
 |----|-------|---------|---------|-----------------------|
 | `cognitiva` | Full Stack Developer | Cognitiva Brasil · TechForge | 12/2023 – atual | 3, 1, 4, 2 |
+| `maisnitido` | Freelance Developer · Technical Lead | Mais Nítido | 2026 – atual | — (sem card de projeto; stack sem ícones porque o site não tem ícone de Bubble) |
 | `ezap` | Front-End Developer Freelancer | Ezap Comunicação Integrada para Empresas | 01/2025 – 03/2025 | — |
 
 ### Certificações (`certifications`)

@@ -1,6 +1,8 @@
 # Projetos de cliente
 
-Todos os 4 cases foram feitos na **Cognitiva Brasil · TechForge** para clientes da empresa.
+## Pela Cognitiva Brasil · TechForge
+
+Os 4 cases do site foram feitos na Cognitiva para clientes da empresa.
 No portfólio aparecem com o badge "Associado a: Cognitiva Brasil".
 
 | Ordem no site | Projeto | O que é | Meu papel | Arquivo |
@@ -10,6 +12,12 @@ No portfólio aparecem com o badge "Associado a: Cognitiva Brasil".
 | 3º | **Voxa** | Orientação de carreira com IA | Front-End | [voxa.md](./voxa.md) |
 | 4º | **DR Insights** | Inteligência e análise de dados | Front-End | [dr-insights.md](./dr-insights.md) |
 
+## Freelance direto
+
+| Projeto | O que é | Meu papel | No site | Arquivo |
+|---------|---------|-----------|---------|---------|
+| **Mais Nítido** | SaaS de mentoria profissional para comunidades, em Bubble | Responsável técnico freelancer | Como experiência (sem card de projeto, pois ainda não há telas) | [mais-nitido.md](./mais-nitido.md) |
+
 ## O que cada case prova
 
 | Case | Competência principal demonstrada |
@@ -18,10 +26,11 @@ No portfólio aparecem com o badge "Associado a: Cognitiva Brasil".
 | Fotocord | Ownership de área crítica (pagamentos), segurança de dados e o melhor resultado com números (diagramação: −28% de páginas) |
 | Voxa | Front-End de produto com jornadas longas e IA |
 | DR Insights | Front-End de dados: visualização, mapa interativo, performance |
+| Mais Nítido | Responsabilidade técnica total, relação direta com cliente, migração em produção e segurança |
 
 ## Regras ao apresentar estes projetos
 
 - As mídias do portfólio são de **homologação** (ambiente de teste), não de produção.
 - Nomes, números e fluxos nas telas são fictícios ou anonimizados.
 - Não há link público para os produtos dos clientes.
-- Os códigos são privados: confirmar com a empresa antes de citar nomes de parceiros, mostrar telas novas ou publicar números.
+- Os códigos são privados: confirmar com a empresa ou cliente antes de citar nomes de parceiros, mostrar telas novas ou publicar números.
