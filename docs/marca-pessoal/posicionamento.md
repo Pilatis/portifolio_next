@@ -34,7 +34,7 @@ Desenvolvedor Full Stack que entrega **produto digital completo**: da regra de n
 
 1. Comecei no front-end com React e Next.js enquanto fazia o técnico, e entrei na Cognitiva/TechForge em 2023.
 2. Cresci para full stack assumindo regras de negócio, APIs em Spring Boot e integrações críticas (Banco Inter, gateway de pagamentos).
-3. No Fotocord assumi a área mais crítica do produto: o sistema de pagamentos inteiro.
+3. No Fotocord atuei nas quatro partes do sistema (app, API, backoffice e Python), com destaque em pagamentos e no algoritmo de diagramação.
 4. Hoje, além do trabalho em produção, construo meus próprios produtos (FreelaGoApp e CoreNote) e invisto em IA e Java.
 
 ## Pitch de 30 segundos

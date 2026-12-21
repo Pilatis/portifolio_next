@@ -13,6 +13,8 @@ Duas experiências registradas. A Ezap foi um freelance **em paralelo** à Cogni
 | **Local** | Brasil |
 | **Projetos relacionados** | Voxa, B2BHotel, DR Insights, Fotocord |
 
+**Destaque mais recente — Fotocord** (25/02/2026 a 15/05/2026 e 04/11/2026 até hoje): atuação full stack em app React Native, API NestJS, backoffice Next.js e serviço Python de diagramação. 120 commits na `dev`; pagamentos, Keycloak, criptografia de CPF/CNPJ, checkout, analytics e 53 grids novos de diagramação. Detalhes em [../projetos/fotocord.md](../projetos/fotocord.md).
+
 ### Resumo
 
 Atuo como Desenvolvedor Full Stack em produtos digitais **em produção** (web e mobile). Faço ownership de demandas do requisito à entrega: regras de negócio, APIs, interfaces e integrações. O trabalho inclui Java com Spring Boot, React, Next.js, TypeScript, PostgreSQL e práticas ágeis com Scrum, code review e Git.
@@ -54,7 +56,7 @@ Atuo como Desenvolvedor Full Stack em produtos digitais **em produção** (web e
 
 ### Stack usada
 
-Java · Spring Boot · Node.js · JavaScript · TypeScript · React · Next.js · React Native/Expo · HTML · CSS · PostgreSQL · SQL Server · Chakra UI · Tailwind CSS · Docker · Git
+Java · Spring Boot · Node.js · NestJS · Python (FastAPI, Celery) · JavaScript · TypeScript · React · Next.js · React Native/Expo · HTML · CSS · PostgreSQL · SQL Server · Prisma · Redis · Keycloak · Chakra UI · Tailwind CSS · Docker · Git
 
 ---
 

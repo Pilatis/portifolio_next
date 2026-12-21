@@ -61,6 +61,8 @@ Na raiz do repositório:
 | 06/2025 | Início de Engenharia de Software (Uniasselvi) |
 | 10/2025 – 01/2026 | Computação: Fundamentos (IFSUL), Liderança e Scrum (Uniasselvi) |
 | 02/2026 – 04/2026 | Inglês A2, Banco de Dados e Node.js (IFRS) |
+| 25/02/2026 – 15/05/2026 | **Fotocord**, primeiro período (pagamentos, Keycloak, checkout, backoffice) |
+| 04/11/2026 – atual | **Fotocord**, segundo período (diagramação, analytics, álbuns compartilhados) |
 | 04/2026 | Início de IA I e IA II (IFTM) |
 | 05/2026 | Google Cloud: GenAI e MLOps (3 badges) |
 | 11/2026 | OpenAI Academy (3 trilhas) e início do Java Completo (Udemy) |
@@ -76,4 +78,5 @@ Na raiz do repositório:
 - **Currículo PDF:** a descrição do trabalho de onboarding/vistorias veiculares aparece embaixo da Cognitiva, mas pertence à **Ezap**. Corrigir o PDF.
 - **Nível de inglês:** o currículo diz "Intermediário", a certificação é A2 (CEFR). Alinhar a forma de comunicar.
 - **Depoimentos:** `testimonials` em `data/index.ts` ainda é placeholder ("Michael Johnson"). Não está renderizado na home, mas o item "Depoimentos" segue no menu.
-- **Datas dos projetos de cliente:** registrar mês/ano de início e fim de cada um.
+- **Datas dos projetos de cliente:** Fotocord já tem datas; faltam B2BHotel, Voxa e DR Insights.
+- **Texto do Fotocord no site:** desatualizado em relação ao levantamento de 21/12/2026 (ver seção 10 de [projetos/fotocord.md](./projetos/fotocord.md)).

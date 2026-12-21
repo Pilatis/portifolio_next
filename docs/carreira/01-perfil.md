@@ -56,6 +56,7 @@ Não me vendo como "só front" nem "só back": o fio condutor é **entregar prod
 - **4 projetos de cliente** no portfólio (B2BHotel, Fotocord, Voxa, DR Insights).
 - **2 produtos próprios** (FreelaGoApp em construção, CoreNote publicado).
 - **19 certificações** registradas (3 em andamento).
+- **Fotocord:** 120 commits em 4 repositórios; 53 grids novos de diagramação, com −28% de páginas num álbum de teste de 250 fotos (simulação).
 - Evolução clara: **Front-End → Full Stack**, com ownership de áreas críticas (pagamentos no Fotocord, integração bancária no B2BHotel).
 
 Detalhes: [02-experiencia.md](./02-experiencia.md) · [../projetos/README.md](../projetos/README.md) · [../produtos-proprios/README.md](../produtos-proprios/README.md)

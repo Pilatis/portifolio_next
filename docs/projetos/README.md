@@ -6,7 +6,7 @@ No portfólio aparecem com o badge "Associado a: Cognitiva Brasil".
 | Ordem no site | Projeto | O que é | Meu papel | Arquivo |
 |---------------|---------|---------|-----------|---------|
 | 1º | **B2BHotel** | SaaS B2B para gestão de serviços em hotéis | Front-End → Full Stack | [b2bhotel.md](./b2bhotel.md) |
-| 2º | **Fotocord** | App mobile de fotolivros com checkout | Full Stack, dono dos pagamentos | [fotocord.md](./fotocord.md) |
+| 2º | **Fotocord** | App de fotolivros impressos (app, API, backoffice e diagramação) | Full Stack nas 4 partes, destaque em pagamentos | [fotocord.md](./fotocord.md) |
 | 3º | **Voxa** | Orientação de carreira com IA | Front-End | [voxa.md](./voxa.md) |
 | 4º | **DR Insights** | Inteligência e análise de dados | Front-End | [dr-insights.md](./dr-insights.md) |
 
@@ -15,7 +15,7 @@ No portfólio aparecem com o badge "Associado a: Cognitiva Brasil".
 | Case | Competência principal demonstrada |
 |------|-----------------------------------|
 | B2BHotel | Evolução para Full Stack, multi-perfil, regras de negócio, integração bancária |
-| Fotocord | Ownership de área crítica: pagamentos ponta a ponta, auth e comunicação |
+| Fotocord | Ownership de área crítica (pagamentos), segurança de dados e o melhor resultado com números (diagramação: −28% de páginas) |
 | Voxa | Front-End de produto com jornadas longas e IA |
 | DR Insights | Front-End de dados: visualização, mapa interativo, performance |
 
@@ -24,3 +24,4 @@ No portfólio aparecem com o badge "Associado a: Cognitiva Brasil".
 - As mídias do portfólio são de **homologação** (ambiente de teste), não de produção.
 - Nomes, números e fluxos nas telas são fictícios ou anonimizados.
 - Não há link público para os produtos dos clientes.
+- Os códigos são privados: confirmar com a empresa antes de citar nomes de parceiros, mostrar telas novas ou publicar números.

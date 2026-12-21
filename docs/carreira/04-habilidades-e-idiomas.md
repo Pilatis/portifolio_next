@@ -3,7 +3,7 @@
 ## Stack por área
 
 ### Linguagens
-JavaScript · TypeScript · Java · HTML · CSS · SQL
+JavaScript · TypeScript · Java · Python · HTML · CSS · SQL
 
 ### Front-end web
 - React.js, Next.js (App Router, SSR/SSG)
@@ -12,8 +12,10 @@ JavaScript · TypeScript · Java · HTML · CSS · SQL
 - Figma, design responsivo e acessibilidade
 
 ### Mobile
-- React Native com Expo (iOS e Android)
+- React Native com Expo (iOS e Android), builds com EAS
+- Zustand, styled-components, Reanimated
 - Expo Notifications (push)
+- Firebase Analytics / GA4 (funil de compra) e Sentry
 
 ### Desktop
 - Electron + React (CoreNote)
@@ -24,20 +26,27 @@ JavaScript · TypeScript · Java · HTML · CSS · SQL
 - APIs REST e GraphQL
 - Autenticação e autorização: Keycloak (OIDC/JWT), RBAC
 - Realtime: STOMP/WebSocket (FreelaGoApp)
+- Python: FastAPI, Celery, Redis (filas e tarefas assíncronas)
+
+### Processamento de imagem
+- Pillow, pyvips, OpenCV
+- Algoritmo de diagramação de fotolivros (Fotocord)
 
 ### Bancos de dados e persistência
 - PostgreSQL (principal), SQL Server, MongoDB, MySQL, SQLite
 - Prisma, JPA/Hibernate
 - Modelagem relacional, normalização, índices e otimização de consultas
+- Criptografia de dados sensíveis no banco com `pgcrypto` (AES-256), hash para busca e exibição mascarada
 
-### Integrações já feitas em produção
-- Pagamentos: gateway K8 Fintech (Fotocord), Asaas (FreelaGoApp), Banco Inter (B2BHotel)
-- PIX, boleto híbrido, cartão de crédito com tokenização, assinaturas recorrentes, webhooks e idempotência
-- E-mail transacional com Resend
+### Integrações já feitas
+- Pagamentos: banco parceiro com respostas cifradas em AES-128-CBC (Fotocord), Asaas (FreelaGoApp), Banco Inter (B2BHotel)
+- PIX, boleto, cartão de crédito com tokenização, assinaturas recorrentes, webhooks e expiração de cobrança
+- Frete dos Correios e cupons (Fotocord)
+- E-mail transacional e push
 - APIs de redes sociais e dados de mercado (DR Insights)
 
 ### DevOps e infraestrutura
-- Docker, CI/CD
+- Docker, Docker Compose, CI/CD (GitLab CI)
 - AWS (S3, EC2, Amplify Hosting)
 - Render, Vercel
 - Separação de ambientes (homologação e produção)
