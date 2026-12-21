@@ -83,7 +83,7 @@ Assets em `public/images/brands/{id}/`. CoreNote tem 9 mídias (capa + 8 telas);
 | ID | Nome | Stack (card) | Mídias | Cliente |
 |----|------|--------------|--------|---------|
 | 1 | B2BHotel | React, Next.js, TypeScript, Chakra UI, Git | 4 imagens | Cognitiva Brasil |
-| 2 | Fotocord | React, TypeScript, Docker, PostgreSQL, Git (detalhe: + Expo, NestJS, Node.js, Prisma) | 7 imagens + 2 vídeos | Cognitiva Brasil |
+| 2 | Fotocord | React, TypeScript, NestJS, PostgreSQL, Next.js (detalhe: + Expo, Node.js, Prisma, Keycloak, Docker) | 7 imagens + 2 vídeos | Cognitiva Brasil |
 | 3 | Voxa | React, Next.js, TypeScript, Chakra UI, Docker | 3 imagens + 1 vídeo | Cognitiva Brasil |
 | 4 | DR Insights | Next.js, React, TypeScript, Chakra UI, Java | 4 imagens | Cognitiva Brasil |
 

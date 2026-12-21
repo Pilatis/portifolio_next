@@ -198,15 +198,17 @@ Pode aparecer como contexto do sistema, mas **não** como trabalho meu:
 
 ---
 
-## 10. Divergências com o texto atual do site
+## 10. Texto publicado no site
 
-O case publicado em `data/translations.ts` foi escrito antes deste levantamento e precisa de revisão:
+Reescrito em 21/12/2026 (PT e EN) com base neste levantamento, na versão segura:
 
-| No site hoje | Situação real |
-|--------------|---------------|
-| Cita o gateway pelo nome ("K8 Fintech") | Nome do banco parceiro só com autorização |
-| "Sistema de pagamentos completo **em produção**" | Publicação do app não confirmada |
-| E-mails transacionais com **Resend** | A arquitetura atual usa outro provedor de e-mail |
-| Stack: React Native, NestJS, PostgreSQL, Prisma, Docker | Faltam Next.js (backoffice) e Python (FastAPI, Celery, Redis, diagramação) |
-| Não menciona diagramação, criptografia de CPF/CNPJ, analytics nem backoffice | São entregas minhas com destaque |
-| Destaca **assinaturas** | Recurso desligado no app hoje |
+- Banco parceiro **sem nome** (antes citava "K8 Fintech").
+- Sem afirmar "em produção".
+- Sem citar o provedor de e-mail antigo (Resend).
+- Inclui as quatro partes do sistema, criptografia de CPF/CNPJ, backoffice, analytics e diagramação com números, marcados como simulação.
+- Stack do card: React, TypeScript, NestJS, PostgreSQL, Next.js. Detalhe: + Expo, Node.js, Prisma, Keycloak, Docker.
+
+**Ainda pendente no site:**
+- A tela "Gestão de Assinatura" segue no carrossel, mas o recurso está desligado no app hoje.
+- Não há ícone de Python no site para a stack do serviço de diagramação.
+- Faltam telas novas (diagramação, prévia, backoffice) com conta e fotos fictícias.

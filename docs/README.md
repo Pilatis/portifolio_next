@@ -79,4 +79,4 @@ Na raiz do repositório:
 - **Nível de inglês:** o currículo diz "Intermediário", a certificação é A2 (CEFR). Alinhar a forma de comunicar.
 - **Depoimentos:** `testimonials` em `data/index.ts` ainda é placeholder ("Michael Johnson"). Não está renderizado na home, mas o item "Depoimentos" segue no menu.
 - **Datas dos projetos de cliente:** Fotocord já tem datas; faltam B2BHotel, Voxa e DR Insights.
-- **Texto do Fotocord no site:** desatualizado em relação ao levantamento de 21/12/2026 (ver seção 10 de [projetos/fotocord.md](./projetos/fotocord.md)).
+- **Fotocord no site:** texto atualizado em 21/12/2026; faltam telas novas e decidir sobre a tela de assinatura (ver seção 10 de [projetos/fotocord.md](./projetos/fotocord.md)).

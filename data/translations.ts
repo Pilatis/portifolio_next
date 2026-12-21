@@ -187,25 +187,23 @@ I actively contributed to product evolution alongside product, UX and engineerin
           ],
         },
         {
-          title: "Fotocord – Photo Book Creation App with Integrated Checkout",
-          des: "Mobile app for personalized photo books, with full order flow, authentication and integrated payments.",
-          fullDes: `I worked on Fotocord, a mobile app for creating personalized photo books: users assemble albums with their photos, pay in the app and receive the physical product.
+          title: "Fotocord – Printed Photo Book App with Integrated Checkout",
+          des: "App to create a photo book on your phone and receive it printed at home, with automatic page layout, integrated payments and an operations backoffice.",
+          fullDes: `Fotocord lets people create a photo book on their phone and receive it printed at home. The customer picks the photos, the system lays out the album, the customer reviews the preview, pays and the book goes to print and shipping.
 
-The project uses React Native (Expo) on the client and NestJS on the backend, with PostgreSQL, Prisma and Docker.
+The system has four parts: a React Native (Expo) app, a central NestJS API with PostgreSQL and Prisma, a Next.js backoffice for operations, and a Python service (FastAPI, Celery and Redis) that processes images and lays out the pages. I worked as a Full Stack Developer across all four.
 
-My main responsibility was the payments system end to end: integrating the backend with the K8 Fintech gateway and shaping the entire checkout flow. I implemented multiple methods—including PIX, hybrid boleto, credit card and subscriptions—covering charge creation, processing and reliable payment status updates.
+My main focus was payments: I integrated credit card, PIX, boleto and recurring subscriptions with the partner bank, from the API to the app screens. The bank returns encrypted responses, so I wrote the decryption layer, card tokenization, customer caching and the first version of the webhook, plus charge expiration and coupon rules inside the payment flow.
 
-The design includes state handling (pending, approved, error, expired), webhooks to stay in sync with the gateway and idempotency strategies to avoid duplicate charges. I also wired payments to orders so financial transactions stayed consistent with the purchase journey.
+On identity and data protection, I implemented authentication and user roles with Keycloak, email verification by code and password recovery. I also encrypted CPF/CNPJ in PostgreSQL with pgcrypto (AES-256), using a hash for lookup and masked display, and removed the plain-text column.
 
-I contributed to authentication and user management with Keycloak, covering sign-up, login and application security.
+In the app I built the checkout (order summary, address, payment method, PIX, boleto and card screens, and charge error handling) along with orders, "My plan", the notification center and push. I set up the backoffice foundation (login, protected routes, session and orders) and the coupon module.
 
-I also worked on communications: transactional email with Resend (account confirmation, password recovery) and push notifications with Expo Notifications, improving engagement and the overall experience.
-
-The project involved real product challenges: a robust checkout, integrations with external services, asynchronous state handling and a smooth experience across the full user journey.`,
+I also expanded the page layout algorithm: I measured where photos were being cropped, built a small row-and-column layout engine and added 53 new grids. On a 250-photo test album, the book went from 100 to 72 pages, average crop dropped from 2.3% to 0.3%, and photos cropped by more than 10% went from 20 to 1. Finally, I implemented purchase-funnel tracking with GA4, with a local queue that records each purchase exactly once, even when PIX or boleto is paid outside the app.`,
           practicalApplication:
-            "Implementation of a complete payments system in production, including integration with a financial gateway, multiple payment methods, webhooks for status updates and a direct link to the platform order flow.",
+            "Full stack delivery across app, API, backoffice and image processing: card, PIX, boleto and subscription payments with encrypted responses and webhooks, Keycloak authentication, encryption of personal documents in the database, mobile checkout and 53 new page layout grids.",
           impact:
-            "Ownership of one of the most critical parts of the product, ensuring the purchase journey worked end to end—supporting system reliability, user experience and operational viability of the app.",
+            "In a 250-photo test album, the new grids reduced the book from 100 to 72 pages (28% fewer) and photos with significant cropping from 20 to 1. On the purchase side, payment, identity and checkout became one consistent flow from order to confirmation. Layout figures come from simulations, not production measurements.",
           media: [
             { title: "User registration flow", description: "Full in-app account creation flow, including data entry steps and initial user validation." },
             { title: "Email verification", description: "Account confirmation screen with a code sent by email, validating the user and securing access to the platform." },
@@ -693,27 +691,25 @@ Editor TipTap (MD/TXT), auto-save, Command Palette e modo foco. Cofre: chave mes
           ],
         },
           {
-            title: "Fotocord – Aplicativo de Criação de Fotolivros com Checkout Integrado",
-            des: "Aplicativo mobile para criação de fotolivros personalizados, com fluxo completo de pedidos, autenticação e pagamentos integrados.",
-            fullDes: `Atuação no desenvolvimento do Fotocord, um aplicativo mobile voltado à criação de fotolivros personalizados, onde o usuário pode montar álbuns com suas fotos, realizar o pagamento diretamente pelo app e receber o produto físico.
-        
-        O projeto foi construído com React Native (Expo) no front-end e NestJS no backend, utilizando PostgreSQL, Prisma e Docker para estruturação da aplicação.
-        
-        Minha principal responsabilidade foi o desenvolvimento completo do sistema de pagamentos, integrando o backend a um gateway financeiro (K8 Fintech) e estruturando todo o fluxo de checkout da aplicação. Implementei suporte a múltiplos métodos de pagamento, incluindo PIX, boleto híbrido, cartão de crédito e assinaturas, garantindo a criação de cobranças, processamento e atualização de estados de pagamento de forma confiável.
-        
-        O sistema foi projetado com controle de estados (pendente, aprovado, erro, expirado), utilização de webhooks para sincronização com o gateway e estratégias de idempotência para evitar duplicidade de cobranças. Também atuei na conexão entre pagamentos e pedidos, garantindo consistência entre transações financeiras e o fluxo de compra do usuário.
-        
-        Além disso, contribuí diretamente na implementação da autenticação e gerenciamento de usuários utilizando Keycloak, integrando fluxos de cadastro, login e segurança da aplicação.
-        
-        Participei também da implementação de comunicação do sistema, incluindo envio de emails transacionais com Resend (confirmação de conta, recuperação de senha) e sistema de notificações push utilizando Expo Notifications, melhorando a experiência e o engajamento do usuário.
-        
-        O projeto envolveu desafios reais de produto, como construção de um checkout robusto, integração com serviços externos, tratamento de estados assíncronos e garantia de uma experiência fluida para o usuário em todas as etapas da jornada.`,
+            title: "Fotocord – App de Fotolivros Impressos com Checkout Integrado",
+            des: "App para criar um fotolivro no celular e recebê-lo impresso em casa, com diagramação automática, pagamentos integrados e backoffice de operação.",
+            fullDes: `O Fotocord permite criar um fotolivro no celular e recebê-lo impresso em casa. O cliente escolhe as fotos, o sistema diagrama o álbum, ele revisa a prévia, paga e o livro segue para a gráfica e a entrega.
+
+O sistema tem quatro partes: o app em React Native (Expo), a API central em NestJS com PostgreSQL e Prisma, o backoffice de operação em Next.js e um serviço em Python (FastAPI, Celery e Redis) que processa as imagens e monta as páginas. Atuei como Desenvolvedor Full Stack nas quatro.
+
+Meu principal foco foi pagamentos: integrei cartão, PIX, boleto e assinatura recorrente com o banco parceiro, da API até as telas do app. O banco devolve respostas cifradas, então escrevi a camada de decifragem, a tokenização de cartão, o cache de clientes e a primeira versão do webhook, além da expiração de cobrança e das regras de cupom dentro do pagamento.
+
+Em identidade e proteção de dados, implementei a autenticação e os papéis de usuário com Keycloak, a verificação de e-mail por código e a recuperação de senha. Também passei a guardar CPF/CNPJ cifrado no PostgreSQL com pgcrypto (AES-256), com hash para busca e exibição mascarada, e removi a coluna em texto puro.
+
+No app, construí o checkout (resumo do pedido, endereço, escolha de pagamento, telas de PIX, boleto e cartão e tratamento de erro de cobrança), além de pedidos, "Meu plano", central de notificações e push. No backoffice, montei a base (login, proteção de rotas, sessão e pedidos) e o módulo de cupons.
+
+Também ampliei o algoritmo de diagramação: medi onde as fotos eram cortadas, criei um mini motor de layout por linhas e colunas e adicionei 53 grids novos. Em um álbum de teste com 250 fotos, o livro passou de 100 para 72 páginas, o corte médio caiu de 2,3% para 0,3% e as fotos com corte acima de 10% foram de 20 para 1. Por fim, implementei a medição do funil de compra com GA4, com uma fila local que registra cada compra uma única vez, mesmo quando o PIX ou o boleto é pago fora do app.`,
         
             practicalApplication:
-              "Implementação de um sistema de pagamentos completo em produção, incluindo integração com gateway financeiro, processamento de múltiplos métodos de pagamento, uso de webhooks para atualização de estados e conexão direta com o fluxo de pedidos do sistema.",
+              "Atuação full stack em app, API, backoffice e processamento de imagem: pagamentos por cartão, PIX, boleto e assinatura com respostas cifradas e webhooks, autenticação com Keycloak, criptografia de documentos no banco, checkout mobile e 53 grids novos de diagramação.",
         
             impact:
-              "Atuação em uma das áreas mais críticas do produto, garantindo que o fluxo de compra funcionasse de ponta a ponta. Contribuiu diretamente para a confiabilidade do sistema, experiência do usuário e viabilidade operacional do aplicativo.",
+              "Em um álbum de teste com 250 fotos, os grids novos reduziram o livro de 100 para 72 páginas (28% a menos) e as fotos com corte relevante de 20 para 1. Na compra, pagamento, identidade e checkout passaram a formar um fluxo único e consistente, do pedido à confirmação. Os números de diagramação vêm de simulação, não de medições em produção.",
         
             media: [
               {
