@@ -8,6 +8,7 @@ import { useLanguage } from "@/context/LanguageContext";
 import { useIsDesktop } from "@/hooks/useIsDesktop";
 import { Button } from "./ui/MovingBorders";
 import { StackTooltip } from "./ui/StackTooltip";
+import { formatExperienceDuration } from "@/lib/formatExperienceDuration";
 import { cn } from "@/lib/utils";
 
 type ExpItemT = {
@@ -35,6 +36,7 @@ type ExpCardBodyProps = {
   title: string;
   company: string;
   period: string;
+  duration?: string | null;
   location?: string;
   desc: string;
   thumbnail?: string;
@@ -47,6 +49,7 @@ function ExpCardBody({
   title,
   company,
   period,
+  duration,
   location,
   desc,
   thumbnail,
@@ -71,6 +74,12 @@ function ExpCardBody({
           <h2 className="text-lg font-bold text-white sm:text-xl md:text-2xl">{title}</h2>
           <span className="text-xs font-medium uppercase tracking-wider text-purple sm:text-sm">
             {period}
+            {duration ? (
+              <span className="normal-case tracking-normal text-white-200/70">
+                {" "}
+                · {duration}
+              </span>
+            ) : null}
           </span>
         </div>
 
@@ -115,7 +124,7 @@ function ExpCardBody({
 }
 
 const Experience = () => {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const isDesktop = useIsDesktop();
   const experienceT = t("experience") as ExperienceT;
 
@@ -134,6 +143,7 @@ const Experience = () => {
             title: item?.title ?? card.title,
             company: item?.company ?? card.company,
             period: item?.period ?? card.period,
+            duration: formatExperienceDuration(card.startedAt, card.endedAt, lang),
             location: item?.location ?? card.location,
             desc: item?.desc ?? "",
             thumbnail: card.thumbnail,

@@ -50,7 +50,7 @@ Hero → Sobre → Grid (diferenciais) → Marcas & Produtos → Projetos
 | **Grid** | Como eu trabalho (6 diferenciais), não lista projetos |
 | **Marcas & Produtos** | Produtos **próprios** (FreelaGoApp, CoreNote): mostra iniciativa e ownership total |
 | **Projetos** | "Uma pequena seleção de projetos recentes": 4 cases da Cognitiva + Mais Nítido (freelance) |
-| **Experiência** | Empresas reais (Cognitiva/TechForge, Mais Nítido e Ezap), com trabalhos, aprendizados e resultados |
+| **Experiência** | Duas experiências: Desenvolvedor Full Stack (Cognitiva/TechForge, com o Mais Nítido entre os projetos) e Front-End freelancer (Ezap). Período com duração em anos e meses |
 | **Certificações** | Formação contínua; home mostra as 3 destaques mais recentes |
 | **Princípios** | Decisões de engenharia, não buzzwords; home mostra 3 |
 | **Abordagem** | Processo em 3 fases: planejar, construir colaborando, entregar e evoluir |

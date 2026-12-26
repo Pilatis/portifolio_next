@@ -1138,6 +1138,10 @@ export type WorkExperienceItem = {
   title: string;
   company: string;
   period: string;
+  /** Início em `YYYY-MM`, usado para calcular a duração. */
+  startedAt: string;
+  /** Fim em `YYYY-MM`. `null` = experiência atual. */
+  endedAt: string | null;
   location: string;
   thumbnail: string;
   iconLists: string[];
@@ -1151,6 +1155,8 @@ export const workExperience: WorkExperienceItem[] = [
     title: "Full Stack Developer",
     company: "Cognitiva Brasil · TechForge",
     period: "12/2023 a Atual",
+    startedAt: "2023-12",
+    endedAt: null,
     location: "Brasil",
     thumbnail: "/exp1.svg",
     iconLists: [
@@ -1171,23 +1177,15 @@ export const workExperience: WorkExperienceItem[] = [
       "/dock.svg",
       "/git.svg",
     ],
-    relatedProjectIds: [3, 1, 4, 2],
-  },
-  {
-    id: "maisnitido",
-    title: "Freelance Developer · Technical Lead",
-    company: "Mais Nítido",
-    period: "2026 a Atual",
-    location: "Brasil",
-    thumbnail: "/exp3.svg",
-    iconLists: [],
-    relatedProjectIds: [5],
+    relatedProjectIds: [3, 1, 5, 4, 2],
   },
   {
     id: "ezap",
     title: "Front-End Developer Freelancer",
     company: "Ezap Comunicação Integrada para Empresas",
     period: "01/2025 a 03/2025",
+    startedAt: "2025-01",
+    endedAt: "2025-03",
     location: "Brasil",
     thumbnail: "/exp2.svg",
     iconLists: ["/re.svg", "/ts.svg", "/git.svg", "/tail.svg"],

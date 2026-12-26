@@ -16,7 +16,7 @@ docs/
 ├── README.md                         ← você está aqui (índice)
 ├── carreira/
 │   ├── 01-perfil.md                  ← quem sou, contatos, resumo, posicionamento
-│   ├── 02-experiencia.md             ← Cognitiva/TechForge, Mais Nítido e Ezap
+│   ├── 02-experiencia.md             ← Cognitiva/TechForge (inclui Mais Nítido) e Ezap
 │   ├── 03-formacao.md                ← técnico (QI) e graduação (Uniasselvi)
 │   ├── 04-habilidades-e-idiomas.md   ← stack completa e idiomas
 │   └── 05-certificacoes.md           ← as 19 certificações, com detalhes

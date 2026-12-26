@@ -152,7 +152,7 @@ Sou o responsável técnico pela plataforma:
 ## No portfólio
 
 - **Card de projeto:** ID 5, terceiro na home (depois de B2BHotel e Fotocord). Capa: perfil do mentor.
-- **Experiência:** `/experience/maisnitido`, ligada ao projeto 5.
+- **Experiência:** o projeto aparece em `/experience/cognitiva`, dentro da experiência de Desenvolvedor Full Stack. Não há card próprio de "Desenvolvedor Freelancer".
 - **Telas (11),** todas com dados fictícios da "Comunidade Horizonte", em `public/maisnitido/`:
 
 | # | Tela | O que mostra |

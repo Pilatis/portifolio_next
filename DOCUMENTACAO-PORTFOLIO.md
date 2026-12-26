@@ -96,9 +96,10 @@ Assets em `public/images/brands/{id}/`. CoreNote tem 9 mídias (capa + 8 telas);
 
 | ID | Cargo | Empresa | Período | Projetos relacionados |
 |----|-------|---------|---------|-----------------------|
-| `cognitiva` | Full Stack Developer | Cognitiva Brasil · TechForge | 12/2023 – atual | 3, 1, 4, 2 |
-| `maisnitido` | Freelance Developer · Technical Lead | Mais Nítido | 2026 – atual | 5 |
+| `cognitiva` | Full Stack Developer | Cognitiva Brasil · TechForge | 12/2023 – atual | 3, 1, 5, 4, 2 |
 | `ezap` | Front-End Developer Freelancer | Ezap Comunicação Integrada para Empresas | 01/2025 – 03/2025 | — |
+
+Ao lado do período, o card e a página de detalhe mostram a duração em anos e meses, calculada a partir de `startedAt` e `endedAt` (`endedAt: null` usa o mês atual).
 
 ### Certificações (`certifications`)
 

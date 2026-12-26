@@ -1,6 +1,6 @@
 # Experiência profissional
 
-Três experiências registradas. Mais Nítido e Ezap são freelances **em paralelo** à Cognitiva.
+Duas experiências aparecem no site: Desenvolvedor Full Stack e Ezap. O Mais Nítido é freelance em paralelo, mas no site o projeto entra dentro da experiência de Full Stack, sem card próprio.
 
 ---
 

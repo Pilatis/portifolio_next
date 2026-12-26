@@ -14,6 +14,7 @@ import {
 } from "@/data";
 import { useLanguage } from "@/context/LanguageContext";
 import { StackTooltip } from "@/components/ui/StackTooltip";
+import { formatExperienceDuration } from "@/lib/formatExperienceDuration";
 import { cn } from "@/lib/utils";
 
 type WorkItem = { title: string; description: string };
@@ -104,6 +105,7 @@ export default function ExperienceDetailPage() {
   const title = itemT?.title ?? exp.title;
   const company = itemT?.company ?? exp.company;
   const period = itemT?.period ?? exp.period;
+  const duration = formatExperienceDuration(exp.startedAt, exp.endedAt, lang);
   const location = itemT?.location ?? exp.location;
   const summary = itemT?.summary ?? itemT?.desc ?? "";
   const works = itemT?.works ?? [];
@@ -160,6 +162,12 @@ export default function ExperienceDetailPage() {
               </h1>
               <span className="text-xs font-medium uppercase tracking-wider text-purple sm:text-sm">
                 {period}
+                {duration ? (
+                  <span className="normal-case tracking-normal text-white-200/70">
+                    {" "}
+                    · {duration}
+                  </span>
+                ) : null}
               </span>
             </div>
             <p className="mt-2 text-base text-white-200 md:text-lg">
