@@ -49,7 +49,7 @@ Hero → Sobre → Grid (diferenciais) → Marcas & Produtos → Projetos
 | **Sobre** | Humanizar (foto) e reforçar full stack com foco em qualidade |
 | **Grid** | Como eu trabalho (6 diferenciais), não lista projetos |
 | **Marcas & Produtos** | Produtos **próprios** (FreelaGoApp, CoreNote): mostra iniciativa e ownership total |
-| **Projetos** | "Uma pequena seleção de projetos recentes": 4 cases de cliente |
+| **Projetos** | "Uma pequena seleção de projetos recentes": 4 cases da Cognitiva + Mais Nítido (freelance) |
 | **Experiência** | Empresas reais (Cognitiva/TechForge, Mais Nítido e Ezap), com trabalhos, aprendizados e resultados |
 | **Certificações** | Formação contínua; home mostra as 3 destaques mais recentes |
 | **Princípios** | Decisões de engenharia, não buzzwords; home mostra 3 |
@@ -98,6 +98,9 @@ Evitar lista seca de tecnologias como narrativa. Privilegiar **responsabilidade,
 | 2º | 2 | Fotocord | Full Stack, dono dos pagamentos | [`docs/projetos/fotocord.md`](./docs/projetos/fotocord.md) |
 | 3º | 3 | Voxa | Front-End | [`docs/projetos/voxa.md`](./docs/projetos/voxa.md) |
 | 4º | 4 | DR Insights | Front-End | [`docs/projetos/dr-insights.md`](./docs/projetos/dr-insights.md) |
+| 3º na home | 5 | Mais Nítido | Responsável técnico freelancer | [`docs/projetos/mais-nitido.md`](./docs/projetos/mais-nitido.md) |
+
+Na home, a ordem é B2BHotel → Fotocord → Mais Nítido → Voxa → DR Insights.
 
 ---
 

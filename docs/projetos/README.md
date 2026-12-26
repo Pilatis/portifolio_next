@@ -16,7 +16,7 @@ No portfólio aparecem com o badge "Associado a: Cognitiva Brasil".
 
 | Projeto | O que é | Meu papel | No site | Arquivo |
 |---------|---------|-----------|---------|---------|
-| **Mais Nítido** | SaaS de mentoria profissional para comunidades, em Bubble | Responsável técnico freelancer | Como experiência (sem card de projeto, pois ainda não há telas) | [mais-nitido.md](./mais-nitido.md) |
+| **Mais Nítido** | SaaS de mentoria profissional para comunidades, em Bubble | Responsável técnico freelancer | Card de projeto (ID 5, 3º na home) com 11 telas fictícias + experiência própria | [mais-nitido.md](./mais-nitido.md) |
 
 ## O que cada case prova
 

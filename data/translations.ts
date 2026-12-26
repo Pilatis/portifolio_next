@@ -255,6 +255,34 @@ The project involved challenges such as multi-profile access control, complex op
             { title: "Provider Calendar – Calendar", description: "Custom calendar for commitments, hiring processes and provider availability." },
           ],
         },
+        {
+          title: "Mais Nítido – Mentoring SaaS for Communities and Companies",
+          des: "Professional mentoring SaaS that connects mentees and mentors inside communities, with scheduling, video calls, reviews, credits and HR analytics.",
+          fullDes: `Mais Nítido is a professional mentoring SaaS for communities and companies. It connects people looking for growth with mentors from their own community and handles the whole journey: search, scheduling, video call, two-way review and session payment. HR and admins get indicators on usage and on what the community is asking for.
+
+The platform is built on Bubble, with 77 backend workflows, 42 data types and integrations with Asaas (card and PIX payments), Whereby (video rooms and transcription), Google Calendar, SendGrid and Microsoft Clarity. There are four profiles: mentee, mentor, HR (always tied to a single community) and Admin, the only global role.
+
+I work as a freelance technical lead, owning auditing, architecture, implementation, data migration, security, documentation and deployment. Everything is built in the test environment first and only goes to production after client approval, with a savepoint before every structural change. Every week I send a non-technical report and run a meeting with screenshots and clickable prototypes.
+
+Recent deliveries include group mentoring sessions with invite links, two-way reviews with locked scores, per-session pricing set by each mentor, a new payout flow for mentors with invoice and status tracking, and tracking of mentoring demand with no matching mentor. The most delicate work was migrating the knowledge taxonomy to a per-community model in production, and hardening privacy and the payment webhook in an app already in use, without breaking the HR and Admin screens.`,
+          practicalApplication:
+            "Full technical ownership of a production Bubble platform: per-community taxonomy migrated automatically with a run-once lock and per-record backup, privacy rules on cards, payments and memberships, a payment webhook that credits only once and only when the amount matches the server-side price, and new features for mentees, mentors, HR and Admin.",
+          impact:
+            "The taxonomy migration ran in production across hundreds of community memberships with no failures and no manual intervention. Sensitive data stopped leaking in exports and API configuration, and the client gained a predictable delivery rhythm, with 12 major deliveries in about two months.",
+          media: [
+            { title: "Sign-up with profile choice", description: "The person chooses whether they will receive or offer mentoring and enters the community code. Every account is tied to a community from the start, so each company only sees its own people." },
+            { title: "Mentor search", description: "Mentees search for mentors in their community by name or by knowledge area. Next to it is Direct Connection, the smart match that suggests mentors based on the need described." },
+            { title: "Mentor profile", description: "Background, headline, social links, areas of expertise with proficiency level, interests and behavioral profile. Email, phone and birth date are visible only to the person and to the community administration." },
+            { title: "Upcoming and group sessions", description: "Mentees follow their scheduled sessions. In group sessions they invite up to 10 people from the community and share an invite link that expires in 48 hours." },
+            { title: "Two-way reviews", description: "After the session, mentee and mentor review each other with a score and a comment. Once submitted, the score no longer changes, which keeps each mentor's average reliable." },
+            { title: "Mentor sessions", description: "Mentors see their upcoming sessions, with each mentee's behavioral profile, and can cancel when needed." },
+            { title: "Mentor wallet", description: "Shows the balance, credits received and credits already withdrawn. Payouts are requested per session, with an invoice and status tracking until payment." },
+            { title: "Participant management (HR)", description: "HR tracks every participant in the community: role, job title, sign-up status and number of sessions. The list can be filtered, edited and exported as CSV." },
+            { title: "Community analytics (HR)", description: "Scheduled and completed sessions, mentors, new and total mentees, most common knowledge areas, engagement rankings and the overall review average." },
+            { title: "Completed sessions", description: "History of completed sessions, with a period filter and a shortcut to each session's reviews." },
+            { title: "Admin area", description: "The global view of the platform: communities, mentors, demand, taxonomy, credits, payments and the video call center, opened per community." },
+          ],
+        },
       ],
     },
     certifications: {
@@ -836,6 +864,34 @@ Um dos destaques do projeto foi a implementação de um mapa interativo, que exi
             { title: "Gestão de Vagas – Controle Operacional", description: "Interface de gerenciamento de vagas com filtros avançados, permitindo organização e acompanhamento completo das oportunidades publicadas." },
             { title: "Dashboard do Prestador – Oportunidades", description: "Tela inicial do prestador com exibição personalizada de vagas conforme filtros e localização, priorizando relevância." },
             { title: "Agenda do Prestador – Calendário", description: "Calendário customizado para visualização de compromissos, processos seletivos e disponibilidade do profissional." },
+          ],
+        },
+        {
+          title: "Mais Nítido – Plataforma SaaS de Mentoria para Comunidades e Empresas",
+          des: "Plataforma SaaS de mentoria profissional que conecta mentorados e mentores dentro de comunidades, com agendamento, videochamada, avaliação, créditos e analytics para RH.",
+          fullDes: `O Mais Nítido é uma plataforma SaaS de mentoria profissional para comunidades e empresas. Ela conecta quem busca desenvolvimento a mentores da própria comunidade e cuida da jornada inteira: busca, agendamento, videochamada, avaliação nos dois sentidos e pagamento da sessão. O RH e a administração acompanham indicadores de uso e das demandas da comunidade.
+
+A plataforma é construída em Bubble, com 77 backend workflows, 42 tipos de dados e integrações com Asaas (pagamentos por cartão e PIX), Whereby (salas de vídeo e transcrição), Google Calendar, SendGrid e Microsoft Clarity. São quatro perfis: mentorado, mentor, RH (sempre ligado a uma única comunidade) e Admin, o único papel global.
+
+Atuo como desenvolvedor freelancer e responsável técnico, cuidando de auditoria, arquitetura, implementação, migração de dados, segurança, documentação e deploy. Tudo é feito primeiro no ambiente de teste e só vai para produção com aprovação dos clientes, com savepoint antes de cada mudança estrutural. Toda semana envio um relatório em linguagem não técnica e conduzo uma reunião com prints e protótipos clicáveis.
+
+Entre as entregas recentes estão as mentorias coletivas com link de convite, a avaliação nos dois sentidos com nota travada, o valor da sessão definido por cada mentor, um novo fluxo de resgate para mentores com nota fiscal e acompanhamento de status, e o registro de demandas sem mentor. O trabalho mais delicado foi migrar a taxonomia de conhecimentos para um modelo por comunidade em produção, e endurecer a privacidade e o webhook de pagamentos num app já em uso, sem quebrar as telas de RH e Admin.`,
+          practicalApplication:
+            "Responsabilidade técnica total de uma plataforma Bubble em produção: taxonomia por comunidade migrada de forma automatizada com trava de execução única e backup por vínculo, privacy rules em cartões, pagamentos e vínculos, webhook de pagamento que credita uma única vez e só quando o valor confere com o preço calculado no servidor, e novas funcionalidades para mentorado, mentor, RH e Admin.",
+          impact:
+            "A migração de taxonomia rodou em produção em centenas de vínculos, sem falhas e sem intervenção manual. Dados sensíveis deixaram de vazar em exportações e na configuração de API, e o cliente ganhou um ritmo de entrega previsível, com 12 grandes entregas em cerca de dois meses.",
+          media: [
+            { title: "Cadastro com escolha de perfil", description: "A pessoa escolhe se vai receber ou oferecer mentorias e digita o código da comunidade. Toda conta já nasce ligada a uma comunidade, o que garante que cada empresa veja só a sua base." },
+            { title: "Busca de mentores", description: "O mentorado busca mentores da sua comunidade por nome ou por conhecimento. Ao lado fica a Conexão Direta, o match inteligente que sugere mentores pela necessidade descrita." },
+            { title: "Perfil do mentor", description: "O perfil reúne a trajetória, a frase de apresentação, as redes sociais, as áreas de atuação com nível de domínio, os interesses e o perfil comportamental. E-mail, telefone e data de nascimento só aparecem para a própria pessoa e para a administração." },
+            { title: "Próximas mentorias e mentoria coletiva", description: "O mentorado acompanha as sessões agendadas. Nas coletivas, ele convida até 10 pessoas da comunidade e compartilha um link de convite que expira em 48 horas." },
+            { title: "Avaliação nos dois sentidos", description: "Depois da sessão, mentorado e mentor se avaliam com nota e comentário. Depois de enviada, a nota não muda mais, e isso deixa a média de cada mentor confiável." },
+            { title: "Mentorias do mentor", description: "O mentor vê as próximas sessões, com o perfil comportamental de cada mentorado, e pode cancelar quando precisa." },
+            { title: "Carteira do mentor", description: "Mostra o saldo, os créditos recebidos e os já resgatados. O resgate é feito por sessão, com emissão de nota fiscal e acompanhamento do status até o pagamento." },
+            { title: "Gestão de participantes (RH)", description: "O RH acompanha todos os participantes da comunidade: papel, cargo, status do cadastro e número de mentorias. Dá para filtrar, editar e exportar em CSV." },
+            { title: "Analytics da comunidade (RH)", description: "O painel mostra mentorias agendadas e realizadas, mentores, mentorados novos e acumulados, conhecimentos mais presentes, rankings de engajamento e a média geral das avaliações." },
+            { title: "Mentorias executadas", description: "É o histórico das sessões realizadas, com filtro de período e atalho para ver as avaliações de cada uma." },
+            { title: "Área do Admin", description: "É a visão global da Mais Nítido: comunidades, mentores, demandas, taxonomia, créditos, pagamentos e a central de chamadas por vídeo, que é escolhida por comunidade." },
           ],
         },
       ],

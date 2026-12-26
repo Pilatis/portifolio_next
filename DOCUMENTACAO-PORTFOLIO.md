@@ -58,7 +58,7 @@ A partir do Grid, as seções são carregadas com `next/dynamic` e mostram `Sect
 - **Sobre:** texto + foto (`/Foto Profissional - 2.PNG`), `MovingBorder`; versão curta (`about.short`) e completa (`about.paragraphs`).
 - **Grid:** 6 cards; `visibleIn` define o que aparece em cada modo (recrutador vê 3).
 - **Marcas & Produtos:** card com logo, tagline, status ("Ao vivo" / "Em construção"), capa/carrossel, stack (até 5), plataformas e CTAs "Abrir site" e "Ver detalhes".
-- **Projetos:** capa, título, descrição curta, até 5 ícones de stack com tooltip (`STACK_LABELS`), "Ver projeto". Ordem: `HOME_PROJECT_IDS = [1, 2, 3, 4]`.
+- **Projetos:** capa, título, descrição curta, até 5 ícones de stack com tooltip (`STACK_LABELS`), "Ver projeto". Ordem: `HOME_PROJECT_IDS = [1, 2, 5, 3, 4]`.
 - **Experiência:** cards com cargo, empresa, período, frase-resumo e stack; detalhe com resumo, trabalhos, aprendizados, resultados e projetos relacionados.
 - **Certificações:** home mostra as 3 `featured` mais recentes; página completa com busca e filtro por categoria. Período em MM/AAAA; `issuedAt: null` = "Em andamento".
 - **Princípios:** home mostra os `featured` (3); página completa com os 9.
@@ -86,15 +86,18 @@ Assets em `public/images/brands/{id}/`. CoreNote tem 9 mídias (capa + 8 telas);
 | 2 | Fotocord | React, TypeScript, NestJS, PostgreSQL, Next.js (detalhe: + Expo, Node.js, Prisma, Keycloak, Docker) | 7 imagens + 2 vídeos | Cognitiva Brasil |
 | 3 | Voxa | React, Next.js, TypeScript, Chakra UI, Docker | 3 imagens + 1 vídeo | Cognitiva Brasil |
 | 4 | DR Insights | Next.js, React, TypeScript, Chakra UI, Java | 4 imagens | Cognitiva Brasil |
+| 5 | Mais Nítido | Sem ícones (Bubble; stack descrita no texto) | 11 imagens (`public/maisnitido/`) | Mais Nítido (freelance), sem logo |
 
-> **Atenção:** em `translations.ts`, `projects.items` está na ordem Voxa, Fotocord, DR Insights, B2BHotel. O mapeamento para os IDs fica em `PROJECT_TRANSLATION_ITEM_INDEX` (`data/index.ts`). Ao adicionar projeto, atualizar esse mapa.
+**Ordem na home:** `HOME_PROJECT_IDS = [1, 2, 5, 3, 4]` (B2BHotel, Fotocord, Mais Nítido, Voxa, DR Insights). No modo Recrutador a home mostra só os IDs 1 e 2.
+
+> **Atenção:** em `translations.ts`, `projects.items` está na ordem Voxa, Fotocord, DR Insights, B2BHotel, Mais Nítido. O mapeamento para os IDs fica em `PROJECT_TRANSLATION_ITEM_INDEX` (`data/index.ts`). Ao adicionar projeto, atualizar esse mapa.
 
 ### Experiências (`workExperience`)
 
 | ID | Cargo | Empresa | Período | Projetos relacionados |
 |----|-------|---------|---------|-----------------------|
 | `cognitiva` | Full Stack Developer | Cognitiva Brasil · TechForge | 12/2023 – atual | 3, 1, 4, 2 |
-| `maisnitido` | Freelance Developer · Technical Lead | Mais Nítido | 2026 – atual | — (sem card de projeto; stack sem ícones porque o site não tem ícone de Bubble) |
+| `maisnitido` | Freelance Developer · Technical Lead | Mais Nítido | 2026 – atual | 5 |
 | `ezap` | Front-End Developer Freelancer | Ezap Comunicação Integrada para Empresas | 01/2025 – 03/2025 | — |
 
 ### Certificações (`certifications`)

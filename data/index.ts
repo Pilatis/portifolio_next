@@ -821,8 +821,8 @@ export const certifications: Certification[] = [
   },
 ];
 
-/** Ordem na home: B2B → Fotocord → Voxa → DR Insights */
-export const HOME_PROJECT_IDS = [1, 2, 3, 4] as const;
+/** Ordem na home: B2B → Fotocord → Mais Nítido → Voxa → DR Insights */
+export const HOME_PROJECT_IDS = [1, 2, 5, 3, 4] as const;
 
 export function getProjectsByIds(ids: readonly number[] | number[]) {
   return ids
@@ -830,12 +830,13 @@ export function getProjectsByIds(ids: readonly number[] | number[]) {
     .filter((p): p is Project => p != null);
 }
 
-/** Índice em translations.projects.items até alinhar com ids 1–4 */
+/** Índice em translations.projects.items até alinhar com os ids */
 const PROJECT_TRANSLATION_ITEM_INDEX: Record<number, number> = {
   1: 3,
   2: 1,
   3: 0,
   4: 2,
+  5: 4,
 };
 
 export function getProjectTranslationItem<T>(
@@ -927,6 +928,28 @@ export const projects: Project[] = [
     ],
     clientName: "Cognitiva Brasil",
     clientLogo: "/cognitiva_brasil_tecnologias_educacionais_logo.jpg",
+  },
+  {
+    id: 5,
+    title: "Mais Nítido – Plataforma SaaS de Mentoria para Comunidades e Empresas",
+    des: "Plataforma SaaS de mentoria profissional que conecta mentorados e mentores dentro de comunidades, com agendamento, videochamada, avaliação, créditos e analytics para RH.",
+    img: "/maisnitido/03-perfil-do-mentor.png",
+    iconLists: [],
+    link: "",
+    media: [
+      { src: "/maisnitido/01-cadastro-escolha-de-perfil.png", type: "image" as const },
+      { src: "/maisnitido/02-busca-de-mentores.png", type: "image" as const },
+      { src: "/maisnitido/03-perfil-do-mentor.png", type: "image" as const },
+      { src: "/maisnitido/04-proximas-mentorias-e-coletiva.png", type: "image" as const },
+      { src: "/maisnitido/05-mentorias-avaliadas.png", type: "image" as const },
+      { src: "/maisnitido/06-agenda-do-mentor.png", type: "image" as const },
+      { src: "/maisnitido/07-carteira-do-mentor.png", type: "image" as const },
+      { src: "/maisnitido/08-rh-participantes.png", type: "image" as const },
+      { src: "/maisnitido/09-rh-analytics.png", type: "image" as const },
+      { src: "/maisnitido/10-rh-mentorias-executadas.png", type: "image" as const },
+      { src: "/maisnitido/11-admin-area-e-central-de-chamadas.png", type: "image" as const },
+    ],
+    clientName: "Mais Nítido (freelance)",
   },
   // {
   //   id: 3,
@@ -1158,6 +1181,7 @@ export const workExperience: WorkExperienceItem[] = [
     location: "Brasil",
     thumbnail: "/exp3.svg",
     iconLists: [],
+    relatedProjectIds: [5],
   },
   {
     id: "ezap",

@@ -149,6 +149,32 @@ Sou o responsável técnico pela plataforma:
 
 ---
 
+## No portfólio
+
+- **Card de projeto:** ID 5, terceiro na home (depois de B2BHotel e Fotocord). Capa: perfil do mentor.
+- **Experiência:** `/experience/maisnitido`, ligada ao projeto 5.
+- **Telas (11),** todas com dados fictícios da "Comunidade Horizonte", em `public/maisnitido/`:
+
+| # | Tela | O que mostra |
+|---|------|--------------|
+| 1 | Cadastro com escolha de perfil | Receber ou oferecer mentorias + código da comunidade; toda conta nasce ligada a uma comunidade |
+| 2 | Busca de mentores | Busca por nome ou conhecimento + Conexão Direta (match inteligente) |
+| 3 | Perfil do mentor | Trajetória, frase, redes, áreas com nível, interesses e perfil comportamental; dados pessoais só para a pessoa e a administração |
+| 4 | Próximas mentorias e coletiva | Sessões agendadas; coletiva com até 10 convidados e link que expira em 48h |
+| 5 | Avaliação nos dois sentidos | Nota e comentário dos dois lados; nota travada depois de enviada |
+| 6 | Mentorias do mentor | Próximas sessões com o perfil comportamental do mentorado e opção de cancelar |
+| 7 | Carteira do mentor | Saldo, créditos recebidos e resgatados; resgate por sessão com nota fiscal |
+| 8 | Gestão de participantes (RH) | Papel, cargo, status e número de mentorias; filtro, edição e CSV |
+| 9 | Analytics da comunidade (RH) | Mentorias, mentores, mentorados, conhecimentos, rankings e média de avaliações |
+| 10 | Mentorias executadas | Histórico com filtro de período e atalho para as avaliações |
+| 11 | Área do Admin | Visão global e central de chamadas por comunidade |
+
+**Telas que ficaram de fora:** controle de chamadas (vazio, porque as mentorias fictícias não têm sala de vídeo), central de chamadas com comunidade selecionada e a lista de mentores externos do RH.
+
+**Stack no site:** sem ícones, porque o site não tem ícone de Bubble; a stack está descrita no texto.
+
+---
+
 ## Cuidados antes de publicar mais detalhes
 
 - Confirmar com os clientes se pode citar o nome da plataforma, o nome da comunidade principal e números de uso.

@@ -81,5 +81,5 @@ Na raiz do repositório:
 - **Nível de inglês:** o currículo diz "Intermediário", a certificação é A2 (CEFR). Alinhar a forma de comunicar.
 - **Depoimentos:** `testimonials` em `data/index.ts` ainda é placeholder ("Michael Johnson"). Não está renderizado na home, mas o item "Depoimentos" segue no menu.
 - **Datas dos projetos de cliente:** Fotocord já tem datas; faltam B2BHotel, Voxa e DR Insights, e o mês de início do Mais Nítido.
-- **Mais Nítido no site:** entra só como experiência; falta autorização dos clientes para citar comunidade e números de uso, e faltam telas fictícias para virar card de projeto.
+- **Mais Nítido no site:** já tem card de projeto com 11 telas fictícias; falta autorização dos clientes para citar a comunidade real e números de uso.
 - **Fotocord no site:** texto atualizado em 21/12/2026; faltam telas novas e decidir sobre a tela de assinatura (ver seção 10 de [projetos/fotocord.md](./projetos/fotocord.md)).
