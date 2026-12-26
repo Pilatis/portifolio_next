@@ -1,19 +1,33 @@
 # Experiência profissional
 
-Duas experiências aparecem no site: Desenvolvedor Full Stack e Ezap. O Mais Nítido é freelance em paralelo, mas no site o projeto entra dentro da experiência de Full Stack, sem card próprio.
+No site há **duas** experiências: Desenvolvedor Full Stack e Ezap. A duração aparece ao lado da data, em anos e meses.
+
+O Mais Nítido é freelance em paralelo. No site ele **não** tem card de experiência: o projeto entra dentro da experiência de Full Stack.
+
+O LinkedIn conta a mesma trajetória de outro jeito: a Cognitiva aparece em dois cargos. Detalhes em [06-linkedin.md](./06-linkedin.md).
+
+| Onde | Cognitiva | Ezap | Mais Nítido |
+|------|-----------|------|-------------|
+| **Site** | Um card: Full Stack, 12/2023 – atual | Front-End Freelancer, 01/2025 – 03/2025 | Só como projeto, ligado a `/experience/cognitiva` |
+| **LinkedIn** | Front-end 12/2023 – 01/2026; Full Stack 01/2026 – atual | Front-end, 01/2025 – 03/2025 | Projeto "Plataforma B2B de Mentorias e Comunidades", 05/2026 – atual, sem o nome do produto |
+
+> Decisão atual do site: manter um único card de Full Stack desde 12/2023. A divisão de cargos do LinkedIn fica registrada aqui até haver decisão de espelhá-la no portfólio.
 
 ---
 
 ## 1. Cognitiva Brasil · TechForge
 
-| Campo | Valor |
-|-------|-------|
-| **Cargo** | Desenvolvedor Full Stack |
-| **Período** | 12/2023 – atual |
-| **Local** | Brasil |
-| **Projetos relacionados** | Voxa, B2BHotel, DR Insights, Fotocord |
+| Campo | Site | LinkedIn |
+|-------|------|----------|
+| **Cargo** | Desenvolvedor Full Stack | Front-end Developer, depois Full Stack Developer |
+| **Período** | 12/2023 – atual | Front-end: 12/2023 – 01/2026. Full Stack: 01/2026 – atual |
+| **Local** | Brasil | Front-end: Porto Alegre. Full Stack: Rio Grande do Sul |
+| **Empresa no texto** | Cognitiva Brasil · TechForge | Só Cognitiva Brasil |
+| **Projetos no site** | Voxa, B2BHotel, Mais Nítido, DR Insights, Fotocord | Cases datados: DR Insights, Voxa, B2BHotel. Fotocord não está no LinkedIn |
 
 **Destaque mais recente — Fotocord** (25/02/2026 a 15/05/2026 e 04/11/2026 até hoje): atuação full stack em app React Native, API NestJS, backoffice Next.js e serviço Python de diagramação. 120 commits na `dev`; pagamentos, Keycloak, criptografia de CPF/CNPJ, checkout, analytics e 53 grids novos de diagramação. Detalhes em [../projetos/fotocord.md](../projetos/fotocord.md).
+
+**Em paralelo — Mais Nítido** (LinkedIn: 05/2026 – atual): responsabilidade técnica de um SaaS de mentoria em Bubble. No site o projeto aparece nesta experiência, sem cargo próprio. Detalhes em [../projetos/mais-nitido.md](../projetos/mais-nitido.md).
 
 ### Resumo
 
@@ -27,7 +41,13 @@ Atuo como Desenvolvedor Full Stack em produtos digitais **em produção** (web e
 2. **APIs e arquitetura em camadas** — APIs com Java e Spring Boot, camadas de serviço, modelagem de dados e integração com PostgreSQL e serviços externos.
 3. **Interfaces web em produção** — React, Next.js e TypeScript sobre APIs REST, com estados, tratamento de erros e experiência de uso estável.
 4. **Fluxos financeiros e críticos** — pagamentos, estados transacionais e operações assíncronas em sistemas que exigem confiabilidade.
-5. **Produtos do portfólio** — entregas em Voxa, B2BHotel, DR Insights e Fotocord para clientes da Cognitiva.
+5. **Produtos do portfólio** — entregas em Voxa, B2BHotel, DR Insights e Fotocord para clientes da Cognitiva, e responsabilidade técnica do Mais Nítido.
+
+### O que o LinkedIn acrescenta
+
+- No cargo Full Stack: Gradle, Docker, React Native e projetos de dados (dashboards, tabelas, gráficos e mapas).
+- No cargo Front-end: REST e GraphQL, Figma, e o mesmo tipo de interface de dados.
+- Os dois textos do LinkedIn citam Jest, React Testing Library, Git e colaboração com Produto, UX/UI e Engenharia.
 
 ### Responsabilidades (versão currículo)
 
@@ -58,22 +78,25 @@ Atuo como Desenvolvedor Full Stack em produtos digitais **em produção** (web e
 
 Java · Spring Boot · Node.js · NestJS · Python (FastAPI, Celery) · JavaScript · TypeScript · React · Next.js · React Native/Expo · HTML · CSS · PostgreSQL · SQL Server · Prisma · Redis · Keycloak · Chakra UI · Tailwind CSS · Docker · Git
 
+O LinkedIn também cita **Gradle** no cargo Full Stack.
+
 ---
 
-## 2. Mais Nítido
+## 2. Mais Nítido — freelance, sem card de experiência
 
 | Campo | Valor |
 |-------|-------|
-| **Cargo** | Desenvolvedor Freelancer · Responsável Técnico |
-| **Período** | 2026 – atual (confirmar mês de início) |
-| **Local** | Brasil (remoto) |
-| **Detalhes do projeto** | [../projetos/mais-nitido.md](../projetos/mais-nitido.md) |
+| **Como aparece no site** | Projeto dentro da experiência de Full Stack. Sem card "Desenvolvedor Freelancer" |
+| **Papel real** | Responsável técnico, contrato freelance direto, fora da Cognitiva |
+| **Período** | LinkedIn: 05/2026 – atual. Entregas mais intensas de 10/2026 a 12/2026 |
+| **Local** | Remoto |
+| **Detalhes** | [../projetos/mais-nitido.md](../projetos/mais-nitido.md) |
 
 ### Resumo
 
 Responsável técnico, como freelancer, por uma plataforma SaaS de mentoria profissional para comunidades e empresas, construída em Bubble. Cuido de auditoria, arquitetura, implementação, migração de dados, segurança, documentação e deploy, com relatórios e reuniões semanais com os clientes.
 
-**Frase curta (card do site):** responsável técnico de uma plataforma SaaS de mentoria em Bubble, com pagamentos, videochamadas, agenda e analytics para RH, do levantamento ao deploy.
+No LinkedIn o projeto se chama **"Plataforma B2B de Mentorias e Comunidades | Bubble"** e o texto cita comunidades, mentores, mentorados, e-mails, Google Calendar e Asaas. Não usa o nome Mais Nítido.
 
 ### Trabalhos realizados
 
@@ -106,18 +129,28 @@ Bubble (backend workflows, API Connector, privacy rules) · Asaas · Whereby · 
 
 ## 3. Ezap Comunicação Integrada para Empresas
 
-| Campo | Valor |
-|-------|-------|
-| **Cargo** | Desenvolvedor Front-End Freelancer |
-| **Período** | 01/2025 – 03/2025 |
-| **Local** | Brasil |
-| **Contexto** | Plataforma de gestão de vistorias veiculares |
+| Campo | Site | LinkedIn |
+|-------|------|----------|
+| **Cargo** | Desenvolvedor Front-End Freelancer | Front-end Developer |
+| **Período** | 01/2025 – 03/2025 | 01/2025 – 03/2025 |
+| **Duração** | 3 meses (janeiro, fevereiro e março) | 2 meses |
+| **Local** | Brasil | Porto Alegre |
+| **Contexto** | Plataforma de gestão de vistorias veiculares | O mesmo |
 
-### Resumo
+### Resumo no site
 
 Atuação freelance de Front-End. Construí uma experiência de **onboarding e autoatendimento em React.js**, com fluxos guiados e componentes reutilizáveis alinhados às necessidades do negócio.
 
-### Trabalhos realizados
+### O que o LinkedIn descreve com mais detalhe
+
+- Sistema de autoajuda, com fluxos passo a passo.
+- Tours e instruções contextuais.
+- Interfaces responsivas com React e **Next.js**.
+- **Radix UI** para componentes acessíveis.
+- **Intro.js** para o onboarding.
+- Colaboração com stakeholders.
+
+### Trabalhos realizados (texto do site)
 
 1. **Onboarding e autoatendimento** — fluxos guiados que quebraram tarefas complexas em etapas claras para o usuário final.
 2. **UI reutilizável e wizards** — componentes reutilizáveis e wizards passo a passo para reduzir fricção na navegação.
@@ -135,8 +168,11 @@ Atuação freelance de Front-End. Construí uma experiência de **onboarding e a
 - Reduzi fricção na navegação com wizards consistentes passo a passo.
 - Alinhei a entrega de front-end às prioridades dos stakeholders em um engajamento curto.
 
-### Stack usada
+### Stack
 
-React · TypeScript · Tailwind CSS · Git
+| Fonte | Stack |
+|-------|-------|
+| Site | React · TypeScript · Tailwind CSS · Git |
+| LinkedIn | React · Next.js · Radix UI · Intro.js |
 
 > **Atenção:** no PDF do currículo, o texto desta experiência aparece embaixo do título da Cognitiva por erro de layout. O conteúdo correto é o desta seção.

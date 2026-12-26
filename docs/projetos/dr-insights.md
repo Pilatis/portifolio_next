@@ -7,6 +7,9 @@
 | **Cliente** | Cognitiva Brasil |
 | **Tipo** | Plataforma web de dados |
 | **Meu papel** | Desenvolvedor Front-End |
+| **Período no LinkedIn** | 12/2023 – 07/2024 |
+
+> O site não mostra a data do projeto. O período acima vem do LinkedIn, conferido em 26/12/2026.
 
 ## Em uma frase
 

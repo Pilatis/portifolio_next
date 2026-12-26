@@ -10,6 +10,7 @@ JavaScript · TypeScript · Java · Python · HTML · CSS · SQL
 - Gerenciamento de estado: Context API, Redux
 - Estilização: Tailwind CSS, Chakra UI, Styled Components
 - Figma, design responsivo e acessibilidade
+- Na Ezap, o LinkedIn também cita Radix UI e Intro.js (onboarding). O card do site não lista essas duas.
 
 ### Mobile
 - React Native com Expo (iOS e Android), builds com EAS
@@ -24,7 +25,7 @@ JavaScript · TypeScript · Java · Python · HTML · CSS · SQL
 - Bubble: backend workflows, API Connector, privacy rules, option sets, reutilizáveis, deploy Test → Live e bulks de dados (Mais Nítido)
 
 ### Back-end
-- Java com Spring Boot (APIs RESTful, camadas controller/service/repository)
+- Java com Spring Boot (APIs RESTful, camadas controller/service/repository). O LinkedIn cita Gradle nos builds.
 - Node.js, Express.js, NestJS
 - APIs REST e GraphQL
 - Autenticação e autorização: Keycloak (OIDC/JWT), RBAC
@@ -77,7 +78,9 @@ JavaScript · TypeScript · Java · Python · HTML · CSS · SQL
 | Idioma | Nível | Observação |
 |--------|-------|------------|
 | Português | Nativo | — |
-| Inglês | Intermediário (currículo) | Certificação **A2 (CEFR)** pela freeCodeCamp em 03/2026. Uso no dia a dia para documentação técnica e cursos. |
-| Espanhol | Intermediário | Sem certificação registrada |
+| Inglês | Intermediário (currículo) | Certificação **A2 (CEFR)** pela freeCodeCamp em 03/2026. O LinkedIn marca "proficiência profissional de trabalho". Uso no dia a dia para documentação técnica e cursos. |
+| Espanhol | Intermediário (currículo e estes docs) | O LinkedIn marca "proficiência limitada de trabalho". Sem certificação registrada. |
 
-> Alinhar o nível de inglês entre currículo (Intermediário) e certificação (A2) antes de enviar candidaturas.
+> Antes de enviar candidaturas, alinhar inglês (currículo Intermediário, certificado A2, LinkedIn profissional) e espanhol (docs Intermediário, LinkedIn limitado).
+
+A headline do LinkedIn cita **Django**. Não há projeto documentado com Django; o uso profissional de Python registrado é FastAPI e Celery no Fotocord.

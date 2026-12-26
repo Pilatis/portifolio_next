@@ -7,8 +7,11 @@
 | **Cliente** | Cognitiva Brasil |
 | **Tipo** | SaaS B2B (web) |
 | **Meu papel** | Desenvolvedor Front-End, depois Full Stack |
+| **Período no LinkedIn** | 05/2025 – 03/2026 |
 | **Status** | Em produção |
 | **Hospedagem** | AWS |
+
+> O site não mostra a data do projeto. O período acima vem do LinkedIn, conferido em 26/12/2026.
 
 ## Em uma frase
 

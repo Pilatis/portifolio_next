@@ -42,4 +42,4 @@ Automático na Vercel a cada push em `main`. Não é preciso rodar `vercel deplo
 |---------|----------|
 | [`DOCUMENTACAO-PORTFOLIO.md`](./DOCUMENTACAO-PORTFOLIO.md) | Estrutura do site, rotas, dados e como adicionar conteúdo |
 | [`CONTEXTO-CONTEUDO-PORTFOLIO.md`](./CONTEXTO-CONTEUDO-PORTFOLIO.md) | Guia editorial: tom, modelos de texto e regras |
-| [`docs/`](./docs/README.md) | Carreira completa: perfil, experiência, formação, habilidades, certificações, projetos, produtos próprios e marca pessoal |
+| [`docs/`](./docs/README.md) | Carreira completa: perfil, experiência, formação, habilidades, certificações, LinkedIn, projetos, produtos próprios e marca pessoal |

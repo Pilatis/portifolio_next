@@ -9,3 +9,5 @@ Marcas que eu crio e mantenho. Diferente dos cases de cliente, aqui sou **dono d
 
 No portfólio eles ficam na seção **Marcas & Produtos** (`#brands`), com página própria em `/brands/{id}`.
 Cada página tem duas versões de texto: uma para o público geral e outra técnica (modo "Técnico" do site).
+
+Nenhum dos dois aparece na seção de projetos do LinkedIn (conferido em 26/12/2026).

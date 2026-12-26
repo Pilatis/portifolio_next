@@ -68,7 +68,7 @@ Hero → Sobre → Grid (diferenciais) → Marcas & Produtos → Projetos
 | **Aplicação prática** | Detalhe | O que eu **fiz** de concreto |
 | **Impacto** | Detalhe | O que isso **mudou** no produto, usuário ou negócio |
 | **Mídias + legendas** | Carrossel | Prova visual; cada slide com título + o que a tela mostra |
-| **Associado a** | Detalhe | Cliente (Cognitiva Brasil) |
+| **Associado a** | Detalhe | Cognitiva Brasil nos 4 cases da empresa; "Mais Nítido (freelance)" no case de mentoria |
 | **Aviso de homologação** | Só no detalhe | Transparência sobre telas de teste e dados fictícios |
 
 ### 4.1 Padrão do texto longo
@@ -92,15 +92,15 @@ Evitar lista seca de tecnologias como narrativa. Privilegiar **responsabilidade,
 
 ### 4.3 Ordem canônica dos projetos
 
-| Ordem | ID | Produto | Papel | Detalhes |
-|-------|----|---------|-------|----------|
+| Ordem na home | ID | Produto | Papel | Detalhes |
+|---------------|----|---------|-------|----------|
 | 1º | 1 | B2BHotel | Front-End → Full Stack | [`docs/projetos/b2bhotel.md`](./docs/projetos/b2bhotel.md) |
 | 2º | 2 | Fotocord | Full Stack, dono dos pagamentos | [`docs/projetos/fotocord.md`](./docs/projetos/fotocord.md) |
-| 3º | 3 | Voxa | Front-End | [`docs/projetos/voxa.md`](./docs/projetos/voxa.md) |
-| 4º | 4 | DR Insights | Front-End | [`docs/projetos/dr-insights.md`](./docs/projetos/dr-insights.md) |
-| 3º na home | 5 | Mais Nítido | Responsável técnico freelancer | [`docs/projetos/mais-nitido.md`](./docs/projetos/mais-nitido.md) |
+| 3º | 5 | Mais Nítido | Responsável técnico freelancer | [`docs/projetos/mais-nitido.md`](./docs/projetos/mais-nitido.md) |
+| 4º | 3 | Voxa | Front-End | [`docs/projetos/voxa.md`](./docs/projetos/voxa.md) |
+| 5º | 4 | DR Insights | Front-End | [`docs/projetos/dr-insights.md`](./docs/projetos/dr-insights.md) |
 
-Na home, a ordem é B2BHotel → Fotocord → Mais Nítido → Voxa → DR Insights.
+Na home, a ordem é B2BHotel → Fotocord → Mais Nítido → Voxa → DR Insights. No modo Recrutador a home mostra só B2BHotel e Fotocord.
 
 ---
 
@@ -134,7 +134,7 @@ Cada experiência tem: cargo, empresa, período, `desc` (uma frase), `summary`, 
 - Usar números quando houver (ex.: SaaS com **60 mil usuários**).
 - Em trabalhos para clientes diretos (ex.: Mais Nítido), não citar nomes de pessoas, comunidades atendidas nem números de uso sem autorização; preferir "centenas de vínculos" a números exatos.
 
-Detalhes: [`docs/carreira/02-experiencia.md`](./docs/carreira/02-experiencia.md)
+Detalhes: [`docs/carreira/02-experiencia.md`](./docs/carreira/02-experiencia.md). O que o LinkedIn mostra, e onde ele diverge do site, está em [`docs/carreira/06-linkedin.md`](./docs/carreira/06-linkedin.md).
 
 ---
 

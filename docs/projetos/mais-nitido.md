@@ -7,7 +7,8 @@
 | **Cliente** | Mais Nítido (contrato freelance direto, fora da Cognitiva) |
 | **Tipo** | SaaS web em Bubble (no-code/low-code) |
 | **Meu papel** | Desenvolvedor freelancer e **responsável técnico** pela plataforma |
-| **Período** | 2026 – atual (entregas mais intensas de outubro a dezembro de 2026) |
+| **Período** | LinkedIn: 05/2026 – atual. Entregas mais intensas de outubro a dezembro de 2026 |
+| **No LinkedIn** | Projeto "Plataforma B2B de Mentorias e Comunidades \| Bubble", sem o nome Mais Nítido e sem card de experiência |
 | **Status** | Em produção, com uma comunidade principal ativa |
 | **Copiloto** | Claude, conectado ao Bubble via MCP |
 
@@ -153,6 +154,7 @@ Sou o responsável técnico pela plataforma:
 
 - **Card de projeto:** ID 5, terceiro na home (depois de B2BHotel e Fotocord). Capa: perfil do mentor.
 - **Experiência:** o projeto aparece em `/experience/cognitiva`, dentro da experiência de Desenvolvedor Full Stack. Não há card próprio de "Desenvolvedor Freelancer".
+- **LinkedIn:** aparece só como projeto, de 05/2026 até hoje, com outro título. Não há experiência separada.
 - **Telas (11),** todas com dados fictícios da "Comunidade Horizonte", em `public/maisnitido/`:
 
 | # | Tela | O que mostra |

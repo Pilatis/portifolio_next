@@ -7,6 +7,10 @@
 | **Cliente** | Cognitiva Brasil |
 | **Tipo** | Plataforma web |
 | **Meu papel** | Desenvolvedor Front-End |
+| **Período no LinkedIn** | 06/2024 – 08/2025 |
+| **Nome no LinkedIn** | Voxa – Plataforma de Desenvolvimento e Orientação de Carreira - Cia de Talentos |
+
+> O site não cita Cia de Talentos e não mostra a data. Os dois dados acima vêm do LinkedIn, conferido em 26/12/2026.
 
 ## Em uma frase
 

@@ -46,4 +46,5 @@ Desenvolvedor Full Stack que entrega **produto digital completo**: da regra de n
 
 - **E-mail:** pilatidev1@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/lucas-pilati-15109b293/
+- **O que o LinkedIn mostra hoje:** ver [`../carreira/06-linkedin.md`](../carreira/06-linkedin.md)
 - **GitHub:** https://github.com/Pilatis

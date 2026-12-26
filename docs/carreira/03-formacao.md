@@ -5,8 +5,8 @@
 | Campo | Valor |
 |-------|-------|
 | **Instituição** | Centro Universitário Leonardo da Vinci — UNIASSELVI |
-| **Período** | 06/2025 – atual |
-| **Local** | Canoas – RS, Brasil |
+| **Período** | 06/2025 – atual (previsão de conclusão no LinkedIn: 2029) |
+| **Local** | Canoas – RS, Brasil. O LinkedIn mostra só "Brasil" |
 
 **Ênfases do curso:**
 
@@ -18,15 +18,17 @@
 
 Cursos livres feitos pela Uniasselvi durante a graduação: **Liderança na Gestão de Equipes** e **Scrum** (ver [05-certificacoes.md](./05-certificacoes.md)).
 
+O LinkedIn descreve a graduação em inglês e marca o período como 2025 – 2029. A descrição fala em orientação a objetos, estruturas de dados, algoritmos, bancos de dados, arquitetura, requisitos e ciclo de vida de software.
+
 ---
 
 ## Técnico em Informática para Internet — concluído
 
 | Campo | Valor |
 |-------|-------|
-| **Instituição** | QI Escola Técnica |
-| **Período** | 03/2023 – 10/2024 |
-| **Local** | Canoas – RS, Brasil |
+| **Instituição** | QI Escola Técnica (no LinkedIn: QI Escolas e Faculdades) |
+| **Período** | 03/2023 – 10/2024 (no LinkedIn só o ano: 2023 – 2024) |
+| **Local** | Canoas – RS, Brasil. O LinkedIn marca Porto Alegre |
 
 **O que a formação cobriu:**
 

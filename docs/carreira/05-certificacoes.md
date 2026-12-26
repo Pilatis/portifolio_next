@@ -1,7 +1,9 @@
 # Certificações
 
-**19 certificações** registradas: 16 concluídas e 3 em andamento.
+**19 certificações** registradas no site: 16 concluídas e 3 em andamento.
 Cada uma segue o modelo do site: **o que é → aplicação prática → impacto**.
+
+O LinkedIn, conferido em 26/12/2026, lista só 10 licenças. As datas de emissão de lá às vezes são a data em que o item foi adicionado ao perfil, não a do certificado. Comparação completa em [06-linkedin.md](./06-linkedin.md).
 
 > As marcadas com ⭐ são "destaque" no site; a home mostra as 3 destaques mais recentes.
 
@@ -30,6 +32,28 @@ Cada uma segue o modelo do site: **o que é → aplicação prática → impacto
 | 19 | ⭐ Agents and Workflows (Agentes e Fluxos de Trabalho) | OpenAI Academy | 11/2026 | ~90min | IA |
 
 **Por instituição:** Udemy (3) · freeCodeCamp (2) · IFSUL (2) · Uniasselvi (2) · IFRS (2) · IFTM (2) · Google Cloud (3) · OpenAI Academy (3)
+
+## Só no LinkedIn (ainda fora do site)
+
+| Certificação | Instituição | Data no LinkedIn | Credencial |
+|--------------|-------------|------------------|------------|
+| NLW Pocket: Javascript – Full-stack Intermediário | Rocketseat | 09/2024 | 7efe52b3-4a53-43c7-9e11-fbd3c2e28b0f |
+| NLW Agents – Avançado | Rocketseat | 07/2025 | 80f9f105-d91c-4fd8-a822-bc4cac7b362f |
+
+## IDs de credencial que o LinkedIn mostra
+
+| Certificação do site | ID no LinkedIn | Data de emissão no LinkedIn | Data no site |
+|----------------------|----------------|-----------------------------|--------------|
+| Next.js e React | UC-554cd998-25b9-4099-9275-4548341c3d9d | 02/2026 | 02/2024 |
+| React do Zero a Maestria | UC-62a9d955-069d-4442-9efe-4f8f3e1078df | 02/2026 | 01/2024 |
+| JavaScript (freeCodeCamp) | fcc-a5db15ee-9d49-4da9-8b9d-b17de153e2bb-jsv9 | 02/2026 | 03/2025 |
+| React Native (IFSUL) | 68177651-ccc0-4e18-8a1c-06ba0ade0005 | 03/2025 | 05/2025 |
+| Computação: Fundamentos | 693246f2-206c-459a-98e1-42370aa81311 | 11/2025 | 11/2025 |
+| Liderança na Gestão de Equipes | 2025122300417305233000000000000337731559 | 12/2025 | 12/2025 |
+| Scrum | 2026031000417305233000000000000360132076 | 03/2026 | 01/2026 |
+| English for Developers A2 | fcc-a5db15ee-9d49-4da9-8b9d-b17de153e2bb-a2efd | 03/2026 | 03/2026 |
+
+Banco de Dados, Node.js, IA I, IA II, os 3 badges do Google Cloud, as 3 trilhas da OpenAI Academy e o Java Completo estão no site e **não** apareceram na lista de licenças do LinkedIn.
 
 ---
 

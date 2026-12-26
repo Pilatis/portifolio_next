@@ -5,18 +5,18 @@
 Os 4 cases do site foram feitos na Cognitiva para clientes da empresa.
 No portfólio aparecem com o badge "Associado a: Cognitiva Brasil".
 
-| Ordem no site | Projeto | O que é | Meu papel | Arquivo |
-|---------------|---------|---------|-----------|---------|
-| 1º | **B2BHotel** | SaaS B2B para gestão de serviços em hotéis | Front-End → Full Stack | [b2bhotel.md](./b2bhotel.md) |
-| 2º | **Fotocord** | App de fotolivros impressos (app, API, backoffice e diagramação) | Full Stack nas 4 partes, destaque em pagamentos | [fotocord.md](./fotocord.md) |
-| 3º | **Voxa** | Orientação de carreira com IA | Front-End | [voxa.md](./voxa.md) |
-| 4º | **DR Insights** | Inteligência e análise de dados | Front-End | [dr-insights.md](./dr-insights.md) |
+| Ordem no site | Projeto | Período no LinkedIn | O que é | Meu papel | Arquivo |
+|---------------|---------|---------------------|---------|-----------|---------|
+| 1º | **B2BHotel** | 05/2025 – 03/2026 | SaaS B2B para gestão de serviços em hotéis | Front-End → Full Stack | [b2bhotel.md](./b2bhotel.md) |
+| 2º | **Fotocord** | Não está no LinkedIn | App de fotolivros impressos (app, API, backoffice e diagramação) | Full Stack nas 4 partes, destaque em pagamentos | [fotocord.md](./fotocord.md) |
+| 3º | **Voxa** | 06/2024 – 08/2025 | Orientação de carreira com IA | Front-End | [voxa.md](./voxa.md) |
+| 4º | **DR Insights** | 12/2023 – 07/2024 | Inteligência e análise de dados | Front-End | [dr-insights.md](./dr-insights.md) |
 
 ## Freelance direto
 
 | Projeto | O que é | Meu papel | No site | Arquivo |
 |---------|---------|-----------|---------|---------|
-| **Mais Nítido** | SaaS de mentoria profissional para comunidades, em Bubble | Responsável técnico freelancer | Card de projeto (ID 5, 3º na home) com 11 telas fictícias, listado na experiência de Full Stack | [mais-nitido.md](./mais-nitido.md) |
+| **Mais Nítido** | SaaS de mentoria profissional para comunidades, em Bubble | Responsável técnico freelancer | Card de projeto (ID 5, 3º na home) com 11 telas fictícias, listado na experiência de Full Stack. No LinkedIn: "Plataforma B2B de Mentorias e Comunidades", 05/2026 – atual | [mais-nitido.md](./mais-nitido.md) |
 
 ## O que cada case prova
 

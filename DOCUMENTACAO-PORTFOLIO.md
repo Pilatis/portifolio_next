@@ -59,7 +59,7 @@ A partir do Grid, as seções são carregadas com `next/dynamic` e mostram `Sect
 - **Grid:** 6 cards; `visibleIn` define o que aparece em cada modo (recrutador vê 3).
 - **Marcas & Produtos:** card com logo, tagline, status ("Ao vivo" / "Em construção"), capa/carrossel, stack (até 5), plataformas e CTAs "Abrir site" e "Ver detalhes".
 - **Projetos:** capa, título, descrição curta, até 5 ícones de stack com tooltip (`STACK_LABELS`), "Ver projeto". Ordem: `HOME_PROJECT_IDS = [1, 2, 5, 3, 4]`.
-- **Experiência:** cards com cargo, empresa, período, frase-resumo e stack; detalhe com resumo, trabalhos, aprendizados, resultados e projetos relacionados.
+- **Experiência:** cards com cargo, empresa, período, duração em anos e meses, frase-resumo e stack; detalhe com resumo, trabalhos, aprendizados, resultados e projetos relacionados. Hoje são dois cards: `cognitiva` e `ezap`.
 - **Certificações:** home mostra as 3 `featured` mais recentes; página completa com busca e filtro por categoria. Período em MM/AAAA; `issuedAt: null` = "Em andamento".
 - **Princípios:** home mostra os `featured` (3); página completa com os 9.
 - **Abordagem:** 3 cards com `CanvasRevealEffect` no hover.
@@ -127,6 +127,7 @@ Lista completa: [`docs/carreira/05-certificacoes.md`](./docs/carreira/05-certifi
 | `data/translations.ts` | Todos os textos em `en` e `pt` |
 | `types/*.ts` | Tipos de `Project`, `BrandProduct`, `Certification`, etc. |
 | `lib/formatCertDate.ts` | Formatação de datas de certificação |
+| `lib/formatExperienceDuration.ts` | Duração da experiência em anos e meses, a partir de `startedAt` e `endedAt` |
 | `lib/resolveBrandCopy.ts` | Escolhe o texto de marca conforme o modo (geral vs. técnico) |
 
 ---
@@ -154,6 +155,6 @@ Lista completa: [`docs/carreira/05-certificacoes.md`](./docs/carreira/05-certifi
 
 ### Nova experiência
 1. Adicionar em `workExperience` e em `experience.items` (pt e en).
-2. Atualizar `docs/carreira/02-experiencia.md`.
+2. Atualizar `docs/carreira/02-experiencia.md` e, se o LinkedIn mudar, `docs/carreira/06-linkedin.md`.
 
 > Stack nos cards: só os **5 primeiros** ícones de `iconLists` aparecem. Para a página de detalhe use `iconListsDetail`.

@@ -10,6 +10,7 @@
 | **Períodos** | 25/02/2026 a 15/05/2026 e 04/11/2026 até hoje |
 | **Versão do app** | 1.0.6 |
 | **Publicação nas lojas** | Não confirmada (há configuração de envio à App Store, mas o código não prova que está público) |
+| **LinkedIn** | Não está na seção de projetos (conferido em 26/12/2026) |
 
 > Levantamento feito em 21/12/2026 a partir da branch `dev` dos 4 repositórios (último commit em 18/12/2026), com autoria por `git log` e `git blame`.
 
