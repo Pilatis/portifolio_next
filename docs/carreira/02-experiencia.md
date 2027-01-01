@@ -51,14 +51,11 @@ Atuo como Desenvolvedor Full Stack em produtos digitais **em produção** (web e
 
 ### Responsabilidades (versão currículo)
 
-- Desenvolvimento de aplicações web e mobile com React.js, React Native e Next.js, priorizando performance, escalabilidade e componentização.
-- Implementação de APIs RESTful com Java e Spring Boot, aplicando regras de negócio e integração com PostgreSQL.
-- Integração e consumo de APIs REST, participando da definição de contratos e gerenciamento de estados da aplicação.
-- Modelagem de dados e estruturação da camada de persistência, garantindo integridade e consistência.
-- Colaboração com times de UI/UX e Produto, usando Figma para desenvolver interfaces responsivas.
-- Participação ativa em code reviews (padronização arquitetural, legibilidade, manutenibilidade, qualidade).
-- Testes automatizados com Jest e React Testing Library.
-- Ambiente ágil, versionamento com Git (GitHub e GitLab) e acompanhamento de deploys conteinerizados com Docker.
+- Evolução de front-end (React, Next.js, TypeScript) para atuação full stack ponta a ponta em sistemas em produção, incluindo plataforma SaaS com 60 mil usuários e B2BHotel na AWS (integração bancária via Banco Inter).
+- Desenvolvimento de APIs REST em Java (Spring Boot) e Node.js/NestJS com PostgreSQL e Prisma, com regras de negócio, RBAC, autenticação Keycloak e fluxos financeiros críticos.
+- Atuação em 4 repositórios no Fotocord (React Native, NestJS, Next.js e Python): pagamentos, criptografia com pgcrypto e novos grids de diagramação.
+- Responsável técnico freelance no SaaS Mais Nítido (desde 05/2026): arquitetura, migração de dados em produção, integrações (Asaas, Google Calendar, Whereby) e uso de Claude via MCP com escrita restrita ao ambiente de teste.
+- Práticas de engenharia: code reviews, testes com Jest e React Testing Library, Docker, Git (GitHub/GitLab), CI/CD e metodologias ágeis (Scrum e Kanban).
 
 ### O que aprendi
 
@@ -174,5 +171,3 @@ Atuação freelance de Front-End. Construí uma experiência de **onboarding e a
 |-------|-------|
 | Site | React · TypeScript · Tailwind CSS · Git |
 | LinkedIn | React · Next.js · Radix UI · Intro.js |
-
-> **Atenção:** no PDF do currículo, o texto desta experiência aparece embaixo do título da Cognitiva por erro de layout. O conteúdo correto é o desta seção.

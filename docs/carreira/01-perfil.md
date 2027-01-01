@@ -14,18 +14,14 @@
 | **Headline do LinkedIn** | Full Stack Developer \| Software Engineering Student \| TypeScript \| ReactJS \| React Native \| NextJS \| Java \| Spring Boot \| Node.js \| Python \| Django \| Git |
 | **GitHub** | https://github.com/Pilatis |
 | **Portfólio** | https://portifolio-lucas-pilati.vercel.app/ |
-| **Currículo no site** | `public/Lucas Pilati do Nascimento.pdf` (é o arquivo que o botão do site abre; atualizado em 21/05/2026) |
+| **Currículo no site** | `public/Lucas Pilati do Nascimento.pdf` (é o arquivo que o botão do site abre; atualizado em 01/01/2027) |
 | **Currículo anterior** | `public/Lucas Pilati do Nascimento2.pdf` (04/03/2026; não é o link do site) |
 
 ---
 
 ## Resumo profissional (versão currículo)
 
-Desenvolvedor Full Stack com cerca de **3 anos de experiência** no desenvolvimento de aplicações web e mobile, atuando em colaboração com times de produto e design para entregar soluções escaláveis e orientadas a negócio.
-
-- **Front-end:** experiência sólida em React, Next.js e TypeScript, com foco em componentização, gerenciamento de estado e integração com APIs REST.
-- **Back-end:** Java e Spring Boot na construção de APIs RESTful, modelagem de dados com PostgreSQL e conteinerização com Docker.
-- **Engenharia:** Git, testes automatizados e boas práticas de arquitetura e engenharia de software.
+Desenvolvedor Full Stack com cerca de **3 anos de experiência** na Cognitiva Brasil (atuação inicial focada em front-end), construindo aplicações web, mobile e APIs em produção com foco em escalabilidade, qualidade e confiabilidade. Experiência prática com TypeScript, React, Next.js, React Native, Node.js/NestJS, Java (Spring Boot) e Python, além de modelagem de dados com PostgreSQL, autenticação com Keycloak, fluxos financeiros, Docker, AWS e uso produtivo de ferramentas de IA (Cursor e Claude via MCP) com revisão técnica rigorosa. Criador dos produtos próprios FreelaGoApp e CoreNote.
 
 ---
 

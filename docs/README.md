@@ -84,7 +84,6 @@ Na raiz do repositório:
 
 ## Pendências conhecidas
 
-- **Currículo PDF:** a descrição do trabalho de onboarding/vistorias veiculares aparece embaixo da Cognitiva, mas pertence à **Ezap**. Corrigir o PDF.
 - **Cargo na Cognitiva:** o site mostra Full Stack desde 12/2023; o LinkedIn separa Front-end (até 01/2026) e Full Stack (desde 01/2026). Decidir se o site deve espelhar essa divisão.
 - **Nível de inglês:** o currículo diz "Intermediário", a certificação é A2 (CEFR) e o LinkedIn diz "proficiência profissional". Alinhar a forma de comunicar.
 - **Nível de espanhol:** os docs dizem "Intermediário"; o LinkedIn diz "proficiência limitada".
