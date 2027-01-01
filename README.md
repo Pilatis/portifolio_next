@@ -2,7 +2,7 @@
 
 Portfólio pessoal de **Lucas Pilati**, Desenvolvedor Full Stack (Canoas – RS, Brasil).
 
-**Produção:** https://portifolio-next-lucas.vercel.app/
+**Produção:** https://portifolio-lucas-pilati.vercel.app/
 
 ## Tecnologias
 

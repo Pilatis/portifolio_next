@@ -14,7 +14,7 @@ Para o tom dos textos, ver `CONTEXTO-CONTEUDO-PORTFOLIO.md`. Para o conteúdo de
 - **Idiomas:** PT e EN, troca via `LanguageSwitcher` (`context/LanguageContext.tsx`).
 - **Modos de visualização:** Recrutador e Técnico, via `ViewModeSwitcher` (`context/ViewModeContext.tsx`).
 - **Deploy:** automático na Vercel a cada push em `main` no GitHub (`Pilatis/portifolio_next`).
-- **Produção:** https://portifolio-next-lucas.vercel.app/
+- **Produção:** https://portifolio-lucas-pilati.vercel.app/
 
 ---
 

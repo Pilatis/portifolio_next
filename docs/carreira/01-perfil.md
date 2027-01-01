@@ -13,7 +13,7 @@
 | **LinkedIn** | https://www.linkedin.com/in/lucas-pilati-15109b293/ |
 | **Headline do LinkedIn** | Full Stack Developer \| Software Engineering Student \| TypeScript \| ReactJS \| React Native \| NextJS \| Java \| Spring Boot \| Node.js \| Python \| Django \| Git |
 | **GitHub** | https://github.com/Pilatis |
-| **Portfólio** | https://portifolio-next-lucas.vercel.app/ |
+| **Portfólio** | https://portifolio-lucas-pilati.vercel.app/ |
 | **Currículo no site** | `public/Lucas Pilati do Nascimento.pdf` (é o arquivo que o botão do site abre; atualizado em 21/05/2026) |
 | **Currículo anterior** | `public/Lucas Pilati do Nascimento2.pdf` (04/03/2026; não é o link do site) |
 
