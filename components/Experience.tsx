@@ -3,11 +3,11 @@
 import React from "react";
 import Link from "next/link";
 import { FaLocationArrow } from "react-icons/fa6";
-import { workExperience, STACK_LABELS } from "@/data";
+import { workExperience } from "@/data";
 import { useLanguage } from "@/context/LanguageContext";
 import { useIsDesktop } from "@/hooks/useIsDesktop";
 import { Button } from "./ui/MovingBorders";
-import { StackTooltip } from "./ui/StackTooltip";
+import { StackIconRow } from "./ui/StackIconRow";
 import { formatExperienceDuration } from "@/lib/formatExperienceDuration";
 import { cn } from "@/lib/utils";
 
@@ -26,11 +26,6 @@ type ExperienceT = {
   viewDetails: string;
   items: ExpItemT[];
 };
-
-function getStackLabel(icon: string): string {
-  const key = icon.startsWith("/") ? icon : `/${icon}`;
-  return STACK_LABELS[key] ?? icon.replace(/^\/(.*)\.svg$/i, "$1");
-}
 
 type ExpCardBodyProps = {
   title: string;
@@ -92,20 +87,7 @@ function ExpCardBody({
 
         {iconLists.length > 0 && (
           <div className="mt-4 flex flex-wrap items-center">
-            {iconLists.slice(0, 8).map((icon, i) => {
-              const label = getStackLabel(icon);
-              const src = icon.startsWith("/") ? icon : `/${icon}`;
-              return (
-                <StackTooltip key={`${src}-${i}`} label={label}>
-                  <div
-                    className="flex h-9 w-9 items-center justify-center rounded-full border border-white/[0.15] bg-black/80"
-                    style={{ marginLeft: i === 0 ? 0 : -8 }}
-                  >
-                    <img src={src} alt={label} className="h-full w-full object-contain p-2" />
-                  </div>
-                </StackTooltip>
-              );
-            })}
+            <StackIconRow icons={iconLists} maxVisible={8} size="md" overlap="margin" />
           </div>
         )}
 

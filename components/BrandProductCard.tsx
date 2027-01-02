@@ -5,9 +5,8 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { FaExternalLinkAlt, FaArrowRight } from "react-icons/fa";
 import type { BrandProduct } from "@/types/brandProductTypes";
-import { STACK_LABELS } from "@/data";
 import { cn } from "@/lib/utils";
-import { StackTooltip } from "./ui/StackTooltip";
+import { resolveFullStackIcons, StackIconRow } from "./ui/StackIconRow";
 
 type BrandItemT = {
   brandName: string;
@@ -25,11 +24,6 @@ type BrandProductCardProps = {
   statusBuilding: string;
   index: number;
 };
-
-function getStackLabel(icon: string): string {
-  const key = icon.startsWith("/") ? icon : `/${icon}`;
-  return STACK_LABELS[key] ?? icon.replace(/^\/(.*)\.svg$/i, "$1");
-}
 
 export function BrandProductCard({
   item,
@@ -166,20 +160,13 @@ export function BrandProductCard({
         {/* Stack + platforms */}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center">
-            {item.iconLists.slice(0, 5).map((icon, i) => {
-              const label = getStackLabel(icon);
-              const src = icon.startsWith("/") ? icon : `/${icon}`;
-              return (
-                <StackTooltip key={`${src}-${i}`} label={label}>
-                  <div
-                    className="flex h-9 w-9 items-center justify-center rounded-full border border-white/[0.15] bg-black/80"
-                    style={{ marginLeft: i === 0 ? 0 : -8 }}
-                  >
-                    <img src={src} alt={label} className="h-full w-full object-contain p-2" />
-                  </div>
-                </StackTooltip>
-              );
-            })}
+            <StackIconRow
+              icons={item.iconLists}
+              fullIcons={resolveFullStackIcons(item.iconLists, item.iconListsDetail)}
+              maxVisible={5}
+              size="md"
+              overlap="margin"
+            />
           </div>
           {item.platforms.length > 0 && (
             <div className="flex flex-wrap gap-1.5">

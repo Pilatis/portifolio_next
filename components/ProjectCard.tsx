@@ -3,10 +3,10 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { FaLocationArrow } from "react-icons/fa6";
-import { projects, STACK_LABELS } from "@/data";
+import { projects } from "@/data";
 import { cn } from "@/lib/utils";
 import { PinContainer } from "./ui/Pin";
-import { StackTooltip } from "./ui/StackTooltip";
+import { resolveFullStackIcons, StackIconRow } from "./ui/StackIconRow";
 
 export type ProjectItem = (typeof projects)[number];
 
@@ -19,11 +19,6 @@ type ProjectCardProps = {
   /** "home" = seção na home (largura fixa, Pin centralizado). "grid" = página /projects (largura 100% do grid). */
   variant: "home" | "grid";
 };
-
-function getStackLabel(icon: string): string {
-  const key = icon.startsWith("/") ? icon : `/${icon}`;
-  return STACK_LABELS[key] ?? icon.replace(/^\/(.*)\.svg$/i, "$1");
-}
 
 export function ProjectCard({
   item,
@@ -83,20 +78,13 @@ export function ProjectCard({
 
       <div className="flex items-center justify-between mt-7 mb-3">
         <div className="flex items-center">
-          {item.iconLists?.slice(0, 5).map((icon, index) => {
-            const label = getStackLabel(icon);
-            const src = icon.startsWith("/") ? icon : `/${icon}`;
-            return (
-              <StackTooltip key={`${src}-${index}`} label={label}>
-                <div
-                  className="border border-white/[.2] rounded-full bg-black lg:w-10 lg:h-10 w-8 h-8 flex justify-center items-center cursor-default"
-                  style={!isGrid ? { transform: `translateX(-${5 * index + 2}px)` } : undefined}
-                >
-                  <img src={src} alt={label} className="p-2 w-full h-full object-contain" />
-                </div>
-              </StackTooltip>
-            );
-          })}
+          <StackIconRow
+            icons={item.iconLists ?? []}
+            fullIcons={resolveFullStackIcons(item.iconLists, item.iconListsDetail)}
+            maxVisible={5}
+            size="sm"
+            overlap={isGrid ? "none" : "translate"}
+          />
         </div>
         <div className="flex justify-center items-center">
           <span className="flex items-center lg:text-xl md:text-xs text-sm text-purple">
