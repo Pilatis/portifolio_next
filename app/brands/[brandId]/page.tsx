@@ -263,16 +263,33 @@ export default function BrandDetailPage() {
             transition={{ duration: 0.35, delay: 0.22 }}
             className="mb-10"
           >
-            <h2 className="text-xl font-semibold text-white mb-4">{brandsT.pillarsTitle}</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              {pillars.map((pillar) => (
-                <div
+            <h2 className="text-xl font-semibold text-white mb-5">{brandsT.pillarsTitle}</h2>
+            <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2">
+              {pillars.map((pillar, index) => (
+                <article
                   key={pillar.title}
-                  className="rounded-xl border border-white/[0.08] bg-white/[0.02] p-4"
+                  className="flex h-full items-start gap-4 rounded-2xl border border-white/[0.08] bg-black-200/80 p-5"
                 >
-                  <h3 className="font-semibold text-white text-sm mb-1">{pillar.title}</h3>
-                  <p className="text-sm text-white-200/80">{pillar.description}</p>
-                </div>
+                  <span
+                    aria-hidden
+                    className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-sm font-semibold tabular-nums ring-1 ring-white/10"
+                    style={{
+                      color: accent,
+                      background: `${accent}1A`,
+                      boxShadow: `0 0 18px -8px ${accent}`,
+                    }}
+                  >
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <h3 className="text-base font-semibold tracking-tight text-white">
+                      {pillar.title}
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-relaxed text-white-200">
+                      {pillar.description}
+                    </p>
+                  </div>
+                </article>
               ))}
             </div>
           </motion.div>
