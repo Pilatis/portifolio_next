@@ -12,11 +12,13 @@
 
 ## Em uma frase
 
-Hub desktop de notas e textos ("segundo cérebro" no PC), com estética Quiet Dark, modo foco e arquivos sob o seu controle, sem depender da internet.
+App de notas para Windows: as notas ficam no computador, sem conta obrigatória, com editor, biblioteca, busca, modo foco, etiquetas e cofre com senha.
 
-## O problema que resolve
+## Descrição
 
-A maioria dos apps de notas empurra conta, sincronização e servidor como padrão, mesmo quando a pessoa só quer escrever com foco, controlar os próprios arquivos e proteger o que é sensível.
+O CoreNote é um app de notas para Windows. As notas ficam no computador e o uso não exige conta. A pessoa escreve no editor, organiza a biblioteca, encontra o texto pela busca global ou dentro da nota aberta, entra no modo foco para escrever sem distração, marca o conteúdo com etiquetas e protege o que é sensível no cofre com senha.
+
+Em resumo: notas no próprio PC, organização local e proteção por senha — num só app. Editor, biblioteca, busca global, busca na nota, modo foco, etiquetas e cofre cobrem o dia a dia. O site oficial, https://corenotedesk.com.br/, apresenta o produto e entrega o instalador; as notas continuam no dispositivo.
 
 ## Funcionalidades
 
@@ -32,13 +34,12 @@ A maioria dos apps de notas empurra conta, sincronização e servidor como padr�
 
 | Pilar | Descrição |
 |-------|-----------|
-| Editor MD & TXT | TipTap, auto-save, desfazer/refazer e atalhos. |
-| Busca Ctrl+P | Título, conteúdo e tags, com navegação por teclado. |
-| Busca na nota | Ctrl+F com destaque e próximo/anterior. |
-| Modo foco | Interface some; tipografia para escrita longa. |
-| Tags & pastas | Organização local com fixar, arquivar e lixeira. |
-| Cofre | AES-256-GCM + Argon2id, senha mestra, troca de senha e auto-lock. |
-| Local-first | Arquivos + SQLite no dispositivo; o site só entrega o instalador. |
+| Editor | Escrever e editar notas no computador, com salvamento automático. |
+| Biblioteca | Organizar as notas no próprio PC. |
+| Busca | Busca global na biblioteca e busca dentro da nota aberta. |
+| Modo foco | Escrever com a interface reduzida e o texto no centro. |
+| Etiquetas | Marcar e filtrar notas por etiqueta. |
+| Cofre | Proteger notas sensíveis com senha. |
 
 ## Visão técnica
 

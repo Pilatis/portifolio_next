@@ -108,23 +108,21 @@ Stack: Java/Spring Boot 3 API, Next.js 15 web (BFF), Expo/React Native apps, Key
           id: "corenote",
           brandName: "CoreNote",
           tagline: "Every note, in the right place.",
-          des: "A local-first desktop hub for notes and long writing — Quiet Dark, focus mode, and files under your control, without needing the cloud for daily work.",
-          fullDes: `Most note apps push you into accounts, sync, and servers by default — even when you just want focused writing, ownership of your files, and protection for what is sensitive. CoreNote is a desktop hub for notes and texts — a “second brain” on the PC — with Quiet Dark aesthetics, minimal chrome, and typography for long reading, without depending on the internet day to day.
+          des: "A Windows notes app: notes stay on the computer, with no required account, plus editor, library, search, focus mode, tags, and a password vault.",
+          fullDes: `CoreNote is a notes app for Windows. Notes stay on the computer, and using it does not require an account. People write in the editor, organize the library, find text with global search or inside the open note, turn on focus mode to write without distraction, mark content with tags, and protect sensitive notes in a password vault.
 
-Create and edit Markdown and plain text with auto-save, familiar shortcuts, and a rich TipTap editor (headings, lists, checklists, images, link previews). Organize with nested folders, tags, pins, archive, and trash. Command Palette (Ctrl+P) searches titles, tags, and content locally; Ctrl+F finds and highlights text inside the open note; Focus mode (Ctrl+Shift+F) clears the chrome. The Vault encrypts notes at rest with a master password (Argon2id), unlocks per note, lets you change that password, and auto-locks after idle time. Optional local sync folder mirrors readable notes to Explorer — point it at OneDrive/Dropbox if you want; CoreNote never runs a cloud account or uploads plaintext.
+In short: notes on the PC, local organization, and password protection — in one app. Editor, library, global search, in-note search, focus mode, tags, and vault cover daily work. The official site, https://corenotedesk.com.br/, presents the product and delivers the installer; the notes stay on the device.`,
+          desTechnical: "Local-first desktop notes app for Windows: files on disk, SQLite metadata, editor and search on the computer, and a password vault for protected notes.",
+          fullDesTechnical: `CoreNote is a local-first desktop notes app for Windows. Note bodies live as files on disk and metadata lives in SQLite. Editor, library, global search, in-note search, focus mode, and tags run on the computer, with no required account.
 
-The Windows x64 build (NSIS) is the public desktop app. The marketing site only presents the product and delivers the installer — notes stay on your machine.`,
-          desTechnical: "Electron + React local-first notes hub: MD/TXT on disk, SQLite metadata, TipTap editor, Argon2id/AES vault in the main process; Amplify static site only for marketing and the installer.",
-          fullDesTechnical: `CoreNote is a local-first desktop notes hub (Windows x64 NSIS). Electron + React renderer; domain in @corenote/core (ports/use-cases, no Electron/React coupling); note bodies as files on disk; metadata in SQLite (sql.js); crypto (@corenote/crypto) and key access only in main — Zod-validated IPC, contextIsolation + sandbox on.
-
-Editor: TipTap (MD/TXT), auto-save, Command Palette, in-note find, Focus mode. Vault: Argon2id-derived master key, AES-256-GCM at rest, per-note unlock, password change with re-encryption, idle auto-lock. SyncPort/AuthPort exist as seams (no-op today) for a future optional E2E sync where the cloud would only see ciphertext. CoreNoteWeb is Next.js 15 static export on AWS Amplify Hosting + CDN — landing with the editor demo video, app page, features page, license popup, SmartScreen notice, download links. GitLab Releases host the Windows installer; the app checks that API for updates (manual, no auto-install). Amplify and GitLab do not host notes or expose a content API — source of truth remains under %APPDATA%\\CoreNote\\corenote\\.`,
+Stack: Electron, React, TypeScript, and SQLite in the app; Next.js on the site. The vault encrypts protected notes with a master password. The site at https://corenotedesk.com.br/ presents the product and distributes the installer; it does not store notes. The product is already published for Windows.`,
           pillars: [
-            { title: "MD & TXT editor", description: "TipTap Markdown, auto-save, undo/redo, and familiar shortcuts." },
-            { title: "Ctrl+P search", description: "Title, content, and tags — recent notes and keyboard-first navigation." },
-            { title: "Focus mode", description: "Sidebar and chrome gone; typography tuned for long writing." },
-            { title: "Tags & folders", description: "Local organization with pins, archive, and soft-delete trash." },
-            { title: "Vault", description: "AES-256-GCM + Argon2id, master password, per-note unlock, auto-lock." },
-            { title: "Local-first", description: "Files + SQLite on device; Amplify only ships the site and installer." },
+            { title: "Editor", description: "Write and edit notes on the computer, with auto-save." },
+            { title: "Library", description: "Organize notes on the PC itself." },
+            { title: "Search", description: "Global search across the library and search inside the open note." },
+            { title: "Focus mode", description: "Write with the interface reduced and the text in the center." },
+            { title: "Tags", description: "Mark and filter notes by tag." },
+            { title: "Vault", description: "Protect sensitive notes with a password." },
           ],
           media: [
             {
@@ -691,23 +689,21 @@ Stack: API Java/Spring Boot 3, web Next.js 15 (BFF), app Expo/React Native, aute
           id: "corenote",
           brandName: "CoreNote",
           tagline: "Cada nota, no lugar certo.",
-          des: "Hub desktop local-first de notas e textos — Quiet Dark, modo foco e arquivos sob o seu controle, sem depender da internet no dia a dia.",
-          fullDes: `A maior parte dos apps de notas empurra conta, sync e servidor como caminho padrão — mesmo quando o que se quer é escrever com foco, ter os arquivos sob controle e proteger o que é sensível. O CoreNote é um hub desktop de notas e textos — um “segundo cérebro” no PC — com estética Quiet Dark, chrome mínimo e tipografia para leitura longa, sem depender da internet no fluxo do dia a dia.
+          des: "App de notas para Windows: as notas ficam no computador, sem conta obrigatória, com editor, biblioteca, busca, modo foco, etiquetas e cofre com senha.",
+          fullDes: `O CoreNote é um app de notas para Windows. As notas ficam no computador e o uso não exige conta. A pessoa escreve no editor, organiza a biblioteca, encontra o texto pela busca global ou dentro da nota aberta, entra no modo foco para escrever sem distração, marca o conteúdo com etiquetas e protege o que é sensível no cofre com senha.
 
-Crie e edite notas em Markdown e texto puro, com auto-save, atalhos familiares e editor rico (TipTap): headings, listas, checklists, imagens e links com prévia. Organize com pastas aninhadas, tags, notas fixadas, arquivo e lixeira. A Command Palette (Ctrl+P) busca título, tags e conteúdo no índice local; Ctrl+F encontra e destaca o texto na nota aberta; o modo foco (Ctrl+Shift+F) remove a sidebar. O Cofre protege notas com criptografia em repouso: senha mestra (Argon2id), desbloqueio por nota, troca de senha e auto-lock por ociosidade. Em Preferências → Dados há backup, export, import de .md/.txt e pasta sincronizada local que espelha notas no Explorer — se apontar para OneDrive ou Dropbox, quem replica é o provedor; o CoreNote não opera conta cloud nem sobe plaintext.
+Em resumo: notas no próprio PC, organização local e proteção por senha — num só app. Editor, biblioteca, busca global, busca na nota, modo foco, etiquetas e cofre cobrem o dia a dia. O site oficial, https://corenotedesk.com.br/, apresenta o produto e entrega o instalador; as notas continuam no dispositivo.`,
+          desTechnical: "App desktop local-first de notas para Windows: arquivos no disco, metadados em SQLite, editor e busca no próprio computador, e cofre com senha para notas protegidas.",
+          fullDesTechnical: `O CoreNote é um app desktop local-first de notas para Windows. O corpo das notas fica em arquivos no disco e os metadados em SQLite. Editor, biblioteca, busca global, busca na nota, modo foco e etiquetas funcionam no computador, sem conta obrigatória.
 
-O app público para Windows x64 sai em instalador NSIS. O site só apresenta o produto e entrega o instalador — as notas ficam no seu dispositivo.`,
-          desTechnical: "Hub Electron + React local-first: MD/TXT no disco, metadados SQLite, TipTap, cofre Argon2id/AES no main process; site estático no Amplify só para marketing e instalador.",
-          fullDesTechnical: `CoreNote é um hub desktop local-first de notas (Windows x64 NSIS). Electron + React no renderer; domínio em @corenote/core (ports e use-cases, sem acoplar Electron/React); corpo das notas em arquivo no disco; metadados em SQLite (sql.js); criptografia (@corenote/crypto) e chave só no main — IPC validado por Zod, contextIsolation e sandbox ligados.
-
-Editor TipTap (MD/TXT), auto-save, Command Palette, busca na nota e modo foco. Cofre: chave mestra com Argon2id, AES-256-GCM em repouso, unlock por nota, troca de senha com recifragem e auto-lock. AuthPort/SyncPort existem como seams (hoje no-op) para sync opcional ponta a ponta futuro, em que a nuvem só veria ciphertext. CoreNoteWeb é Next.js 15 export estático no AWS Amplify Hosting + CDN — landing com o vídeo de demonstração do editor, página do aplicativo, página de funcionalidades, popup de licença, aviso SmartScreen e downloads. Releases no GitLab com o instalador Windows; o app consulta essa API para atualizações manuais (sem auto-instalação). Amplify e GitLab não hospedam notas nem expõem API de conteúdo — a fonte da verdade continua em %APPDATA%\\CoreNote\\corenote\\.`,
+Stack: Electron, React, TypeScript e SQLite no app; Next.js no site. O cofre cifra as notas protegidas com senha mestra. O site em https://corenotedesk.com.br/ apresenta o produto e distribui o instalador; ele não guarda as notas. O produto já está publicado para Windows.`,
           pillars: [
-            { title: "Editor MD & TXT", description: "Markdown TipTap, auto-save, undo/redo e atalhos familiares." },
-            { title: "Busca Ctrl+P", description: "Título, conteúdo e tags — recentes e navegação por teclado." },
-            { title: "Modo foco", description: "Sidebar e chrome somem; tipografia para escrita longa." },
-            { title: "Tags & pastas", description: "Organização local com pins, arquivo e lixeira (soft-delete)." },
-            { title: "Cofre", description: "AES-256-GCM + Argon2id, senha mestra, unlock por nota e auto-lock." },
-            { title: "Local-first", description: "Arquivos + SQLite no dispositivo; Amplify só entrega site e instalador." },
+            { title: "Editor", description: "Escrever e editar notas no computador, com salvamento automático." },
+            { title: "Biblioteca", description: "Organizar as notas no próprio PC." },
+            { title: "Busca", description: "Busca global na biblioteca e busca dentro da nota aberta." },
+            { title: "Modo foco", description: "Escrever com a interface reduzida e o texto no centro." },
+            { title: "Etiquetas", description: "Marcar e filtrar notas por etiqueta." },
+            { title: "Cofre", description: "Proteger notas sensíveis com senha." },
           ],
           media: [
             {
