@@ -22,13 +22,13 @@ docs/
 │   ├── 04-habilidades-e-idiomas.md   ← stack completa e idiomas
 │   ├── 05-certificacoes.md           ← as 19 do site, mais as 2 da Rocketseat que só estão no LinkedIn
 │   └── 06-linkedin.md                ← perfil público e diferenças em relação ao site
-├── projetos/                         ← cases de cliente (Cognitiva Brasil e freelance)
+├── projetos/                         ← cases de cliente (Cognitiva Brasil)
 │   ├── README.md
 │   ├── b2bhotel.md
 │   ├── fotocord.md
 │   ├── voxa.md
 │   ├── dr-insights.md
-│   └── mais-nitido.md                ← freelance direto; no site entra na experiência Full Stack
+│   └── mais-nitido.md                ← Cognitiva Brasil; no site entra na experiência Full Stack
 ├── produtos-proprios/                ← marcas que eu crio e mantenho
 │   ├── README.md
 │   ├── freelagoapp.md
@@ -70,7 +70,7 @@ Na raiz do repositório:
 | **01/2026** | **LinkedIn passa o cargo na Cognitiva para Full Stack Developer** |
 | 02/2026 – 04/2026 | Inglês A2, Banco de Dados e Node.js (IFRS) |
 | 25/02/2026 – 15/05/2026 | **Fotocord**, primeiro período (pagamentos, Keycloak, checkout, backoffice) |
-| 05/2026 – atual | **Mais Nítido** (freelance). No LinkedIn o projeto não usa esse nome |
+| 05/2026 – atual | **Mais Nítido** (Cognitiva Brasil). No LinkedIn o projeto não usa esse nome |
 | 04/11/2026 – atual | **Fotocord**, segundo período (diagramação, analytics, álbuns compartilhados) |
 | 04/2026 | Início de IA I e IA II (IFTM) |
 | 05/2026 | Google Cloud: GenAI e MLOps (3 badges) |

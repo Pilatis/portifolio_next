@@ -4,9 +4,9 @@
 
 | Campo | Valor |
 |-------|-------|
-| **Cliente** | Mais Nítido (contrato freelance direto, fora da Cognitiva) |
+| **Cliente** | Cognitiva Brasil (mesmo destinatário dos demais cases da empresa) |
 | **Tipo** | SaaS web em Bubble (no-code/low-code) |
-| **Meu papel** | Desenvolvedor freelancer e **responsável técnico** pela plataforma |
+| **Meu papel** | **Responsável técnico** pela plataforma, no trabalho da Cognitiva Brasil |
 | **Período** | LinkedIn: 05/2026 – atual. Entregas mais intensas de outubro a dezembro de 2026 |
 | **No LinkedIn** | Projeto "Plataforma B2B de Mentorias e Comunidades \| Bubble", sem o nome Mais Nítido e sem card de experiência |
 | **Status** | Em produção, com uma comunidade principal ativa |
@@ -138,7 +138,7 @@ Sou o responsável técnico pela plataforma:
 
 ## Itens para currículo
 
-- Atuo como responsável técnico freelancer de uma plataforma SaaS de mentoria em Bubble, com 77 backend workflows, 42 tipos de dados e integrações com Asaas, Whereby, Google Calendar e SendGrid.
+- Atuo como responsável técnico da Cognitiva Brasil em uma plataforma SaaS de mentoria em Bubble, com 77 backend workflows, 42 tipos de dados e integrações com Asaas, Whereby, Google Calendar e SendGrid.
 - Automatizei em produção a migração de taxonomia por comunidade, com trava de execução única e backup por vínculo, sem falhas.
 - Endureci privacidade e o webhook de pagamentos (validação de valor no servidor e crédito único) sem quebrar as telas de gestão.
 - Entreguei mentorias coletivas, avaliação bidirecional, crédito por sessão e um novo fluxo de resgate para mentores.
@@ -146,7 +146,7 @@ Sou o responsável técnico pela plataforma:
 
 ## Como contar em entrevista
 
-> "No Mais Nítido eu sou o responsável técnico de uma plataforma de mentoria feita em Bubble, como freelancer. Cuido de tudo: arquitetura, segurança, migração de dados e deploy, e falo toda semana com os clientes. O caso que mais gosto é a migração de taxonomia: cada comunidade passou a ter seus próprios conhecimentos, e eu automatizei a migração com backup e trava de execução única. Rodou em produção em centenas de vínculos sem nenhuma falha."
+> "No Mais Nítido eu sou o responsável técnico de uma plataforma de mentoria feita em Bubble, pela Cognitiva Brasil. Cuido de tudo: arquitetura, segurança, migração de dados e deploy, e falo toda semana com os clientes. O caso que mais gosto é a migração de taxonomia: cada comunidade passou a ter seus próprios conhecimentos, e eu automatizei a migração com backup e trava de execução única. Rodou em produção em centenas de vínculos sem nenhuma falha."
 
 ---
 

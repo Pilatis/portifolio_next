@@ -52,7 +52,7 @@ Não me vendo como "só front" nem "só back": o fio condutor é **entregar prod
 - **~3 anos** de experiência profissional (desde 12/2023 na Cognitiva/TechForge). O LinkedIn também marca 3 anos.
 - No LinkedIn o cargo na Cognitiva muda de Front-end para Full Stack em **01/2026**. O site mantém um card só, Full Stack desde 12/2023.
 - Atuação em **SaaS em produção com 60 mil usuários**.
-- **5 projetos** no portfólio: B2BHotel, Fotocord, Voxa e DR Insights (Cognitiva) e **Mais Nítido** (freelance, dentro da experiência de Full Stack).
+- **5 projetos** no portfólio: B2BHotel, Fotocord, Voxa, DR Insights e **Mais Nítido** (todos da Cognitiva Brasil, dentro da experiência de Full Stack).
 - **2 produtos próprios** (FreelaGoApp em construção, CoreNote publicado). Nenhum dos dois está no LinkedIn.
 - **19 certificações** no site (3 em andamento). O LinkedIn lista 10 e inclui duas NLW da Rocketseat que o site ainda não tem.
 - **Mais Nítido:** responsável técnico de um SaaS em Bubble com 77 backend workflows e 42 tipos de dados; migração de taxonomia em produção sem falhas. No LinkedIn o início aparece como **05/2026**.

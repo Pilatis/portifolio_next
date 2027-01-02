@@ -76,7 +76,7 @@ A partir do Grid, as seções são carregadas com `next/dynamic` e mostram `Sect
 | `freelago` | FreelaGoApp | https://freelagoapp.com.br | `building` | Web, iOS, Android | Java, Spring Boot, Next.js, Expo, PostgreSQL |
 | `corenote` | CoreNote | https://corenotedesk.com.br/ | `live` | Windows | Electron, React, TypeScript, SQLite, AWS Amplify |
 
-Assets em `public/images/brands/{id}/`. CoreNote tem 10 mídias (capa + 9 telas); FreelaGoApp só a capa.
+Assets em `public/images/brands/{id}/`. CoreNote tem capa, 2 vídeos e 16 telas; FreelaGoApp tem capa, 1 vídeo e 2 telas.
 
 ### Projetos de cliente (`projects`)
 
@@ -86,7 +86,7 @@ Assets em `public/images/brands/{id}/`. CoreNote tem 10 mídias (capa + 9 telas)
 | 2 | Fotocord | React, TypeScript, NestJS, PostgreSQL, Next.js (detalhe: + Expo, Node.js, Prisma, Keycloak, Docker) | 7 imagens + 2 vídeos | Cognitiva Brasil |
 | 3 | Voxa | React, Next.js, TypeScript, Chakra UI, Docker | 3 imagens + 1 vídeo | Cognitiva Brasil |
 | 4 | DR Insights | Next.js, React, TypeScript, Chakra UI, Java | 4 imagens | Cognitiva Brasil |
-| 5 | Mais Nítido | Sem ícones (Bubble; stack descrita no texto) | 11 imagens (`public/maisnitido/`) | Mais Nítido (freelance), sem logo |
+| 5 | Mais Nítido | Sem ícones (Bubble; stack descrita no texto) | 11 imagens + 2 vídeos (`public/maisnitido/` e `public/videos/`) | Cognitiva Brasil |
 
 **Ordem na home:** `HOME_PROJECT_IDS = [1, 2, 5, 3, 4]` (B2BHotel, Fotocord, Mais Nítido, Voxa, DR Insights). No modo Recrutador a home mostra só os IDs 1 e 2.
 

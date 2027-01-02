@@ -49,7 +49,7 @@ Hero → Sobre → Grid (diferenciais) → Marcas & Produtos → Projetos
 | **Sobre** | Humanizar (foto) e reforçar full stack com foco em qualidade |
 | **Grid** | Como eu trabalho (6 diferenciais), não lista projetos |
 | **Marcas & Produtos** | Produtos **próprios** (FreelaGoApp, CoreNote): mostra iniciativa e ownership total |
-| **Projetos** | "Uma pequena seleção de projetos recentes": 4 cases da Cognitiva + Mais Nítido (freelance) |
+| **Projetos** | "Uma pequena seleção de projetos recentes": 5 cases da Cognitiva, incluindo o Mais Nítido |
 | **Experiência** | Duas experiências: Desenvolvedor Full Stack (Cognitiva/TechForge, com o Mais Nítido entre os projetos) e Front-End freelancer (Ezap). Período com duração em anos e meses |
 | **Certificações** | Formação contínua; home mostra as 3 destaques mais recentes |
 | **Princípios** | Decisões de engenharia, não buzzwords; home mostra 3 |
@@ -68,7 +68,7 @@ Hero → Sobre → Grid (diferenciais) → Marcas & Produtos → Projetos
 | **Aplicação prática** | Detalhe | O que eu **fiz** de concreto |
 | **Impacto** | Detalhe | O que isso **mudou** no produto, usuário ou negócio |
 | **Mídias + legendas** | Carrossel | Prova visual; cada slide com título + o que a tela mostra |
-| **Associado a** | Detalhe | Cognitiva Brasil nos 4 cases da empresa; "Mais Nítido (freelance)" no case de mentoria |
+| **Associado a** | Detalhe | Cognitiva Brasil nos 5 cases, incluindo o Mais Nítido |
 | **Aviso de homologação** | Só no detalhe | Transparência sobre telas de teste e dados fictícios |
 
 ### 4.1 Padrão do texto longo
@@ -96,7 +96,7 @@ Evitar lista seca de tecnologias como narrativa. Privilegiar **responsabilidade,
 |---------------|----|---------|-------|----------|
 | 1º | 1 | B2BHotel | Front-End → Full Stack | [`docs/projetos/b2bhotel.md`](./docs/projetos/b2bhotel.md) |
 | 2º | 2 | Fotocord | Full Stack, dono dos pagamentos | [`docs/projetos/fotocord.md`](./docs/projetos/fotocord.md) |
-| 3º | 5 | Mais Nítido | Responsável técnico freelancer | [`docs/projetos/mais-nitido.md`](./docs/projetos/mais-nitido.md) |
+| 3º | 5 | Mais Nítido | Responsável técnico na Cognitiva Brasil | [`docs/projetos/mais-nitido.md`](./docs/projetos/mais-nitido.md) |
 | 4º | 3 | Voxa | Front-End | [`docs/projetos/voxa.md`](./docs/projetos/voxa.md) |
 | 5º | 4 | DR Insights | Front-End | [`docs/projetos/dr-insights.md`](./docs/projetos/dr-insights.md) |
 

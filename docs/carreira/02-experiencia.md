@@ -2,7 +2,7 @@
 
 No site há **duas** experiências: Desenvolvedor Full Stack e Ezap. A duração aparece ao lado da data, em anos e meses.
 
-O Mais Nítido é freelance em paralelo. No site ele **não** tem card de experiência: o projeto entra dentro da experiência de Full Stack.
+O Mais Nítido é um projeto da Cognitiva Brasil. No site ele **não** tem card de experiência: o projeto entra dentro da experiência de Full Stack.
 
 O LinkedIn conta a mesma trajetória de outro jeito: a Cognitiva aparece em dois cargos. Detalhes em [06-linkedin.md](./06-linkedin.md).
 
@@ -54,7 +54,7 @@ Atuo como Desenvolvedor Full Stack em produtos digitais **em produção** (web e
 - Evolução de front-end (React, Next.js, TypeScript) para atuação full stack ponta a ponta em sistemas em produção, incluindo plataforma SaaS com 60 mil usuários e B2BHotel na AWS (integração bancária via Banco Inter).
 - Desenvolvimento de APIs REST em Java (Spring Boot) e Node.js/NestJS com PostgreSQL e Prisma, com regras de negócio, RBAC, autenticação Keycloak e fluxos financeiros críticos.
 - Atuação em 4 repositórios no Fotocord (React Native, NestJS, Next.js e Python): pagamentos, criptografia com pgcrypto e novos grids de diagramação.
-- Responsável técnico freelance no SaaS Mais Nítido (desde 05/2026): arquitetura, migração de dados em produção, integrações (Asaas, Google Calendar, Whereby) e uso de Claude via MCP com escrita restrita ao ambiente de teste.
+- Responsável técnico no SaaS Mais Nítido da Cognitiva Brasil (desde 05/2026): arquitetura, migração de dados em produção, integrações (Asaas, Google Calendar, Whereby) e uso de Claude via MCP com escrita restrita ao ambiente de teste.
 - Práticas de engenharia: code reviews, testes com Jest e React Testing Library, Docker, Git (GitHub/GitLab), CI/CD e metodologias ágeis (Scrum e Kanban).
 
 ### O que aprendi
@@ -79,19 +79,19 @@ O LinkedIn também cita **Gradle** no cargo Full Stack.
 
 ---
 
-## 2. Mais Nítido — freelance, sem card de experiência
+## 2. Mais Nítido — Cognitiva Brasil, sem card de experiência
 
 | Campo | Valor |
 |-------|-------|
 | **Como aparece no site** | Projeto dentro da experiência de Full Stack. Sem card "Desenvolvedor Freelancer" |
-| **Papel real** | Responsável técnico, contrato freelance direto, fora da Cognitiva |
+| **Papel real** | Responsável técnico, projeto da Cognitiva Brasil |
 | **Período** | LinkedIn: 05/2026 – atual. Entregas mais intensas de 10/2026 a 12/2026 |
 | **Local** | Remoto |
 | **Detalhes** | [../projetos/mais-nitido.md](../projetos/mais-nitido.md) |
 
 ### Resumo
 
-Responsável técnico, como freelancer, por uma plataforma SaaS de mentoria profissional para comunidades e empresas, construída em Bubble. Cuido de auditoria, arquitetura, implementação, migração de dados, segurança, documentação e deploy, com relatórios e reuniões semanais com os clientes.
+Responsável técnico, pela Cognitiva Brasil, de uma plataforma SaaS de mentoria profissional para comunidades e empresas, construída em Bubble. Cuido de auditoria, arquitetura, implementação, migração de dados, segurança, documentação e deploy, com relatórios e reuniões semanais com os clientes.
 
 No LinkedIn o projeto se chama **"Plataforma B2B de Mentorias e Comunidades | Bubble"** e o texto cita comunidades, mentores, mentorados, e-mails, Google Calendar e Asaas. Não usa o nome Mais Nítido.
 

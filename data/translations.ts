@@ -90,6 +90,18 @@ Stack: Java/Spring Boot 3 API, Next.js 15 web (BFF), Expo/React Native apps, Key
               title: "FreelaGoApp",
               description: "Brand cover — freelance and company, in the same app.",
             },
+            {
+              title: "Product walkthrough",
+              description: "Short tour of the marketing site, from the hero to the in-app assistants.",
+            },
+            {
+              title: "Homepage hero",
+              description: "Public homepage: hire verified professionals or sign up to work.",
+            },
+            {
+              title: "Léo and Lia",
+              description: "The in-product assistants and the contact form at the bottom of the homepage.",
+            },
           ],
         },
         {
@@ -120,40 +132,76 @@ Editor: TipTap (MD/TXT), auto-save, Command Palette, in-note find, Focus mode. V
               description: "Brand cover — every note, in the right place.",
             },
             {
-              title: "Home & onboarding",
-              description: "First-run guidance: Ctrl+N, Ctrl+P, and Vault setup in Preferences.",
+              title: "Open, edit, search",
+              description: "Desktop demo: open notes, edit the text, and search the library.",
             },
             {
-              title: "Pinned note & checklist",
-              description: "Editor with tags, formatting toolbar, checklists, and local attachments.",
+              title: "Official site",
+              description: "Walkthrough of corenotedesk.com.br, from the product screens to the download.",
             },
             {
-              title: "Focus mode",
-              description: "Distraction-free writing — chrome gone, text in the center.",
+              title: "Library and editor",
+              description: "Folders, tags, and the open note in the same window.",
             },
             {
-              title: "Manage tags",
-              description: "Rename or delete tags across notes from one place.",
+              title: "Text editor",
+              description: "Markdown note with checklist, tags, and the formatting toolbar.",
             },
             {
               title: "Find in note",
               description: "Ctrl+F highlights matches and moves between them inside the open note.",
             },
             {
-              title: "Images in notes",
-              description: "Moodboard-style note with paste/drop attachments stored locally.",
+              title: "Global search",
+              description: "Command Palette finds notes and folders by title, tags, and content.",
+            },
+            {
+              title: "Focus mode",
+              description: "Distraction-free writing — chrome gone, text in the center.",
+            },
+            {
+              title: "Tags in the sidebar",
+              description: "Filter the library by tag without leaving the editor.",
             },
             {
               title: "Unlock vault",
               description: "Master password gate when opening a protected note.",
             },
             {
+              title: "Manage tags",
+              description: "Rename or delete tags across notes from one place.",
+            },
+            {
               title: "Change vault password",
               description: "Preferences can rotate the master password and rewrite protected notes.",
             },
             {
-              title: "Local sync & backup",
-              description: "Folder mirror on disk, full backup, and readable export — no cloud notes API.",
+              title: "Local backup",
+              description: "Automatic backup on disk, restore, and readable files — no cloud notes API.",
+            },
+            {
+              title: "How it works",
+              description: "Official site: files stay on the computer, local organization, no required account.",
+            },
+            {
+              title: "Features",
+              description: "Official site: editor, search, focus mode, tags, vault, and offline use.",
+            },
+            {
+              title: "Security",
+              description: "Official site: encryption at rest, master password, and password change.",
+            },
+            {
+              title: "App page",
+              description: "Dedicated product page with the library and editor screenshot.",
+            },
+            {
+              title: "Screenshot lightbox",
+              description: "App page lightbox for inspecting a product screenshot.",
+            },
+            {
+              title: "Site hero",
+              description: "Official homepage hero with the live app mockup.",
             },
           ],
         },
@@ -262,7 +310,7 @@ The project involved challenges such as multi-profile access control, complex op
 
 The platform is built on Bubble, with 77 backend workflows, 42 data types and integrations with Asaas (card and PIX payments), Whereby (video rooms and transcription), Google Calendar, SendGrid and Microsoft Clarity. There are four profiles: mentee, mentor, HR (always tied to a single community) and Admin, the only global role.
 
-I work as a freelance technical lead, owning auditing, architecture, implementation, data migration, security, documentation and deployment. Everything is built in the test environment first and only goes to production after client approval, with a savepoint before every structural change. Every week I send a non-technical report and run a meeting with screenshots and clickable prototypes.
+I work as the technical lead for Cognitiva Brasil on this product, owning auditing, architecture, implementation, data migration, security, documentation and deployment. Everything is built in the test environment first and only goes to production after client approval, with a savepoint before every structural change. Every week I send a non-technical report and run a meeting with screenshots and clickable prototypes.
 
 Recent deliveries include group mentoring sessions with invite links, two-way reviews with locked scores, per-session pricing set by each mentor, a new payout flow for mentors with invoice and status tracking, and tracking of mentoring demand with no matching mentor. The most delicate work was migrating the knowledge taxonomy to a per-community model in production, and hardening privacy and the payment webhook in an app already in use, without breaking the HR and Admin screens.`,
           practicalApplication:
@@ -281,6 +329,8 @@ Recent deliveries include group mentoring sessions with invite links, two-way re
             { title: "Community analytics (HR)", description: "Scheduled and completed sessions, mentors, new and total mentees, most common knowledge areas, engagement rankings and the overall review average." },
             { title: "Completed sessions", description: "History of completed sessions, with a period filter and a shortcut to each session's reviews." },
             { title: "Admin area", description: "The global view of the platform: communities, mentors, demand, taxonomy, credits, payments and the video call center, opened per community." },
+            { title: "Screen tour", description: "Short walkthrough of the portfolio screens, from sign-up to the admin call center." },
+            { title: "Cognitiva Brasil", description: "Official site of Cognitiva Brasil, the company behind this product." },
           ],
         },
       ],
@@ -619,6 +669,18 @@ Stack: API Java/Spring Boot 3, web Next.js 15 (BFF), app Expo/React Native, aute
               title: "FreelaGoApp",
               description: "Capa da marca — freela e empresa, tudo no mesmo app.",
             },
+            {
+              title: "Passeio pelo produto",
+              description: "Tour curto do site, do hero aos assistentes dentro da plataforma.",
+            },
+            {
+              title: "Hero da homepage",
+              description: "Homepage pública: contratar profissionais verificados ou cadastrar-se para trabalhar.",
+            },
+            {
+              title: "Léo e Lia",
+              description: "Os assistentes do produto e o formulário de contato no fim da homepage.",
+            },
           ],
         },
         {
@@ -649,40 +711,76 @@ Editor TipTap (MD/TXT), auto-save, Command Palette, busca na nota e modo foco. C
               description: "Capa da marca — cada nota, no lugar certo.",
             },
             {
-              title: "Home e onboarding",
-              description: "Primeiro uso: Ctrl+N, Ctrl+P e setup do Cofre nas Preferências.",
+              title: "Abrir, editar e buscar",
+              description: "Demo no desktop: abrir notas, editar o texto e buscar na biblioteca.",
             },
             {
-              title: "Nota fixada e checklist",
-              description: "Editor com tags, toolbar, checklists e anexos locais.",
+              title: "Site oficial",
+              description: "Passeio em corenotedesk.com.br, das telas do produto ao download.",
             },
             {
-              title: "Modo foco",
-              description: "Escrita sem distração — chrome fora, texto no centro.",
+              title: "Biblioteca e editor",
+              description: "Pastas, etiquetas e a nota aberta na mesma janela.",
             },
             {
-              title: "Gerenciar tags",
-              description: "Renomear ou excluir tags em todas as notas.",
+              title: "Editor de texto",
+              description: "Nota em Markdown com checklist, tags e barra de formatação.",
             },
             {
               title: "Busca na nota",
               description: "Ctrl+F destaca as ocorrências e avança entre elas na nota aberta.",
             },
             {
-              title: "Imagens na nota",
-              description: "Nota tipo moodboard com anexos colados/arrastados no disco local.",
+              title: "Busca global",
+              description: "A Command Palette encontra notas e pastas por título, tags e conteúdo.",
+            },
+            {
+              title: "Modo foco",
+              description: "Escrita sem distração — chrome fora, texto no centro.",
+            },
+            {
+              title: "Etiquetas na barra lateral",
+              description: "Filtrar a biblioteca por tag sem sair do editor.",
             },
             {
               title: "Desbloquear cofre",
               description: "Senha mestra ao abrir uma nota protegida.",
             },
             {
+              title: "Gerenciar tags",
+              description: "Renomear ou excluir tags em todas as notas.",
+            },
+            {
               title: "Trocar senha do cofre",
               description: "Preferências permitem trocar a senha mestra e regravar as notas protegidas.",
             },
             {
-              title: "Sync e backup local",
-              description: "Espelho em pasta, backup completo e export legível — sem API de notas na nuvem.",
+              title: "Backup local",
+              description: "Backup automático no disco, restauração e arquivos legíveis — sem API de notas na nuvem.",
+            },
+            {
+              title: "Como funciona",
+              description: "Site oficial: arquivos no computador, organização local e sem conta obrigatória.",
+            },
+            {
+              title: "Recursos",
+              description: "Site oficial: editor, busca, modo foco, etiquetas, cofre e uso offline.",
+            },
+            {
+              title: "Segurança",
+              description: "Site oficial: criptografia em repouso, senha mestra e troca de senha.",
+            },
+            {
+              title: "Página do app",
+              description: "Página dedicada com o print da biblioteca e do editor.",
+            },
+            {
+              title: "Lightbox do print",
+              description: "Lightbox da página do app para inspecionar um print do produto.",
+            },
+            {
+              title: "Hero do site",
+              description: "Hero da homepage oficial com o mockup do app.",
             },
           ],
         },
@@ -824,7 +922,7 @@ Um dos destaques do projeto foi a implementação de um mapa interativo, que exi
 
 A plataforma é construída em Bubble, com 77 backend workflows, 42 tipos de dados e integrações com Asaas (pagamentos por cartão e PIX), Whereby (salas de vídeo e transcrição), Google Calendar, SendGrid e Microsoft Clarity. São quatro perfis: mentorado, mentor, RH (sempre ligado a uma única comunidade) e Admin, o único papel global.
 
-Atuo como desenvolvedor freelancer e responsável técnico, cuidando de auditoria, arquitetura, implementação, migração de dados, segurança, documentação e deploy. Tudo é feito primeiro no ambiente de teste e só vai para produção com aprovação dos clientes, com savepoint antes de cada mudança estrutural. Toda semana envio um relatório em linguagem não técnica e conduzo uma reunião com prints e protótipos clicáveis.
+Atuo como responsável técnico da Cognitiva Brasil neste produto, cuidando de auditoria, arquitetura, implementação, migração de dados, segurança, documentação e deploy. Tudo é feito primeiro no ambiente de teste e só vai para produção com aprovação dos clientes, com savepoint antes de cada mudança estrutural. Toda semana envio um relatório em linguagem não técnica e conduzo uma reunião com prints e protótipos clicáveis.
 
 Entre as entregas recentes estão as mentorias coletivas com link de convite, a avaliação nos dois sentidos com nota travada, o valor da sessão definido por cada mentor, um novo fluxo de resgate para mentores com nota fiscal e acompanhamento de status, e o registro de demandas sem mentor. O trabalho mais delicado foi migrar a taxonomia de conhecimentos para um modelo por comunidade em produção, e endurecer a privacidade e o webhook de pagamentos num app já em uso, sem quebrar as telas de RH e Admin.`,
           practicalApplication:
@@ -843,6 +941,8 @@ Entre as entregas recentes estão as mentorias coletivas com link de convite, a 
             { title: "Analytics da comunidade (RH)", description: "O painel mostra mentorias agendadas e realizadas, mentores, mentorados novos e acumulados, conhecimentos mais presentes, rankings de engajamento e a média geral das avaliações." },
             { title: "Mentorias executadas", description: "É o histórico das sessões realizadas, com filtro de período e atalho para ver as avaliações de cada uma." },
             { title: "Área do Admin", description: "É a visão global da Mais Nítido: comunidades, mentores, demandas, taxonomia, créditos, pagamentos e a central de chamadas por vídeo, que é escolhida por comunidade." },
+            { title: "Passeio pelas telas", description: "Vídeo curto com as telas do portfólio, do cadastro à central de chamadas do admin." },
+            { title: "Cognitiva Brasil", description: "Site oficial da Cognitiva Brasil, empresa responsável por este produto." },
           ],
         },
       ],
