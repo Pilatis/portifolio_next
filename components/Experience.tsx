@@ -7,7 +7,7 @@ import { workExperience } from "@/data";
 import { useLanguage } from "@/context/LanguageContext";
 import { useIsDesktop } from "@/hooks/useIsDesktop";
 import { Button } from "./ui/MovingBorders";
-import { StackIconRow } from "./ui/StackIconRow";
+import { resolveFullStackIcons, StackIconRow } from "./ui/StackIconRow";
 import { formatExperienceDuration } from "@/lib/formatExperienceDuration";
 import { cn } from "@/lib/utils";
 
@@ -36,6 +36,7 @@ type ExpCardBodyProps = {
   desc: string;
   thumbnail?: string;
   iconLists: string[];
+  iconListsDetail?: string[];
   viewDetails: string;
   href: string;
 };
@@ -49,6 +50,7 @@ function ExpCardBody({
   desc,
   thumbnail,
   iconLists,
+  iconListsDetail,
   viewDetails,
   href,
 }: ExpCardBodyProps) {
@@ -87,7 +89,13 @@ function ExpCardBody({
 
         {iconLists.length > 0 && (
           <div className="mt-4 flex flex-wrap items-center">
-            <StackIconRow icons={iconLists} maxVisible={8} size="md" overlap="margin" />
+            <StackIconRow
+              icons={iconLists}
+              fullIcons={resolveFullStackIcons(iconLists, iconListsDetail)}
+              maxVisible={8}
+              size="md"
+              overlap="margin"
+            />
           </div>
         )}
 
@@ -130,6 +138,7 @@ const Experience = () => {
             desc: item?.desc ?? "",
             thumbnail: card.thumbnail,
             iconLists: card.iconLists,
+            iconListsDetail: card.iconListsDetail,
             viewDetails: experienceT.viewDetails,
             href: `/experience/${card.id}`,
           };

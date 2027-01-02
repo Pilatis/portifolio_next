@@ -418,6 +418,13 @@ Recent deliveries include group mentoring sessions with invite links, two-way re
       outcomesTitle: "Positive outcomes",
       stackTitle: "Tech stack",
       relatedProjectsTitle: "Related projects",
+      stackGroups: {
+        frontend: "Front-end",
+        backend: "Back-end & APIs",
+        data: "Data",
+        mobile: "Mobile",
+        infra: "Infra & quality",
+      },
       items: [
         {
           id: "cognitiva",
@@ -427,7 +434,7 @@ Recent deliveries include group mentoring sessions with invite links, two-way re
           location: "Brazil",
           desc: "Full stack development in production with end-to-end ownership of APIs, data modeling, React and Next.js interfaces, and critical financial flows on a SaaS platform with 60k users.",
           summary:
-            "At Cognitiva Brasil (TechForge) I work as a Full Stack Developer on digital products in production (web and mobile). I own demands from requirements to delivery: business rules, APIs, interfaces, and integrations. The work includes Java with Spring Boot, React, Next.js, TypeScript, PostgreSQL, and agile practices with Scrum, code review, and Git.",
+            "At Cognitiva Brasil (TechForge) I work as a Full Stack Developer on digital products in production (web and mobile). I own demands from requirements to delivery: business rules, APIs, interfaces, and integrations. The work includes Java with Spring Boot, NestJS, React, Next.js, React Native, TypeScript, PostgreSQL, Keycloak, and agile practices with Scrum, code review, and Git.",
           works: [
             {
               title: "End-to-end product delivery",
@@ -474,9 +481,9 @@ Recent deliveries include group mentoring sessions with invite links, two-way re
           company: "Ezap Comunicação Integrada para Empresas",
           period: "01/2025 to 03/2025",
           location: "Brazil",
-          desc: "Built an onboarding and self-service system in React.js with guided flows that simplified complex tasks for end users.",
+          desc: "Built an onboarding and self-service system in React.js and Next.js with guided flows that simplified complex tasks for end users.",
           summary:
-            "Freelance Front-End engagement for Ezap Comunicação Integrada para Empresas. I built an onboarding and self-service experience in React.js, with guided flows and reusable components aligned to business needs.",
+            "Freelance Front-End engagement for Ezap Comunicação Integrada para Empresas. I built an onboarding and self-service experience in React.js and Next.js, with guided flows, reusable components, and accessible UI aligned to business needs.",
           works: [
             {
               title: "Onboarding and self-service",
@@ -1044,6 +1051,13 @@ Entre as entregas recentes estão as mentorias coletivas com link de convite, a 
       outcomesTitle: "Resultados positivos",
       stackTitle: "Stack técnica",
       relatedProjectsTitle: "Projetos relacionados",
+      stackGroups: {
+        frontend: "Front-end",
+        backend: "Back-end e APIs",
+        data: "Dados",
+        mobile: "Mobile",
+        infra: "Infra e qualidade",
+      },
       items: [
         {
           id: "cognitiva",
@@ -1053,7 +1067,7 @@ Entre as entregas recentes estão as mentorias coletivas com link de convite, a 
           location: "Brasil",
           desc: "Desenvolvimento full stack em produção com ownership ponta a ponta de APIs, modelagem de dados, interfaces React e Next.js, e fluxos financeiros críticos em SaaS com 60 mil usuários.",
           summary:
-            "Na Cognitiva Brasil (TechForge) atuo como Desenvolvedor Full Stack em produtos digitais em produção (web e mobile). Faço ownership de demandas do requisito à entrega: regras de negócio, APIs, interfaces e integrações. O trabalho inclui Java com Spring Boot, React, Next.js, TypeScript, PostgreSQL e práticas ágeis com Scrum, code review e Git.",
+            "Na Cognitiva Brasil (TechForge) atuo como Desenvolvedor Full Stack em produtos digitais em produção (web e mobile). Faço ownership de demandas do requisito à entrega: regras de negócio, APIs, interfaces e integrações. O trabalho inclui Java com Spring Boot, NestJS, React, Next.js, React Native, TypeScript, PostgreSQL, Keycloak e práticas ágeis com Scrum, code review e Git.",
           works: [
             {
               title: "Entrega ponta a ponta",
@@ -1100,9 +1114,9 @@ Entre as entregas recentes estão as mentorias coletivas com link de convite, a 
           company: "Ezap Comunicação Integrada para Empresas",
           period: "01/2025 a 03/2025",
           location: "Brasil",
-          desc: "Desenvolvi um sistema de onboarding e autoatendimento em React.js, com fluxos guiados que simplificaram tarefas complexas para o usuário.",
+          desc: "Desenvolvi um sistema de onboarding e autoatendimento em React.js e Next.js, com fluxos guiados que simplificaram tarefas complexas para o usuário.",
           summary:
-            "Atuação freelance de Front-End na Ezap Comunicação Integrada para Empresas. Construí uma experiência de onboarding e autoatendimento em React.js, com fluxos guiados e componentes reutilizáveis alinhados às necessidades do negócio.",
+            "Atuação freelance de Front-End na Ezap Comunicação Integrada para Empresas. Construí uma experiência de onboarding e autoatendimento em React.js e Next.js, com fluxos guiados, componentes reutilizáveis e UI acessível alinhados às necessidades do negócio.",
           works: [
             {
               title: "Onboarding e autoatendimento",

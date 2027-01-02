@@ -31,7 +31,7 @@ O LinkedIn conta a mesma trajetória de outro jeito: a Cognitiva aparece em dois
 
 ### Resumo
 
-Atuo como Desenvolvedor Full Stack em produtos digitais **em produção** (web e mobile). Faço ownership de demandas do requisito à entrega: regras de negócio, APIs, interfaces e integrações. O trabalho inclui Java com Spring Boot, React, Next.js, TypeScript, PostgreSQL e práticas ágeis com Scrum, code review e Git.
+Atuo como Desenvolvedor Full Stack em produtos digitais **em produção** (web e mobile). Faço ownership de demandas do requisito à entrega: regras de negócio, APIs, interfaces e integrações. O trabalho inclui Java com Spring Boot, NestJS, React, Next.js, React Native, TypeScript, PostgreSQL, Keycloak e práticas ágeis com Scrum, code review e Git.
 
 **Frase curta (card do site):** desenvolvimento full stack em produção com ownership ponta a ponta de APIs, modelagem de dados, interfaces React e Next.js, e fluxos financeiros críticos em SaaS com **60 mil usuários**.
 
@@ -136,7 +136,7 @@ Bubble (backend workflows, API Connector, privacy rules) · Asaas · Whereby · 
 
 ### Resumo no site
 
-Atuação freelance de Front-End. Construí uma experiência de **onboarding e autoatendimento em React.js**, com fluxos guiados e componentes reutilizáveis alinhados às necessidades do negócio.
+Atuação freelance de Front-End. Construí uma experiência de **onboarding e autoatendimento em React.js e Next.js**, com fluxos guiados, componentes reutilizáveis e UI acessível alinhados às necessidades do negócio.
 
 ### O que o LinkedIn descreve com mais detalhe
 
@@ -169,5 +169,5 @@ Atuação freelance de Front-End. Construí uma experiência de **onboarding e a
 
 | Fonte | Stack |
 |-------|-------|
-| Site | React · TypeScript · Tailwind CSS · Git |
+| Site | React · Next.js · TypeScript · Tailwind CSS · Git · Radix UI · Intro.js |
 | LinkedIn | React · Next.js · Radix UI · Intro.js |

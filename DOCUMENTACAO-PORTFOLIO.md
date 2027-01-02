@@ -59,7 +59,7 @@ A partir do Grid, as seções são carregadas com `next/dynamic` e mostram `Sect
 - **Grid:** 6 cards; `visibleIn` define o que aparece em cada modo (recrutador vê 3).
 - **Marcas & Produtos:** card com logo, tagline, status ("Ao vivo" / "Em construção"), capa/carrossel, stack (até 5), plataformas e CTAs "Abrir site" e "Ver detalhes".
 - **Projetos:** capa, título, descrição curta, até 5 ícones de stack com tooltip (`STACK_LABELS`), "Ver projeto". Ordem: `HOME_PROJECT_IDS = [1, 2, 5, 3, 4]`.
-- **Experiência:** cards com cargo, empresa, período, duração em anos e meses, frase-resumo e stack; detalhe com resumo, trabalhos, aprendizados, resultados e projetos relacionados. Hoje são dois cards: `cognitiva` e `ezap`.
+- **Experiência:** cards com cargo, empresa, período, duração em anos e meses, frase-resumo e stack (até 8 ícones, com `+N` para o restante de `iconListsDetail`). Detalhe em duas colunas: trabalhos, aprendizados, resultados e projetos relacionados à esquerda; stack agrupada (front, back, dados, mobile, infra) na sidebar. Hoje são dois cards: `cognitiva` e `ezap`.
 - **Certificações:** home mostra as 3 `featured` mais recentes; página completa com busca e filtro por categoria. Período em MM/AAAA; `issuedAt: null` = "Em andamento".
 - **Princípios:** home mostra os `featured` (3); página completa com os 9.
 - **Abordagem:** 3 cards com `CanvasRevealEffect` no hover.
@@ -157,4 +157,4 @@ Lista completa: [`docs/carreira/05-certificacoes.md`](./docs/carreira/05-certifi
 1. Adicionar em `workExperience` e em `experience.items` (pt e en).
 2. Atualizar `docs/carreira/02-experiencia.md` e, se o LinkedIn mudar, `docs/carreira/06-linkedin.md`.
 
-> Stack nos cards: só os **5 primeiros** ícones de `iconLists` aparecem. Para a página de detalhe use `iconListsDetail`.
+> Stack nos cards de projeto e marca: só os **5 primeiros** ícones de `iconLists` aparecem. Na experiência, o card mostra até **8**. Para a página de detalhe use `iconListsDetail` e, na experiência, `stackGroups`.

@@ -147,6 +147,7 @@ export const STACK_LABELS: Record<string, string> = {
   "/js.png": "JavaScript",
   "/sqlserver.svg": "SQL Server",
   "/sqlserver.png": "SQL Server",
+  "/cloud.svg": "AWS",
 };
 
 /** Marcas e produtos próprios (não cases de cliente). FreelaGoApp primeiro = marca principal. */
@@ -1151,6 +1152,20 @@ export const companies = [
   },
 ];
 
+export type ExperienceStackGroupId =
+  | "frontend"
+  | "backend"
+  | "data"
+  | "mobile"
+  | "infra";
+
+export type ExperienceStackGroup = {
+  id: ExperienceStackGroupId;
+  icons: string[];
+  /** Tecnologias sem ícone no repositório; aparecem como chip de texto. */
+  extras?: string[];
+};
+
 export type WorkExperienceItem = {
   id: string;
   title: string;
@@ -1162,7 +1177,11 @@ export type WorkExperienceItem = {
   endedAt: string | null;
   location: string;
   thumbnail: string;
+  companyLogo?: string;
   iconLists: string[];
+  /** Stack completa na página de detalhes. */
+  iconListsDetail?: string[];
+  stackGroups?: ExperienceStackGroup[];
   /** Projetos do portfólio ligados a esta experiência */
   relatedProjectIds?: number[];
 };
@@ -1177,10 +1196,22 @@ export const workExperience: WorkExperienceItem[] = [
     endedAt: null,
     location: "Brasil",
     thumbnail: "/exp1.svg",
+    companyLogo: "/cognitiva_brasil_tecnologias_educacionais_logo.jpg",
     iconLists: [
       "/java.svg",
       "/spring.svg",
+      "/nestjs.svg",
+      "/re.svg",
+      "/next.svg",
+      "/ts.svg",
+      "/postgresql.svg",
+      "/keycloak.svg",
+    ],
+    iconListsDetail: [
+      "/java.svg",
+      "/spring.svg",
       "/nodejs.svg",
+      "/nestjs.svg",
       "/js.png",
       "/ts.svg",
       "/re.svg",
@@ -1189,11 +1220,55 @@ export const workExperience: WorkExperienceItem[] = [
       "/css.png",
       "/postgresql.svg",
       "/sqlserver.svg",
+      "/prisma.svg",
+      "/keycloak.svg",
       "/chakra.svg",
       "/expo.svg",
       "/tail.svg",
       "/dock.svg",
+      "/cloud.svg",
       "/git.svg",
+    ],
+    stackGroups: [
+      {
+        id: "frontend",
+        icons: [
+          "/re.svg",
+          "/next.svg",
+          "/ts.svg",
+          "/js.png",
+          "/html.png",
+          "/css.png",
+          "/chakra.svg",
+          "/tail.svg",
+        ],
+      },
+      {
+        id: "backend",
+        icons: [
+          "/java.svg",
+          "/spring.svg",
+          "/nodejs.svg",
+          "/nestjs.svg",
+          "/keycloak.svg",
+        ],
+        extras: ["Python (FastAPI, Celery)", "GraphQL"],
+      },
+      {
+        id: "data",
+        icons: ["/postgresql.svg", "/sqlserver.svg", "/prisma.svg"],
+        extras: ["Redis"],
+      },
+      {
+        id: "mobile",
+        icons: ["/expo.svg"],
+        extras: ["React Native"],
+      },
+      {
+        id: "infra",
+        icons: ["/dock.svg", "/cloud.svg", "/git.svg"],
+        extras: ["Jest", "React Testing Library", "CI/CD"],
+      },
     ],
     relatedProjectIds: [3, 1, 5, 4, 2],
   },
@@ -1206,7 +1281,19 @@ export const workExperience: WorkExperienceItem[] = [
     endedAt: "2025-03",
     location: "Brasil",
     thumbnail: "/exp2.svg",
-    iconLists: ["/re.svg", "/ts.svg", "/git.svg", "/tail.svg"],
+    iconLists: ["/re.svg", "/next.svg", "/ts.svg", "/tail.svg", "/git.svg"],
+    iconListsDetail: ["/re.svg", "/next.svg", "/ts.svg", "/tail.svg", "/git.svg"],
+    stackGroups: [
+      {
+        id: "frontend",
+        icons: ["/re.svg", "/next.svg", "/ts.svg", "/tail.svg"],
+        extras: ["Radix UI", "Intro.js"],
+      },
+      {
+        id: "infra",
+        icons: ["/git.svg"],
+      },
+    ],
   },
 ];
 
