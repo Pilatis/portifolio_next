@@ -200,11 +200,11 @@ export const brandProducts: BrandProduct[] = [
       { src: "/images/brands/corenote/02-editor-checklist.jpg", type: "image" },
       { src: "/images/brands/corenote/03-focus-mode.jpg", type: "image" },
       { src: "/images/brands/corenote/04-manage-tags.jpg", type: "image" },
-      { src: "/images/brands/corenote/05-links.jpg", type: "image" },
+      { src: "/images/brands/corenote/05-find-in-note.jpg", type: "image" },
       { src: "/images/brands/corenote/06-moodboard.jpg", type: "image" },
       { src: "/images/brands/corenote/07-vault-unlock.jpg", type: "image" },
+      { src: "/images/brands/corenote/08-vault-setup.jpg", type: "image" },
       { src: "/images/brands/corenote/09-sync-data.jpg", type: "image" },
-      { src: "/images/brands/corenote/10-trash.jpg", type: "image" },
     ],
     iconLists: [
       "/electron.svg",

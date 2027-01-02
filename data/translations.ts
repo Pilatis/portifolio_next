@@ -99,13 +99,13 @@ Stack: Java/Spring Boot 3 API, Next.js 15 web (BFF), Expo/React Native apps, Key
           des: "A local-first desktop hub for notes and long writing — Quiet Dark, focus mode, and files under your control, without needing the cloud for daily work.",
           fullDes: `Most note apps push you into accounts, sync, and servers by default — even when you just want focused writing, ownership of your files, and protection for what is sensitive. CoreNote is a desktop hub for notes and texts — a “second brain” on the PC — with Quiet Dark aesthetics, minimal chrome, and typography for long reading, without depending on the internet day to day.
 
-Create and edit Markdown and plain text with auto-save, familiar shortcuts, and a rich TipTap editor (headings, lists, checklists, images, link previews). Organize with nested folders, tags, pins, archive, and trash. Command Palette (Ctrl+P) searches titles, tags, and content locally; Focus mode (Ctrl+Shift+F) clears the chrome. The Vault encrypts notes at rest with a master password (Argon2id), unlocks per note, and auto-locks after idle time. Optional local sync folder mirrors readable notes to Explorer — point it at OneDrive/Dropbox if you want; CoreNote never runs a cloud account or uploads plaintext.
+Create and edit Markdown and plain text with auto-save, familiar shortcuts, and a rich TipTap editor (headings, lists, checklists, images, link previews). Organize with nested folders, tags, pins, archive, and trash. Command Palette (Ctrl+P) searches titles, tags, and content locally; Ctrl+F finds and highlights text inside the open note; Focus mode (Ctrl+Shift+F) clears the chrome. The Vault encrypts notes at rest with a master password (Argon2id), unlocks per note, lets you change that password, and auto-locks after idle time. Optional local sync folder mirrors readable notes to Explorer — point it at OneDrive/Dropbox if you want; CoreNote never runs a cloud account or uploads plaintext.
 
-Public v0.3.0 ships for Windows x64 (NSIS). The marketing site only presents the product and delivers the installer — notes stay on your machine.`,
+The Windows x64 build (NSIS) is the public desktop app. The marketing site only presents the product and delivers the installer — notes stay on your machine.`,
           desTechnical: "Electron + React local-first notes hub: MD/TXT on disk, SQLite metadata, TipTap editor, Argon2id/AES vault in the main process; Amplify static site only for marketing and the installer.",
-          fullDesTechnical: `CoreNote is a local-first desktop notes hub (v0.3.0, Windows x64 NSIS). Electron + React renderer; domain in @corenote/core (ports/use-cases, no Electron/React coupling); note bodies as files on disk; metadata in SQLite (sql.js); crypto (@corenote/crypto) and key access only in main — Zod-validated IPC, contextIsolation + sandbox on.
+          fullDesTechnical: `CoreNote is a local-first desktop notes hub (Windows x64 NSIS). Electron + React renderer; domain in @corenote/core (ports/use-cases, no Electron/React coupling); note bodies as files on disk; metadata in SQLite (sql.js); crypto (@corenote/crypto) and key access only in main — Zod-validated IPC, contextIsolation + sandbox on.
 
-Editor: TipTap (MD/TXT), auto-save, Command Palette, Focus mode. Vault: Argon2id-derived master key, AES-256-GCM at rest, per-note unlock, idle auto-lock. SyncPort/AuthPort exist as seams (no-op today) for a future optional E2E sync where the cloud would only see ciphertext. CoreNoteWeb is Next.js 15 static export on AWS Amplify Hosting + CDN — landing, license popup, SmartScreen notice, download links. GitLab Releases host CoreNote-Setup-0.3.0.exe; the app checks that API for updates (manual, no auto-install). Amplify and GitLab do not host notes or expose a content API — source of truth remains under %APPDATA%\\CoreNote\\corenote\\.`,
+Editor: TipTap (MD/TXT), auto-save, Command Palette, in-note find, Focus mode. Vault: Argon2id-derived master key, AES-256-GCM at rest, per-note unlock, password change with re-encryption, idle auto-lock. SyncPort/AuthPort exist as seams (no-op today) for a future optional E2E sync where the cloud would only see ciphertext. CoreNoteWeb is Next.js 15 static export on AWS Amplify Hosting + CDN — landing, app page, license popup, SmartScreen notice, download links. GitLab Releases host the Windows installer; the app checks that API for updates (manual, no auto-install). Amplify and GitLab do not host notes or expose a content API — source of truth remains under %APPDATA%\\CoreNote\\corenote\\.`,
           pillars: [
             { title: "MD & TXT editor", description: "TipTap Markdown, auto-save, undo/redo, and familiar shortcuts." },
             { title: "Ctrl+P search", description: "Title, content, and tags — recent notes and keyboard-first navigation." },
@@ -136,8 +136,8 @@ Editor: TipTap (MD/TXT), auto-save, Command Palette, Focus mode. Vault: Argon2id
               description: "Rename or delete tags across notes from one place.",
             },
             {
-              title: "Link types",
-              description: "Preview, URL, and mention styles with Open Graph metadata fetch.",
+              title: "Find in note",
+              description: "Ctrl+F highlights matches and moves between them inside the open note.",
             },
             {
               title: "Images in notes",
@@ -148,12 +148,12 @@ Editor: TipTap (MD/TXT), auto-save, Command Palette, Focus mode. Vault: Argon2id
               description: "Master password gate when opening a protected note.",
             },
             {
-              title: "Local sync & backup",
-              description: "Folder mirror on disk, full backup, and readable export — no cloud notes API.",
+              title: "Change vault password",
+              description: "Preferences can rotate the master password and rewrite protected notes.",
             },
             {
-              title: "Trash",
-              description: "Soft-delete with restore or permanent purge.",
+              title: "Local sync & backup",
+              description: "Folder mirror on disk, full backup, and readable export — no cloud notes API.",
             },
           ],
         },
@@ -628,13 +628,13 @@ Stack: API Java/Spring Boot 3, web Next.js 15 (BFF), app Expo/React Native, aute
           des: "Hub desktop local-first de notas e textos — Quiet Dark, modo foco e arquivos sob o seu controle, sem depender da internet no dia a dia.",
           fullDes: `A maior parte dos apps de notas empurra conta, sync e servidor como caminho padrão — mesmo quando o que se quer é escrever com foco, ter os arquivos sob controle e proteger o que é sensível. O CoreNote é um hub desktop de notas e textos — um “segundo cérebro” no PC — com estética Quiet Dark, chrome mínimo e tipografia para leitura longa, sem depender da internet no fluxo do dia a dia.
 
-Crie e edite notas em Markdown e texto puro, com auto-save, atalhos familiares e editor rico (TipTap): headings, listas, checklists, imagens e links com prévia. Organize com pastas aninhadas, tags, notas fixadas, arquivo e lixeira. A Command Palette (Ctrl+P) busca título, tags e conteúdo no índice local; o modo foco (Ctrl+Shift+F) remove a sidebar. O Cofre protege notas com criptografia em repouso: senha mestra (Argon2id), desbloqueio por nota e auto-lock por ociosidade. Em Preferências → Dados há backup, export, import de .md/.txt e pasta sincronizada local que espelha notas no Explorer — se apontar para OneDrive ou Dropbox, quem replica é o provedor; o CoreNote não opera conta cloud nem sobe plaintext.
+Crie e edite notas em Markdown e texto puro, com auto-save, atalhos familiares e editor rico (TipTap): headings, listas, checklists, imagens e links com prévia. Organize com pastas aninhadas, tags, notas fixadas, arquivo e lixeira. A Command Palette (Ctrl+P) busca título, tags e conteúdo no índice local; Ctrl+F encontra e destaca o texto na nota aberta; o modo foco (Ctrl+Shift+F) remove a sidebar. O Cofre protege notas com criptografia em repouso: senha mestra (Argon2id), desbloqueio por nota, troca de senha e auto-lock por ociosidade. Em Preferências → Dados há backup, export, import de .md/.txt e pasta sincronizada local que espelha notas no Explorer — se apontar para OneDrive ou Dropbox, quem replica é o provedor; o CoreNote não opera conta cloud nem sobe plaintext.
 
-A versão pública 0.3.0 distribui para Windows x64 (NSIS). O site só apresenta o produto e entrega o instalador — as notas ficam no seu dispositivo.`,
+O app público para Windows x64 sai em instalador NSIS. O site só apresenta o produto e entrega o instalador — as notas ficam no seu dispositivo.`,
           desTechnical: "Hub Electron + React local-first: MD/TXT no disco, metadados SQLite, TipTap, cofre Argon2id/AES no main process; site estático no Amplify só para marketing e instalador.",
-          fullDesTechnical: `CoreNote é um hub desktop local-first de notas (v0.3.0, Windows x64 NSIS). Electron + React no renderer; domínio em @corenote/core (ports e use-cases, sem acoplar Electron/React); corpo das notas em arquivo no disco; metadados em SQLite (sql.js); criptografia (@corenote/crypto) e chave só no main — IPC validado por Zod, contextIsolation e sandbox ligados.
+          fullDesTechnical: `CoreNote é um hub desktop local-first de notas (Windows x64 NSIS). Electron + React no renderer; domínio em @corenote/core (ports e use-cases, sem acoplar Electron/React); corpo das notas em arquivo no disco; metadados em SQLite (sql.js); criptografia (@corenote/crypto) e chave só no main — IPC validado por Zod, contextIsolation e sandbox ligados.
 
-Editor TipTap (MD/TXT), auto-save, Command Palette e modo foco. Cofre: chave mestra com Argon2id, AES-256-GCM em repouso, unlock por nota e auto-lock. AuthPort/SyncPort existem como seams (hoje no-op) para sync opcional ponta a ponta futuro, em que a nuvem só veria ciphertext. CoreNoteWeb é Next.js 15 export estático no AWS Amplify Hosting + CDN — landing, popup de licença, aviso SmartScreen e downloads. Releases no GitLab com CoreNote-Setup-0.3.0.exe; o app consulta essa API para atualizações manuais (sem auto-instalação). Amplify e GitLab não hospedam notas nem expõem API de conteúdo — a fonte da verdade continua em %APPDATA%\\CoreNote\\corenote\\.`,
+Editor TipTap (MD/TXT), auto-save, Command Palette, busca na nota e modo foco. Cofre: chave mestra com Argon2id, AES-256-GCM em repouso, unlock por nota, troca de senha com recifragem e auto-lock. AuthPort/SyncPort existem como seams (hoje no-op) para sync opcional ponta a ponta futuro, em que a nuvem só veria ciphertext. CoreNoteWeb é Next.js 15 export estático no AWS Amplify Hosting + CDN — landing, página do aplicativo, popup de licença, aviso SmartScreen e downloads. Releases no GitLab com o instalador Windows; o app consulta essa API para atualizações manuais (sem auto-instalação). Amplify e GitLab não hospedam notas nem expõem API de conteúdo — a fonte da verdade continua em %APPDATA%\\CoreNote\\corenote\\.`,
           pillars: [
             { title: "Editor MD & TXT", description: "Markdown TipTap, auto-save, undo/redo e atalhos familiares." },
             { title: "Busca Ctrl+P", description: "Título, conteúdo e tags — recentes e navegação por teclado." },
@@ -665,8 +665,8 @@ Editor TipTap (MD/TXT), auto-save, Command Palette e modo foco. Cofre: chave mes
               description: "Renomear ou excluir tags em todas as notas.",
             },
             {
-              title: "Tipos de links",
-              description: "Prévia, URL e menção com fetch de metadados Open Graph.",
+              title: "Busca na nota",
+              description: "Ctrl+F destaca as ocorrências e avança entre elas na nota aberta.",
             },
             {
               title: "Imagens na nota",
@@ -677,12 +677,12 @@ Editor TipTap (MD/TXT), auto-save, Command Palette e modo foco. Cofre: chave mes
               description: "Senha mestra ao abrir uma nota protegida.",
             },
             {
-              title: "Sync e backup local",
-              description: "Espelho em pasta, backup completo e export legível — sem API de notas na nuvem.",
+              title: "Trocar senha do cofre",
+              description: "Preferências permitem trocar a senha mestra e regravar as notas protegidas.",
             },
             {
-              title: "Lixeira",
-              description: "Soft-delete com restaurar ou exclusão permanente.",
+              title: "Sync e backup local",
+              description: "Espelho em pasta, backup completo e export legível — sem API de notas na nuvem.",
             },
           ],
         },

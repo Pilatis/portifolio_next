@@ -5,7 +5,7 @@
 | Campo | Valor |
 |-------|-------|
 | **Tipo** | App desktop de notas, local-first |
-| **Status** | Ao vivo — versão pública 0.3.0 |
+| **Status** | Ao vivo — Windows x64 |
 | **Plataforma** | Windows x64 (instalador NSIS) |
 | **Site** | https://corenotedesk.com.br/ |
 | **Papel** | Criador e desenvolvedor |
@@ -23,8 +23,9 @@ A maioria dos apps de notas empurra conta, sincronização e servidor como padr�
 - **Editor** Markdown e texto puro (TipTap): títulos, listas, checklists, imagens e links com prévia; auto-save e atalhos conhecidos.
 - **Organização:** pastas aninhadas, tags, notas fixadas, arquivo e lixeira (com restauração).
 - **Command Palette (Ctrl+P):** busca por título, tags e conteúdo no índice local.
+- **Busca na nota (Ctrl+F):** destaca o trecho e navega entre as ocorrências.
 - **Modo foco (Ctrl+Shift+F):** esconde a barra lateral e deixa só o texto.
-- **Cofre:** criptografia em repouso com senha mestra, desbloqueio por nota e bloqueio automático por inatividade.
+- **Cofre:** criptografia em repouso com senha mestra, desbloqueio por nota, troca de senha e bloqueio automático por inatividade.
 - **Dados:** backup, exportação, importação de `.md`/`.txt` e pasta sincronizada local (pode apontar para OneDrive ou Dropbox; quem sincroniza é o provedor).
 
 ## Pilares do produto
@@ -33,9 +34,10 @@ A maioria dos apps de notas empurra conta, sincronização e servidor como padr�
 |-------|-----------|
 | Editor MD & TXT | TipTap, auto-save, desfazer/refazer e atalhos. |
 | Busca Ctrl+P | Título, conteúdo e tags, com navegação por teclado. |
+| Busca na nota | Ctrl+F com destaque e próximo/anterior. |
 | Modo foco | Interface some; tipografia para escrita longa. |
 | Tags & pastas | Organização local com fixar, arquivar e lixeira. |
-| Cofre | AES-256-GCM + Argon2id, senha mestra e auto-lock. |
+| Cofre | AES-256-GCM + Argon2id, senha mestra, troca de senha e auto-lock. |
 | Local-first | Arquivos + SQLite no dispositivo; o site só entrega o instalador. |
 
 ## Visão técnica
@@ -46,8 +48,8 @@ A maioria dos apps de notas empurra conta, sincronização e servidor como padr�
 - **Criptografia:** pacote `@corenote/crypto`; chave derivada com Argon2id e AES-256-GCM; chave só no processo main.
 - **Segurança do Electron:** IPC validado com Zod, `contextIsolation` e `sandbox` ligados.
 - **Preparado para o futuro:** `AuthPort` e `SyncPort` já existem (hoje sem efeito) para uma sync opcional ponta a ponta em que a nuvem só veria dados cifrados.
-- **Site (CoreNoteWeb):** Next.js 15 com export estático no AWS Amplify Hosting + CDN (landing, licença, aviso do SmartScreen e downloads).
-- **Distribuição:** releases no GitLab (`CoreNote-Setup-0.3.0.exe`); o app consulta essa API para avisar de atualizações (instalação manual).
+- **Site (CoreNoteWeb):** Next.js 15 com export estático no AWS Amplify Hosting + CDN (landing, página do aplicativo, licença, aviso do SmartScreen e downloads).
+- **Distribuição:** releases no GitLab com o instalador Windows; o app consulta essa API para avisar de atualizações (instalação manual).
 - **Onde ficam as notas:** `%APPDATA%\CoreNote\corenote\`. Amplify e GitLab não guardam notas.
 
 **Stack:** Electron · React · TypeScript · Next.js · SQLite · Tailwind CSS · AWS Amplify · Git
@@ -55,15 +57,15 @@ A maioria dos apps de notas empurra conta, sincronização e servidor como padr�
 ## Telas no portfólio
 
 1. Capa da marca
-2. Home e onboarding (Ctrl+N, Ctrl+P e configuração do Cofre)
-3. Nota fixada e checklist
+2. Biblioteca e editor
+3. Checklist no editor
 4. Modo foco
 5. Gerenciar tags
-6. Tipos de links (prévia Open Graph, URL, menção)
+6. Busca na nota
 7. Imagens na nota (moodboard)
 8. Desbloquear cofre
-9. Sync e backup local
-10. Lixeira
+9. Trocar senha do cofre
+10. Sync e backup local
 
 ## Como contar em entrevista
 
