@@ -117,7 +117,7 @@ The Windows x64 build (NSIS) is the public desktop app. The marketing site only 
           desTechnical: "Electron + React local-first notes hub: MD/TXT on disk, SQLite metadata, TipTap editor, Argon2id/AES vault in the main process; Amplify static site only for marketing and the installer.",
           fullDesTechnical: `CoreNote is a local-first desktop notes hub (Windows x64 NSIS). Electron + React renderer; domain in @corenote/core (ports/use-cases, no Electron/React coupling); note bodies as files on disk; metadata in SQLite (sql.js); crypto (@corenote/crypto) and key access only in main — Zod-validated IPC, contextIsolation + sandbox on.
 
-Editor: TipTap (MD/TXT), auto-save, Command Palette, in-note find, Focus mode. Vault: Argon2id-derived master key, AES-256-GCM at rest, per-note unlock, password change with re-encryption, idle auto-lock. SyncPort/AuthPort exist as seams (no-op today) for a future optional E2E sync where the cloud would only see ciphertext. CoreNoteWeb is Next.js 15 static export on AWS Amplify Hosting + CDN — landing, app page, license popup, SmartScreen notice, download links. GitLab Releases host the Windows installer; the app checks that API for updates (manual, no auto-install). Amplify and GitLab do not host notes or expose a content API — source of truth remains under %APPDATA%\\CoreNote\\corenote\\.`,
+Editor: TipTap (MD/TXT), auto-save, Command Palette, in-note find, Focus mode. Vault: Argon2id-derived master key, AES-256-GCM at rest, per-note unlock, password change with re-encryption, idle auto-lock. SyncPort/AuthPort exist as seams (no-op today) for a future optional E2E sync where the cloud would only see ciphertext. CoreNoteWeb is Next.js 15 static export on AWS Amplify Hosting + CDN — landing with the editor demo video, app page, features page, license popup, SmartScreen notice, download links. GitLab Releases host the Windows installer; the app checks that API for updates (manual, no auto-install). Amplify and GitLab do not host notes or expose a content API — source of truth remains under %APPDATA%\\CoreNote\\corenote\\.`,
           pillars: [
             { title: "MD & TXT editor", description: "TipTap Markdown, auto-save, undo/redo, and familiar shortcuts." },
             { title: "Ctrl+P search", description: "Title, content, and tags — recent notes and keyboard-first navigation." },
@@ -137,7 +137,7 @@ Editor: TipTap (MD/TXT), auto-save, Command Palette, in-note find, Focus mode. V
             },
             {
               title: "Official site",
-              description: "Walkthrough of corenotedesk.com.br, from the product screens to the download.",
+              description: "Walkthrough of corenotedesk.com.br: homepage with the editor video, features, app gallery, and download.",
             },
             {
               title: "Library and editor",
@@ -201,7 +201,11 @@ Editor: TipTap (MD/TXT), auto-save, Command Palette, in-note find, Focus mode. V
             },
             {
               title: "Site hero",
-              description: "Official homepage hero with the live app mockup.",
+              description: "Official homepage hero with the editor demo video in the app mockup.",
+            },
+            {
+              title: "Features page",
+              description: "Official /funcionalidades/ page with real app screens and site captures.",
             },
           ],
         },
@@ -696,7 +700,7 @@ O app público para Windows x64 sai em instalador NSIS. O site só apresenta o p
           desTechnical: "Hub Electron + React local-first: MD/TXT no disco, metadados SQLite, TipTap, cofre Argon2id/AES no main process; site estático no Amplify só para marketing e instalador.",
           fullDesTechnical: `CoreNote é um hub desktop local-first de notas (Windows x64 NSIS). Electron + React no renderer; domínio em @corenote/core (ports e use-cases, sem acoplar Electron/React); corpo das notas em arquivo no disco; metadados em SQLite (sql.js); criptografia (@corenote/crypto) e chave só no main — IPC validado por Zod, contextIsolation e sandbox ligados.
 
-Editor TipTap (MD/TXT), auto-save, Command Palette, busca na nota e modo foco. Cofre: chave mestra com Argon2id, AES-256-GCM em repouso, unlock por nota, troca de senha com recifragem e auto-lock. AuthPort/SyncPort existem como seams (hoje no-op) para sync opcional ponta a ponta futuro, em que a nuvem só veria ciphertext. CoreNoteWeb é Next.js 15 export estático no AWS Amplify Hosting + CDN — landing, página do aplicativo, popup de licença, aviso SmartScreen e downloads. Releases no GitLab com o instalador Windows; o app consulta essa API para atualizações manuais (sem auto-instalação). Amplify e GitLab não hospedam notas nem expõem API de conteúdo — a fonte da verdade continua em %APPDATA%\\CoreNote\\corenote\\.`,
+Editor TipTap (MD/TXT), auto-save, Command Palette, busca na nota e modo foco. Cofre: chave mestra com Argon2id, AES-256-GCM em repouso, unlock por nota, troca de senha com recifragem e auto-lock. AuthPort/SyncPort existem como seams (hoje no-op) para sync opcional ponta a ponta futuro, em que a nuvem só veria ciphertext. CoreNoteWeb é Next.js 15 export estático no AWS Amplify Hosting + CDN — landing com o vídeo de demonstração do editor, página do aplicativo, página de funcionalidades, popup de licença, aviso SmartScreen e downloads. Releases no GitLab com o instalador Windows; o app consulta essa API para atualizações manuais (sem auto-instalação). Amplify e GitLab não hospedam notas nem expõem API de conteúdo — a fonte da verdade continua em %APPDATA%\\CoreNote\\corenote\\.`,
           pillars: [
             { title: "Editor MD & TXT", description: "Markdown TipTap, auto-save, undo/redo e atalhos familiares." },
             { title: "Busca Ctrl+P", description: "Título, conteúdo e tags — recentes e navegação por teclado." },
@@ -716,7 +720,7 @@ Editor TipTap (MD/TXT), auto-save, Command Palette, busca na nota e modo foco. C
             },
             {
               title: "Site oficial",
-              description: "Passeio em corenotedesk.com.br, das telas do produto ao download.",
+              description: "Passeio em corenotedesk.com.br: homepage com o vídeo do editor, funcionalidades, galeria do app e download.",
             },
             {
               title: "Biblioteca e editor",
@@ -780,7 +784,11 @@ Editor TipTap (MD/TXT), auto-save, Command Palette, busca na nota e modo foco. C
             },
             {
               title: "Hero do site",
-              description: "Hero da homepage oficial com o mockup do app.",
+              description: "Hero da homepage oficial com o vídeo de demonstração do editor no mockup do app.",
+            },
+            {
+              title: "Página de funcionalidades",
+              description: "Página oficial /funcionalidades/ com as telas reais do app e prints do site.",
             },
           ],
         },

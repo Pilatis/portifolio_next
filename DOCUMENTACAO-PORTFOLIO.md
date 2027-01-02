@@ -76,7 +76,7 @@ A partir do Grid, as seções são carregadas com `next/dynamic` e mostram `Sect
 | `freelago` | FreelaGoApp | https://freelagoapp.com.br | `building` | Web, iOS, Android | Java, Spring Boot, Next.js, Expo, PostgreSQL |
 | `corenote` | CoreNote | https://corenotedesk.com.br/ | `live` | Windows | Electron, React, TypeScript, SQLite, AWS Amplify |
 
-Assets em `public/images/brands/{id}/`. CoreNote tem capa, 2 vídeos e 16 telas; FreelaGoApp tem capa, 1 vídeo e 2 telas.
+Assets em `public/images/brands/{id}/`. CoreNote tem capa, 2 vídeos e 17 telas; FreelaGoApp tem capa, 1 vídeo e 2 telas.
 
 ### Projetos de cliente (`projects`)
 

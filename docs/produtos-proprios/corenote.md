@@ -48,7 +48,7 @@ A maioria dos apps de notas empurra conta, sincronização e servidor como padr�
 - **Criptografia:** pacote `@corenote/crypto`; chave derivada com Argon2id e AES-256-GCM; chave só no processo main.
 - **Segurança do Electron:** IPC validado com Zod, `contextIsolation` e `sandbox` ligados.
 - **Preparado para o futuro:** `AuthPort` e `SyncPort` já existem (hoje sem efeito) para uma sync opcional ponta a ponta em que a nuvem só veria dados cifrados.
-- **Site (CoreNoteWeb):** Next.js 15 com export estático no AWS Amplify Hosting + CDN (landing, página do aplicativo, licença, aviso do SmartScreen e downloads).
+- **Site (CoreNoteWeb):** Next.js 15 com export estático no AWS Amplify Hosting + CDN (landing com vídeo do editor, página do aplicativo, página de funcionalidades, licença, aviso do SmartScreen e downloads).
 - **Distribuição:** releases no GitLab com o instalador Windows; o app consulta essa API para avisar de atualizações (instalação manual).
 - **Onde ficam as notas:** `%APPDATA%\CoreNote\corenote\`. Amplify e GitLab não guardam notas.
 
@@ -57,15 +57,25 @@ A maioria dos apps de notas empurra conta, sincronização e servidor como padr�
 ## Telas no portfólio
 
 1. Capa da marca
-2. Biblioteca e editor
-3. Checklist no editor
-4. Modo foco
-5. Gerenciar tags
+2. Demo no desktop
+3. Demo do site oficial
+4. Biblioteca e editor
+5. Editor de texto
 6. Busca na nota
-7. Imagens na nota (moodboard)
-8. Desbloquear cofre
-9. Trocar senha do cofre
-10. Sync e backup local
+7. Busca global
+8. Modo foco
+9. Etiquetas na barra lateral
+10. Desbloquear cofre
+11. Gerenciar tags
+12. Trocar senha do cofre
+13. Backup local
+14. Site: como funciona
+15. Site: recursos
+16. Site: segurança
+17. Site: página do aplicativo
+18. Site: lightbox
+19. Site: hero da homepage
+20. Site: página de funcionalidades
 
 ## Como contar em entrevista
 

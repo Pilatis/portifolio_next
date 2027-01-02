@@ -219,6 +219,7 @@ export const brandProducts: BrandProduct[] = [
       { src: "/images/brands/corenote/14-site-app-galeria.jpg", type: "image" },
       { src: "/images/brands/corenote/15-site-app-lightbox.jpg", type: "image" },
       { src: "/images/brands/corenote/16-site-home-hero.jpg", type: "image" },
+      { src: "/images/brands/corenote/17-site-funcionalidades.jpg", type: "image" },
     ],
     iconLists: [
       "/electron.svg",
