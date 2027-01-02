@@ -108,14 +108,26 @@ Stack: Java/Spring Boot 3 API, Next.js 15 web (BFF), Expo/React Native apps, Key
           id: "corenote",
           brandName: "CoreNote",
           tagline: "Every note, in the right place.",
-          des: "A Windows notes app: notes stay on the computer, with no required account, plus editor, library, search, focus mode, tags, and a password vault.",
-          fullDes: `CoreNote is a notes app for Windows. Notes stay on the computer, and using it does not require an account. People write in the editor, organize the library, find text with global search or inside the open note, turn on focus mode to write without distraction, mark content with tags, and protect sensitive notes in a password vault.
+          des: "A notes app for Windows: write, organize, find, and protect notes on your own computer, with no required account.",
+          fullDes: `CoreNote started from a concrete problem: most note apps push accounts, sync, and servers as the default path, even when someone only wants to write with focus, keep files under control, and protect what is sensitive. CoreNote is a notes app for Windows. Notes stay on the computer, and daily use does not require an account or the internet.
 
-In short: notes on the PC, local organization, and password protection — in one app. Editor, library, global search, in-note search, focus mode, tags, and vault cover daily work. The official site, https://corenotedesk.com.br/, presents the product and delivers the installer; the notes stay on the device.`,
-          desTechnical: "Local-first desktop notes app for Windows: files on disk, SQLite metadata, editor and search on the computer, and a password vault for protected notes.",
-          fullDesTechnical: `CoreNote is a local-first desktop notes app for Windows. Note bodies live as files on disk and metadata lives in SQLite. Editor, library, global search, in-note search, focus mode, and tags run on the computer, with no required account.
+People create and edit notes in Markdown or plain text. The editor saves on its own, accepts familiar shortcuts, and covers headings, formatting, lists, checklists, images, and link previews. Organization lives in the library: folders, tags, pinned notes, archive, and trash, with restore or permanent delete.
 
-Stack: Electron, React, TypeScript, and SQLite in the app; Next.js on the site. The vault encrypts protected notes with a master password. The site at https://corenotedesk.com.br/ presents the product and distributes the installer; it does not store notes. The product is already published for Windows.`,
+Search follows the keyboard. Global search finds notes by title, tag, or content. Inside the open note, search highlights the passage. Focus mode removes the sidebar and leaves the text in the center, so writing stays free of distraction.
+
+The vault protects what is sensitive. A protected note asks for the password when opened, and the vault locks itself after a period of inactivity without closing the app. In Preferences, someone can make a backup, export readable notes, and import text files. There is also a local folder that mirrors notes in Explorer. If that folder is OneDrive or Dropbox, the provider does the replication. CoreNote does not create a cloud account and does not upload note text.
+
+In short: write, organize, find, and protect notes on the PC itself. The official site presents the product and delivers the Windows installer. The notes stay on the computer of the person using it.`,
+          desTechnical: "A notes app for Windows: write, organize, find, and protect notes on your own computer, with no required account.",
+          fullDesTechnical: `CoreNote started from a concrete problem: most note apps push accounts, sync, and servers as the default path, even when someone only wants to write with focus, keep files under control, and protect what is sensitive. CoreNote is a notes app for Windows. Notes stay on the computer, and daily use does not require an account or the internet.
+
+People create and edit notes in Markdown or plain text. The editor saves on its own, accepts familiar shortcuts, and covers headings, formatting, lists, checklists, images, and link previews. Organization lives in the library: folders, tags, pinned notes, archive, and trash, with restore or permanent delete.
+
+Search follows the keyboard. Global search finds notes by title, tag, or content. Inside the open note, search highlights the passage. Focus mode removes the sidebar and leaves the text in the center, so writing stays free of distraction.
+
+The vault protects what is sensitive. A protected note asks for the password when opened, and the vault locks itself after a period of inactivity without closing the app. In Preferences, someone can make a backup, export readable notes, and import text files. There is also a local folder that mirrors notes in Explorer. If that folder is OneDrive or Dropbox, the provider does the replication. CoreNote does not create a cloud account and does not upload note text.
+
+In short: write, organize, find, and protect notes on the PC itself. The official site presents the product and delivers the Windows installer. The notes stay on the computer of the person using it.`,
           pillars: [
             { title: "Editor", description: "Write and edit notes on the computer, with auto-save." },
             { title: "Library", description: "Organize notes on the PC itself." },
@@ -689,14 +701,26 @@ Stack: API Java/Spring Boot 3, web Next.js 15 (BFF), app Expo/React Native, aute
           id: "corenote",
           brandName: "CoreNote",
           tagline: "Cada nota, no lugar certo.",
-          des: "App de notas para Windows: as notas ficam no computador, sem conta obrigatória, com editor, biblioteca, busca, modo foco, etiquetas e cofre com senha.",
-          fullDes: `O CoreNote é um app de notas para Windows. As notas ficam no computador e o uso não exige conta. A pessoa escreve no editor, organiza a biblioteca, encontra o texto pela busca global ou dentro da nota aberta, entra no modo foco para escrever sem distração, marca o conteúdo com etiquetas e protege o que é sensível no cofre com senha.
+          des: "App de notas para Windows: escrever, organizar, encontrar e proteger notas no próprio computador, sem conta obrigatória.",
+          fullDes: `O CoreNote nasceu de um problema concreto: a maior parte dos apps de notas empurra conta, sincronização e servidor como caminho padrão, mesmo quando a pessoa só quer escrever com foco, ter os arquivos sob controle e proteger o que é sensível. O CoreNote é um app de notas para Windows. As notas ficam no computador, e o uso do dia a dia não exige conta nem internet.
 
-Em resumo: notas no próprio PC, organização local e proteção por senha — num só app. Editor, biblioteca, busca global, busca na nota, modo foco, etiquetas e cofre cobrem o dia a dia. O site oficial, https://corenotedesk.com.br/, apresenta o produto e entrega o instalador; as notas continuam no dispositivo.`,
-          desTechnical: "App desktop local-first de notas para Windows: arquivos no disco, metadados em SQLite, editor e busca no próprio computador, e cofre com senha para notas protegidas.",
-          fullDesTechnical: `O CoreNote é um app desktop local-first de notas para Windows. O corpo das notas fica em arquivos no disco e os metadados em SQLite. Editor, biblioteca, busca global, busca na nota, modo foco e etiquetas funcionam no computador, sem conta obrigatória.
+A pessoa cria e edita notas em Markdown ou texto puro. O editor salva sozinho, aceita atalhos conhecidos e cobre títulos, formatação, listas, checklists, imagens e links com prévia. A organização fica na biblioteca: pastas, etiquetas, notas fixadas, arquivo e lixeira, com opção de restaurar ou apagar de vez.
 
-Stack: Electron, React, TypeScript e SQLite no app; Next.js no site. O cofre cifra as notas protegidas com senha mestra. O site em https://corenotedesk.com.br/ apresenta o produto e distribui o instalador; ele não guarda as notas. O produto já está publicado para Windows.`,
+A busca acompanha o teclado. A busca global encontra notas por título, etiqueta ou conteúdo. Dentro da nota aberta, a busca destaca o trecho. O modo foco tira a barra lateral e deixa o texto no centro, para escrever sem distração.
+
+O cofre protege o que é sensível. A nota protegida pede a senha ao abrir, e o cofre trava sozinho depois de um tempo sem uso, sem fechar o aplicativo. Em Preferências, a pessoa pode fazer backup, exportar notas legíveis e importar arquivos de texto. Também existe uma pasta local que espelha as notas no Explorer. Se essa pasta for o OneDrive ou o Dropbox, quem replica é o próprio serviço. O CoreNote não cria conta na nuvem e não envia o texto das notas.
+
+Em resumo: escrever, organizar, encontrar e proteger notas no próprio PC. O site oficial apresenta o produto e entrega o instalador para Windows. As notas continuam no computador de quem usa.`,
+          desTechnical: "App de notas para Windows: escrever, organizar, encontrar e proteger notas no próprio computador, sem conta obrigatória.",
+          fullDesTechnical: `O CoreNote nasceu de um problema concreto: a maior parte dos apps de notas empurra conta, sincronização e servidor como caminho padrão, mesmo quando a pessoa só quer escrever com foco, ter os arquivos sob controle e proteger o que é sensível. O CoreNote é um app de notas para Windows. As notas ficam no computador, e o uso do dia a dia não exige conta nem internet.
+
+A pessoa cria e edita notas em Markdown ou texto puro. O editor salva sozinho, aceita atalhos conhecidos e cobre títulos, formatação, listas, checklists, imagens e links com prévia. A organização fica na biblioteca: pastas, etiquetas, notas fixadas, arquivo e lixeira, com opção de restaurar ou apagar de vez.
+
+A busca acompanha o teclado. A busca global encontra notas por título, etiqueta ou conteúdo. Dentro da nota aberta, a busca destaca o trecho. O modo foco tira a barra lateral e deixa o texto no centro, para escrever sem distração.
+
+O cofre protege o que é sensível. A nota protegida pede a senha ao abrir, e o cofre trava sozinho depois de um tempo sem uso, sem fechar o aplicativo. Em Preferências, a pessoa pode fazer backup, exportar notas legíveis e importar arquivos de texto. Também existe uma pasta local que espelha as notas no Explorer. Se essa pasta for o OneDrive ou o Dropbox, quem replica é o próprio serviço. O CoreNote não cria conta na nuvem e não envia o texto das notas.
+
+Em resumo: escrever, organizar, encontrar e proteger notas no próprio PC. O site oficial apresenta o produto e entrega o instalador para Windows. As notas continuam no computador de quem usa.`,
           pillars: [
             { title: "Editor", description: "Escrever e editar notas no computador, com salvamento automático." },
             { title: "Biblioteca", description: "Organizar as notas no próprio PC." },

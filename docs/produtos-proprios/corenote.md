@@ -12,13 +12,19 @@
 
 ## Em uma frase
 
-App de notas para Windows: as notas ficam no computador, sem conta obrigatória, com editor, biblioteca, busca, modo foco, etiquetas e cofre com senha.
+App de notas para Windows: escrever, organizar, encontrar e proteger notas no próprio computador, sem conta obrigatória.
 
 ## Descrição
 
-O CoreNote é um app de notas para Windows. As notas ficam no computador e o uso não exige conta. A pessoa escreve no editor, organiza a biblioteca, encontra o texto pela busca global ou dentro da nota aberta, entra no modo foco para escrever sem distração, marca o conteúdo com etiquetas e protege o que é sensível no cofre com senha.
+O CoreNote nasceu de um problema concreto: a maior parte dos apps de notas empurra conta, sincronização e servidor como caminho padrão, mesmo quando a pessoa só quer escrever com foco, ter os arquivos sob controle e proteger o que é sensível. O CoreNote é um app de notas para Windows. As notas ficam no computador, e o uso do dia a dia não exige conta nem internet.
 
-Em resumo: notas no próprio PC, organização local e proteção por senha — num só app. Editor, biblioteca, busca global, busca na nota, modo foco, etiquetas e cofre cobrem o dia a dia. O site oficial, https://corenotedesk.com.br/, apresenta o produto e entrega o instalador; as notas continuam no dispositivo.
+A pessoa cria e edita notas em Markdown ou texto puro. O editor salva sozinho, aceita atalhos conhecidos e cobre títulos, formatação, listas, checklists, imagens e links com prévia. A organização fica na biblioteca: pastas, etiquetas, notas fixadas, arquivo e lixeira, com opção de restaurar ou apagar de vez.
+
+A busca acompanha o teclado. A busca global encontra notas por título, etiqueta ou conteúdo. Dentro da nota aberta, a busca destaca o trecho. O modo foco tira a barra lateral e deixa o texto no centro, para escrever sem distração.
+
+O cofre protege o que é sensível. A nota protegida pede a senha ao abrir, e o cofre trava sozinho depois de um tempo sem uso, sem fechar o aplicativo. Em Preferências, a pessoa pode fazer backup, exportar notas legíveis e importar arquivos de texto. Também existe uma pasta local que espelha as notas no Explorer. Se essa pasta for o OneDrive ou o Dropbox, quem replica é o próprio serviço. O CoreNote não cria conta na nuvem e não envia o texto das notas.
+
+Em resumo: escrever, organizar, encontrar e proteger notas no próprio PC. O site oficial apresenta o produto e entrega o instalador para Windows. As notas continuam no computador de quem usa.
 
 ## Funcionalidades
 
