@@ -137,7 +137,7 @@ Editor: TipTap (MD/TXT), auto-save, Command Palette, in-note find, Focus mode. V
             },
             {
               title: "Official site",
-              description: "Walkthrough of corenotedesk.com.br: homepage with the editor video, features, app gallery, and download.",
+              description: "Walkthrough of corenotedesk.com.br: homepage with demo videos on each mockup tab, features, app gallery, and download.",
             },
             {
               title: "Library and editor",
@@ -720,7 +720,7 @@ Editor TipTap (MD/TXT), auto-save, Command Palette, busca na nota e modo foco. C
             },
             {
               title: "Site oficial",
-              description: "Passeio em corenotedesk.com.br: homepage com o vídeo do editor, funcionalidades, galeria do app e download.",
+              description: "Passeio em corenotedesk.com.br: homepage com vídeos de demonstração em cada aba do mockup, funcionalidades, galeria do app e download.",
             },
             {
               title: "Biblioteca e editor",
